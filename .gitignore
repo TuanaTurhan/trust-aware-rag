@@ -216,3 +216,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- Project-specific (trust-aware-rag) ---
+# Large or external content: never commit
+baselines/CRAG/
+models/
+hf_cache/
+trustrag_env/
+*_env/
+logs/
+test_output.txt
