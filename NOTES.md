@@ -108,3 +108,18 @@ Ours: expected-utility decision over signals s = (r, sigma, kappa, u)
   (actions disagree on few questions: internal>web 239, web>internal 123).
 - Next: uncertainty signal = generator confidence (token log-probs) for the answer
   produced with internal knowledge (available before any web search; cheap).
+
+## 2026-10-08 — Uncertainty signal (generator confidence with internal knowledge)
+- force2conf run: internal accuracy 56.83 (old 56.75, 1 question differs) -> logprobs do not change answers.
+- Signal = mean token log-prob of the answer generated with internal knowledge (pre-search, cheap).
+- Predicting "internal answer correct" (5-fold CV AUROC):
+  relevance (10 feats) 0.797 | uncertainty 0.759 | both 0.837. Spearman(T5 max, uncertainty) = 0.38
+  -> complementary signals.
+- Learned policy (argmax P(correct), LR, 5-fold x 5 seeds; 95% bootstrap CI of diff vs CRAG):
+  relevance-only 58.41 (web 753) [-2.50,-0.36] (significantly worse)
+  uncertainty-only 59.77 (web 656) [-1.50,+1.22]
+  relevance+uncertainty 60.41 (web 660) [-0.86,+1.57] (comparable; +2.0 over relevance-only)
+- Cascade (internal answer if confident, else web; threshold chosen by CV on train folds):
+  59.89 +- 0.18 with 345 +- 11 web searches vs CRAG 59.83 with 645 -> same accuracy, -47% web searches.
+  Trade-off: LLM generations 1399 -> 1744 (+25%). Cost must be decomposed (searches, LLM calls, latency).
+- Oracle 66.76 still far: need conflict / sufficiency signals and PopQA-Conflict data.
