@@ -123,3 +123,33 @@ Ours: expected-utility decision over signals s = (r, sigma, kappa, u)
   59.89 +- 0.18 with 345 +- 11 web searches vs CRAG 59.83 with 645 -> same accuracy, -47% web searches.
   Trade-off: LLM generations 1399 -> 1744 (+25%). Cost must be decomposed (searches, LLM calls, latency).
 - Oracle 66.76 still far: need conflict / sufficiency signals and PopQA-Conflict data.
+
+## 2026-10-08 — PopQA-Conflict design (draft, to discuss with professor)
+Professor approved: build own conflict data from PopQA. Decisions so far:
+- Conflict generation: rule-based entity substitution (gold answer -> same-relation answer
+  from another PopQA question). Controlled, free, reproducible. LLM-written counterfactuals later.
+- SEARCH MORE fairness: two settings, "clean search" vs "poisoned search".
+- Metric: correct / misled (outputs the injected fake answer) / other wrong / abstain.
+- REJECT data needed: natural unanswerable + synthetic fictitious-entity questions.
+Evidence counts (gold answer in top-10 passages, case-insensitive substring):
+- present in >=1 passage: 1034 (73.9%); absent: 365 (26.1%)
+- #answer passages: 1:344, 2:128, 3:98, 4:74, 5:68, 6:63, 7:47, 8:53, 9:58, 10:101
+  -> conflict levels must be ratios (minority / balanced / majority false), not fixed counts.
+- NEW: "silent misinformation" = only 1 answer passage, corrupted -> no visible conflict.
+  VERIFY cannot detect it; only SEARCH MORE can. Visible conflict -> VERIFY.
+- Absent (365): web solves 61; no action solves 279; 275 also unknown without docs
+  -> natural REJECT candidates (noisy: match metric is strict) -> add synthetic fake-entity set.
+
+## 2026-10-09 — Conflict pilot (15 questions) and corrected evidence counts
+- BUG in earlier count: substring matching let short aliases ("pol", "polit.") match inside
+  "Poland", "police" -> overcount. Fixed with whole-word regex.
+- Corrected counts (gold in top-10, whole word): present 996 | absent 403 | exactly 1 (silent) 387 |
+  >=2 (visible conflict) 609. 358 questions changed.
+- Pilot (seed 0): 10 visible (corrupt half of answer passages) + 5 silent (corrupt the only one).
+  8/15 corruptions not clean (gold still in title/text). Observations:
+  * answer string != supporting passage (John Blake Jr.: passage is about a different person;
+    gold only in a disambiguation note) -> require passage title to match s_wiki_title.
+  * residual cues remain (football->canoeing but "goalkeeping" stays; Turkey->Sri Lanka with
+    Turkish place names) -> conflicts may be easy to spot; limitation of rule-based substitution;
+    motivates LLM-written counterfactuals as a second test set.
+- Files: baselines/CRAG/build_conflict_sample.py, conflict_sample.{json,txt}
