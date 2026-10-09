@@ -153,3 +153,8 @@ Evidence counts (gold answer in top-10 passages, case-insensitive substring):
     Turkish place names) -> conflicts may be easy to spot; limitation of rule-based substitution;
     motivates LLM-written counterfactuals as a second test set.
 - Files: baselines/CRAG/build_conflict_sample.py, conflict_sample.{json,txt}
+- Unclean-corruption diagnosis: all 8 cases have gold removed from text; gold remains only in TITLE.
+  (a) answer inside the question (Fussball-Bundesliga -> football; Camogie -> camogie): exclude
+      questions whose gold answer appears in the question (answer leakage).
+  (b) passage about the answer entity (title "Scott Bradley (composer)"): substitute in title too,
+      or skip such passages.
