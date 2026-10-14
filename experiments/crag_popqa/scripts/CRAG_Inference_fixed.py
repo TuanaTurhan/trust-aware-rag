@@ -268,26 +268,26 @@ def main():
             n += 1
     
     preds = []
-    guven = []
+    confidence_records = []
     modelname = "selfrag_llama" if "selfrag" in args.generator_path else "llama"
     if args.method != 'no_retrieval':
         for i, (q, p) in tqdm(enumerate(zip(queries, paragraphs))):
             prompt = format_prompt(i, args.task, q, p, modelname)
             pred = generator.generate([prompt], sampling_params)
             preds.append(postprocess_answer_option_conditioned(pred[0].outputs[0].text))
-            guven.append({'cum_logprob': pred[0].outputs[0].cumulative_logprob, 'n_tokens': len(pred[0].outputs[0].token_ids)})
+            confidence_records.append({'cum_logprob': pred[0].outputs[0].cumulative_logprob, 'n_tokens': len(pred[0].outputs[0].token_ids)})
     else:
         for i, q in tqdm(enumerate(queries)):
             p = None
             prompt = format_prompt(i, args.task, q, p, modelname)
             pred = generator.generate([prompt], sampling_params)
             preds.append(postprocess_answer_option_conditioned(pred[0].outputs[0].text))
-            guven.append({'cum_logprob': pred[0].outputs[0].cumulative_logprob, 'n_tokens': len(pred[0].outputs[0].token_ids)})
+            confidence_records.append({'cum_logprob': pred[0].outputs[0].cumulative_logprob, 'n_tokens': len(pred[0].outputs[0].token_ids)})
 
     with open(args.output_file, 'w') as f:
         f.write('\n'.join(preds))
     with open(args.output_file + '.conf.json', 'w') as fc:
-        json.dump(guven, fc)
+        json.dump(confidence_records, fc)
 
 
 if __name__ == '__main__':

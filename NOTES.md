@@ -158,3 +158,10 @@ Evidence counts (gold answer in top-10 passages, case-insensitive substring):
       questions whose gold answer appears in the question (answer leakage).
   (b) passage about the answer entity (title "Scott Bradley (composer)"): substitute in title too,
       or skip such passages.
+
+## Oct 14 - Code cleanup (English) and corrected missing-evidence counts
+
+- All analysis scripts were translated to English (variable names, comments, printed output). Each script was run before and after the change; all numbers are identical. Conflict sample "type" values were renamed: gorunur -> visible, sessiz -> silent.
+- `count_evidence.py` now uses whole-word matching by default (the `substring` argument reproduces the old count).
+- Corrected missing-evidence counts (whole-word matching): 403 questions have no supporting passage; web search answers 81 of them (SEARCH MORE candidates); 282 are not solved by any action and not known without retrieval (natural REJECT candidates). These replace the earlier substring-based numbers (61 of 365, and 275).
+- Source of the reported numbers: AUROC 0.797 / 0.759 / 0.837, learned-policy accuracies (58.41, 59.00, 60.41) and the cascade result (59.89%, 345 searches) come from `analyze_combined.py`. `policy_prototype.py` and `analyze_uncertainty.py` give slightly different values (e.g. 58.47, AUROC 0.747) because they use the original internal-only run (force2) and a single-score AUROC, respectively.

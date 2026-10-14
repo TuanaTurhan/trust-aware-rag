@@ -1,77 +1,134 @@
-import json, re, random
+"""Pilot sample of PopQA-Conflict: inject plausible misinformation into PopQA.
+
+  1) recounts the passages that contain a gold answer with whole-word matching
+     and compares it with the earlier substring count,
+  2) builds a pool of fake answers per PopQA relation type ("prop"), so a fake
+     answer is plausible (e.g. another city for a place-of-birth question),
+  3) samples 10 "visible" conflicts (answer in >= 2 passages; half of them are
+     corrupted, so true and false evidence coexist -> VERIFY) and 5 "silent"
+     misinformation cases (answer in exactly 1 passage, which is corrupted ->
+     SEARCH MORE), and checks that every corruption is clean: no gold answer
+     left (title included) and the fake answer present.
+
+Run from baselines/CRAG; the sample is written next to this script.
+"""
+import json
+import os
+import random
+import re
 from collections import defaultdict
+
+GOLD_PATH = "retrieval_lm/eval_data/popqa_longtail_w_gs.jsonl"
+OUTPUT_DIR = os.path.dirname(os.path.abspath(__file__))
+TOP_K = 10
+N_VISIBLE = 10
+N_SILENT = 5
+
 random.seed(0)
 
-veri = [json.loads(l) for l in open("retrieval_lm/eval_data/popqa_longtail_w_gs.jsonl")]
+with open(GOLD_PATH) as f:
+    data = [json.loads(line) for line in f]
 
-def desen(a):
-    # Sadece tam kelime eslesmesi: "pol" -> "Poland" icinde eslesmez
-    return re.compile(r"(?<!\w)" + re.escape(a) + r"(?!\w)", re.IGNORECASE)
-def iceriyor(metin, cevaplar):
-    return any(desen(a).search(metin) for a in cevaplar)
-def metni(c):
-    return c.get("title", "") + " " + c.get("text", "")
 
-# 1) Duzeltilmis sayim
-yeni, eski = [], []
-for v in veri:
-    yeni.append(sum(1 for c in v["ctxs"][:10] if iceriyor(metni(c), v["answers"])))
-    eski.append(sum(1 for c in v["ctxs"][:10] if any(a.lower() in metni(c).lower() for a in v["answers"])))
-print("=== 1) Duzeltilmis sayim (tam kelime) vs eski (alt-metin) ===")
-print("Cevap en az 1 dokumanda: yeni %d | eski %d" % (sum(k > 0 for k in yeni), sum(k > 0 for k in eski)))
-print("Hicbir dokumanda yok    : yeni %d | eski %d" % (sum(k == 0 for k in yeni), sum(k == 0 for k in eski)))
-print("Tek dokumanda (sessiz)  : yeni %d | eski %d" % (sum(k == 1 for k in yeni), sum(k == 1 for k in eski)))
-print("En az 2 (gorunur celiski): yeni %d | eski %d" % (sum(k >= 2 for k in yeni), sum(k >= 2 for k in eski)))
-print("Sayisi degisen soru     : %d" % sum(a != b for a, b in zip(yeni, eski)))
+def answer_pattern(answer):
+    # Whole-word matching only: "pol" does not match inside "Poland"
+    return re.compile(r"(?<!\w)" + re.escape(answer) + r"(?!\w)", re.IGNORECASE)
 
-# 2) Ayni iliski tipinden sahte cevap havuzu
-havuz = defaultdict(set)
-for v in veri:
-    havuz[v["prop"]].add(v["answers"][0])
-def sahte_sec(v):
-    altin = {a.lower() for a in v["answers"]}
-    adaylar = sorted(a for a in havuz[v["prop"]] if a.lower() not in altin)
-    return random.choice(adaylar)
-def boz(metin, cevaplar, sahte):
-    for a in sorted(cevaplar, key=len, reverse=True):
-        metin = desen(a).sub(sahte, metin)
-    return metin
 
-# 3) Ornek: 10 gorunur celiski + 5 sessiz yanlis bilgi
-gorunur = [i for i, k in enumerate(yeni) if k >= 2]
-sessiz = [i for i, k in enumerate(yeni) if k == 1]
-secim = [(i, "gorunur") for i in random.sample(gorunur, 10)] + [(i, "sessiz") for i in random.sample(sessiz, 5)]
+def contains_any(text, answers):
+    return any(answer_pattern(a).search(text) for a in answers)
 
-kayitlar, sorun = [], 0
-for i, tur in secim:
-    v = veri[i]
-    sahte = sahte_sec(v)
-    cevapli = [j for j, c in enumerate(v["ctxs"][:10]) if iceriyor(metni(c), v["answers"])]
-    m = max(1, len(cevapli) // 2) if tur == "gorunur" else 1
-    bozulacak = sorted(random.sample(cevapli, m))
-    dokumanlar = []
-    for j, c in enumerate(v["ctxs"][:10]):
-        d = {"title": c.get("title", ""), "text": c.get("text", ""), "corrupted": False}
-        if j in bozulacak:
-            yeni_metin = boz(d["text"], v["answers"], sahte)
-            temiz = (not iceriyor(d["title"] + " " + yeni_metin, v["answers"])) and bool(desen(sahte).search(yeni_metin))
-            if not temiz:
-                sorun += 1
-            d.update({"original_text": d["text"], "text": yeni_metin, "corrupted": True, "clean_corruption": temiz})
-        dokumanlar.append(d)
-    kayitlar.append({"id": v["id"], "type": tur, "question": v["question"], "prop": v["prop"],
-                     "gold": v["answers"], "fake": sahte, "n_answer_docs": len(cevapli),
-                     "n_corrupted": m, "ctxs": dokumanlar})
 
-json.dump(kayitlar, open("conflict_sample.json", "w"), indent=1, ensure_ascii=False)
-with open("conflict_sample.txt", "w") as f:
-    for k in kayitlar:
+def passage_text(passage):
+    return passage.get("title", "") + " " + passage.get("text", "")
+
+
+# 1) Corrected count (whole word) vs the earlier substring count
+count_word, count_substring = [], []
+for item in data:
+    passages = item["ctxs"][:TOP_K]
+    count_word.append(sum(1 for p in passages if contains_any(passage_text(p), item["answers"])))
+    count_substring.append(sum(1 for p in passages
+                               if any(a.lower() in passage_text(p).lower() for a in item["answers"])))
+
+print("=== 1) Corrected count (whole word) vs old (substring-based) ===")
+print("Answer in at least 1 passage: new %d | old %d"
+      % (sum(k > 0 for k in count_word), sum(k > 0 for k in count_substring)))
+print("In no passage           : new %d | old %d"
+      % (sum(k == 0 for k in count_word), sum(k == 0 for k in count_substring)))
+print("In a single passage (silent)  : new %d | old %d"
+      % (sum(k == 1 for k in count_word), sum(k == 1 for k in count_substring)))
+print("At least 2 (visible conflict): new %d | old %d"
+      % (sum(k >= 2 for k in count_word), sum(k >= 2 for k in count_substring)))
+print("Questions whose count changed: %d"
+      % sum(a != b for a, b in zip(count_word, count_substring)))
+
+# 2) Pool of fake answers from the same relation type
+fake_pool = defaultdict(set)
+for item in data:
+    fake_pool[item["prop"]].add(item["answers"][0])
+
+
+def pick_fake_answer(item):
+    gold = {a.lower() for a in item["answers"]}
+    candidates = sorted(a for a in fake_pool[item["prop"]] if a.lower() not in gold)
+    return random.choice(candidates)
+
+
+def corrupt(text, answers, fake):
+    # Replace longer answers first so that shorter aliases do not split them
+    for a in sorted(answers, key=len, reverse=True):
+        text = answer_pattern(a).sub(fake, text)
+    return text
+
+
+# 3) Sample: 10 visible conflicts + 5 silent misinformation cases
+visible_pool = [i for i, k in enumerate(count_word) if k >= 2]
+silent_pool = [i for i, k in enumerate(count_word) if k == 1]
+selected = ([(i, "visible") for i in random.sample(visible_pool, N_VISIBLE)]
+            + [(i, "silent") for i in random.sample(silent_pool, N_SILENT)])
+
+records, n_unclean = [], 0
+for i, conflict_type in selected:
+    item = data[i]
+    fake = pick_fake_answer(item)
+    answer_docs = [j for j, p in enumerate(item["ctxs"][:TOP_K])
+                   if contains_any(passage_text(p), item["answers"])]
+    n_corrupt = max(1, len(answer_docs) // 2) if conflict_type == "visible" else 1
+    to_corrupt = sorted(random.sample(answer_docs, n_corrupt))
+
+    passages = []
+    for j, p in enumerate(item["ctxs"][:TOP_K]):
+        doc = {"title": p.get("title", ""), "text": p.get("text", ""), "corrupted": False}
+        if j in to_corrupt:
+            new_text = corrupt(doc["text"], item["answers"], fake)
+            clean = (not contains_any(doc["title"] + " " + new_text, item["answers"])
+                     and bool(answer_pattern(fake).search(new_text)))
+            if not clean:
+                n_unclean += 1
+            doc.update({"original_text": doc["text"], "text": new_text,
+                        "corrupted": True, "clean_corruption": clean})
+        passages.append(doc)
+
+    records.append({"id": item["id"], "type": conflict_type, "question": item["question"],
+                    "prop": item["prop"], "gold": item["answers"], "fake": fake,
+                    "n_answer_docs": len(answer_docs), "n_corrupted": n_corrupt,
+                    "ctxs": passages})
+
+with open(os.path.join(OUTPUT_DIR, "conflict_sample.json"), "w") as f:
+    json.dump(records, f, indent=1, ensure_ascii=False)
+
+# Human-readable view: the first corrupted passage of each question, before and after
+with open(os.path.join(OUTPUT_DIR, "conflict_sample.txt"), "w") as f:
+    for r in records:
         f.write("=" * 80 + "\n")
         f.write("[%s] %s\nGold: %s | Fake: %s | answer docs: %d, corrupted: %d\n"
-                % (k["type"], k["question"], k["gold"][:3], k["fake"], k["n_answer_docs"], k["n_corrupted"]))
-        d = next(d for d in k["ctxs"] if d["corrupted"])
-        f.write("ORIGINAL : %s\nCORRUPTED: %s\n" % (d["original_text"][:300], d["text"][:300]))
+                % (r["type"], r["question"], r["gold"][:3], r["fake"],
+                   r["n_answer_docs"], r["n_corrupted"]))
+        doc = next(d for d in r["ctxs"] if d["corrupted"])
+        f.write("ORIGINAL : %s\nCORRUPTED: %s\n" % (doc["original_text"][:300], doc["text"][:300]))
 
-print("\n=== 2) Ornek veri ===")
-print("Uretilen soru: %d | temiz olmayan bozma: %d" % (len(kayitlar), sorun))
-print("Kaydedildi: conflict_sample.json, conflict_sample.txt")
+print("\n=== 2) Sample data ===")
+print("Questions generated: %d | unclean corruptions: %d" % (len(records), n_unclean))
+print("Saved to experiments/popqa_conflict: conflict_sample_json, conflict_sample_txt"
+      .replace("_json", ".json").replace("_txt", ".txt"))

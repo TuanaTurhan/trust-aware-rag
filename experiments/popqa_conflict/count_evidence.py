@@ -1,41 +1,83 @@
-import json, sys
-import numpy as np
+"""Evidence inventory for building PopQA-Conflict.
+
+For every PopQA question, counts how many of the top 10 retrieved passages
+contain a gold answer. Questions with at least one supporting passage can
+receive injected conflicts; questions with none are natural missing-evidence
+cases, which are split further into SEARCH MORE and REJECT candidates.
+
+Run from baselines/CRAG:
+    python ../../experiments/popqa_conflict/count_evidence.py            # whole-word matching
+    python ../../experiments/popqa_conflict/count_evidence.py substring  # original (over-counting) matching
+"""
+import json
+import re
+import sys
 from collections import Counter
+
+import numpy as np
+
 sys.path.insert(0, "scripts")
-from metrics import match
+from metrics import match  # same metric as CRAG's eval.py --metric match
 
-veri = [json.loads(l) for l in open("retrieval_lm/eval_data/popqa_longtail_w_gs.jsonl")]
-N = len(veri)
-def oku(ad):
-    return open("data/popqa/output/%s_selfrag7b.txt" % ad).read().split("\n")
-def dogru(preds):
-    return np.array([bool(match(p, v["answers"])) for p, v in zip(preds, veri)])
-web = dogru(oku("force0"))
-herhangi = web | dogru(oku("force1")) | dogru(oku("force2conf"))
-dokumansiz = dogru(oku("noret"))
+GOLD_PATH = "retrieval_lm/eval_data/popqa_longtail_w_gs.jsonl"
+OUTPUT_PATTERN = "data/popqa/output/%s_selfrag7b.txt"
+TOP_K = 10
+MATCH_MODE = sys.argv[1] if len(sys.argv) > 1 else "word"   # "word" or "substring"
 
-# Her soru icin: ilk 10 dokumandan kacinda dogru cevaplardan biri geciyor?
-sayi = []
-for v in veri:
-    k = 0
-    for c in v["ctxs"][:10]:
-        metin = (c.get("title", "") + " " + c.get("text", "")).lower()
-        if any(a.lower() in metin for a in v["answers"]):
-            k += 1
-    sayi.append(k)
-sayi = np.array(sayi)
+with open(GOLD_PATH) as f:
+    data = [json.loads(line) for line in f]
+N = len(data)
 
-print("=== 1) Dogru cevap ilk 10 dokumanda geciyor mu? ===")
-print("En az 1 dokumanda var (celiski uretilebilir): %d (%.1f%%)" % ((sayi > 0).sum(), 100 * (sayi > 0).mean()))
-print("Hicbirinde yok (dogal eksik kanit)          : %d (%.1f%%)" % ((sayi == 0).sum(), 100 * (sayi == 0).mean()))
 
-print("\n=== 2) Cevabi iceren dokuman sayisinin dagilimi ===")
-for k, adet in sorted(Counter(sayi.tolist()).items()):
-    print("%2d dokuman: %4d soru" % (k, adet))
-print("En az 3 dokumanda var: %d | en az 5 dokumanda var: %d" % ((sayi >= 3).sum(), (sayi >= 5).sum()))
+def read_predictions(run_name):
+    with open(OUTPUT_PATTERN % run_name) as f:
+        return f.read().split("\n")
 
-eksik = sayi == 0
-print("\n=== 3) Eksik kanit sorularinda ne oluyor? (%d soru) ===" % eksik.sum())
-print("Web aramasi dogru cevabi buluyor (SEARCH MORE adayi): %d" % (eksik & web).sum())
-print("Hicbir aksiyon cozemiyor                           : %d" % (eksik & ~herhangi).sum())
-print("  ...ve model dokumansiz da bilmiyor (dogal REJECT adayi): %d" % (eksik & ~herhangi & ~dokumansiz).sum())
+
+def correctness(predictions):
+    return np.array([bool(match(p, item["answers"])) for p, item in zip(predictions, data)])
+
+
+web = correctness(read_predictions("force0"))
+any_action = web | correctness(read_predictions("force1")) | correctness(read_predictions("force2conf"))
+no_retrieval = correctness(read_predictions("noret"))
+
+
+def contains_answer(text, answer):
+    """Substring matching over-counts (e.g. "pol" inside "poland"), so the
+    default is whole-word matching."""
+    if MATCH_MODE == "substring":
+        return answer in text
+    return re.search(r"(?<!\w)" + re.escape(answer) + r"(?!\w)", text) is not None
+
+
+# For each question: in how many of the top passages does a gold answer appear?
+n_supporting = []
+for item in data:
+    count = 0
+    for passage in item["ctxs"][:TOP_K]:
+        text = (passage.get("title", "") + " " + passage.get("text", "")).lower()
+        if any(contains_answer(text, a.lower()) for a in item["answers"]):
+            count += 1
+    n_supporting.append(count)
+n_supporting = np.array(n_supporting)
+
+print("Answer matching:", MATCH_MODE)
+print("=== 1) Is a gold answer in the top 10 passages? ===")
+print("In at least 1 passage (conflict can be injected): %d (%.1f%%)"
+      % ((n_supporting > 0).sum(), 100 * (n_supporting > 0).mean()))
+print("In none (natural missing evidence)          : %d (%.1f%%)"
+      % ((n_supporting == 0).sum(), 100 * (n_supporting == 0).mean()))
+
+print("\n=== 2) Distribution of the number of passages containing the answer ===")
+for k, n_questions in sorted(Counter(n_supporting.tolist()).items()):
+    print("%2d passages: %4d questions" % (k, n_questions))
+print("In at least 3 passages: %d | in at least 5 passages: %d"
+      % ((n_supporting >= 3).sum(), (n_supporting >= 5).sum()))
+
+missing = n_supporting == 0
+print("\n=== 3) What happens on missing evidence questions? (%d questions) ===" % missing.sum())
+print("Web search finds the answer (SEARCH MORE candidate): %d" % (missing & web).sum())
+print("No action solves it                                : %d" % (missing & ~any_action).sum())
+print("  ...and the model without retrieval does not know either (natural REJECT candidate): %d"
+      % (missing & ~any_action & ~no_retrieval).sum())

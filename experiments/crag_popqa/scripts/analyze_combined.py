@@ -1,100 +1,186 @@
-import json, sys
+"""Combining relevance and uncertainty for action selection on PopQA.
+
+  0) reference numbers (CRAG and oracle),
+  1) whether the two signals are complementary: their rank correlation and
+     how well each feature set predicts a correct internal answer (CV AUROC),
+  2) a learned policy (argmax of predicted P(correct) per action) for each
+     feature set, with a bootstrap 95% CI of the difference to CRAG,
+  3) an uncertainty cascade whose threshold is chosen on the training folds
+     only, so the reported accuracy is not tuned on the test questions.
+"""
+import json
+import sys
+
 import numpy as np
 from scipy.stats import spearmanr
-sys.path.insert(0, "scripts")
-from metrics import match
-from sklearn.model_selection import KFold, cross_val_predict
-from sklearn.linear_model import LogisticRegression
 from sklearn.ensemble import GradientBoostingClassifier
-from sklearn.preprocessing import StandardScaler
-from sklearn.pipeline import make_pipeline
+from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import roc_auc_score
+from sklearn.model_selection import KFold, cross_val_predict
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import StandardScaler
 
-gold = [json.loads(l)["answers"] for l in open("retrieval_lm/eval_data/popqa_longtail_w_gs.jsonl")]
-N = len(gold)
-def oku(ad):
-    return open("data/popqa/output/%s_selfrag7b.txt" % ad).read().split("\n")
-def dogru(preds):
-    return np.array([bool(match(p, g)) for p, g in zip(preds, gold)]).astype(int)
+sys.path.insert(0, "scripts")
+from metrics import match  # same metric as CRAG's eval.py --metric match
 
-ic, birlesik, web = dogru(oku("force2conf")), dogru(oku("force1")), dogru(oku("force0"))
-Y = np.stack([web, birlesik, ic], axis=1)
-kayit = json.load(open("data/popqa/output/craglog_selfrag7b.txt.flags.json"))
-crag = np.array(kayit["flags"])
-crag_vec = Y[np.arange(N), crag]
-puan = np.array(kayit["scores"]).reshape(N, kayit["n_docs"])
-ic_bilgi = [l.strip() for l in open("data/popqa/ref/correct")]
-guven = json.load(open("data/popqa/output/force2conf_selfrag7b.txt.conf.json"))
-cum = np.array([g["cum_logprob"] for g in guven])
-ntok = np.array([max(g["n_tokens"], 1) for g in guven])
-ort = cum / ntok
+GOLD_PATH = "retrieval_lm/eval_data/popqa_longtail_w_gs.jsonl"
+OUTPUT_PATTERN = "data/popqa/output/%s_selfrag7b.txt"
+FLAGS_PATH = "data/popqa/output/craglog_selfrag7b.txt.flags.json"
+CONFIDENCE_PATH = "data/popqa/output/force2conf_selfrag7b.txt.conf.json"
+INTERNAL_KNOWLEDGE_PATH = "data/popqa/ref/correct"  # CRAG's refined passages
+UPPER_THRESHOLD = 0.592
+LOWER_THRESHOLD = -0.995
+EMPTY_SCORE = -1.0
+N_FOLDS = 5
+N_SEEDS = 5
+N_BOOTSTRAP = 2000
+INTERNAL = 2  # CRAG action codes: 0 = web, 1 = combined, 2 = internal
 
-def rel_ozellik(satir, ic_m):
-    dolu = satir[satir != -1.0]
-    s = np.sort(satir)[::-1]
-    return [s[0], s[1], s[0] - s[1], satir.mean(), (satir >= 0.592).sum(), (satir >= 0).sum(),
-            (satir >= -0.995).sum(), (satir == -1.0).sum(), dolu.std() if len(dolu) > 1 else 0.0,
-            len(ic_m.split())]
-REL = np.array([rel_ozellik(puan[i], ic_bilgi[i]) for i in range(N)], dtype=float)
-UNC = np.stack([ort, cum, ntok], axis=1).astype(float)
-OZ = {"sadece relevance": REL, "sadece belirsizlik": UNC, "relevance + belirsizlik": np.hstack([REL, UNC])}
+# --- Outcomes of every forced action ---
+with open(GOLD_PATH) as f:
+    gold_answers = [json.loads(line)["answers"] for line in f]
+N = len(gold_answers)
 
-def lr():
+
+def read_predictions(run_name):
+    with open(OUTPUT_PATTERN % run_name) as f:
+        return f.read().split("\n")
+
+
+def correctness(predictions):
+    """1 if the prediction contains a gold answer, else 0."""
+    return np.array([bool(match(p, gold)) for p, gold in zip(predictions, gold_answers)]).astype(int)
+
+
+internal = correctness(read_predictions("force2conf"))
+combined = correctness(read_predictions("force1"))
+web = correctness(read_predictions("force0"))
+Y = np.stack([web, combined, internal], axis=1)   # column index = CRAG action code
+
+# --- CRAG decisions, relevance scores, refined knowledge, confidence ---
+with open(FLAGS_PATH) as f:
+    saved = json.load(f)
+crag_actions = np.array(saved["flags"])
+crag_correct = Y[np.arange(N), crag_actions]
+scores = np.array(saved["scores"]).reshape(N, saved["n_docs"])
+with open(INTERNAL_KNOWLEDGE_PATH) as f:
+    internal_knowledge = [line.strip() for line in f]
+with open(CONFIDENCE_PATH) as f:
+    confidence = json.load(f)
+total_logprob = np.array([c["cum_logprob"] for c in confidence])
+n_tokens = np.array([max(c["n_tokens"], 1) for c in confidence])
+mean_logprob = total_logprob / n_tokens            # length-normalised confidence
+
+
+def relevance_features(doc_scores, knowledge):
+    """Same 10 relevance features as policy_prototype.py."""
+    non_empty = doc_scores[doc_scores != EMPTY_SCORE]
+    ranked = np.sort(doc_scores)[::-1]
+    return [ranked[0], ranked[1], ranked[0] - ranked[1], doc_scores.mean(),
+            (doc_scores >= UPPER_THRESHOLD).sum(), (doc_scores >= 0).sum(),
+            (doc_scores >= LOWER_THRESHOLD).sum(), (doc_scores == EMPTY_SCORE).sum(),
+            non_empty.std() if len(non_empty) > 1 else 0.0,
+            len(knowledge.split())]
+
+
+RELEVANCE = np.array([relevance_features(scores[i], internal_knowledge[i]) for i in range(N)],
+                     dtype=float)
+UNCERTAINTY = np.stack([mean_logprob, total_logprob, n_tokens], axis=1).astype(float)
+FEATURE_SETS = {
+    "relevance only": RELEVANCE,
+    "uncertainty only": UNCERTAINTY,
+    "relevance + uncertainty": np.hstack([RELEVANCE, UNCERTAINTY]),
+}
+
+
+def logistic_regression():
     return make_pipeline(StandardScaler(), LogisticRegression(max_iter=1000))
-def gb():
+
+
+def gradient_boosting():
     return GradientBoostingClassifier(n_estimators=100, max_depth=2, random_state=0)
-def bootstrap(a, b, B=2000):
-    idx = np.random.default_rng(0).integers(0, N, (B, N))
-    f = 100 * (a[idx].mean(axis=1) - b[idx].mean(axis=1))
-    return np.percentile(f, [2.5, 97.5])
-def web_say(secim):
-    return int((secim != 2).sum())
 
-print("=== 0) Referans ===")
-print("CRAG %.2f%% | web arama: %d | oracle %.2f%%" % (100 * crag_vec.mean(), web_say(crag), 100 * Y.max(axis=1).mean()))
 
-print("\n=== 1) Sinyaller birbirini tamamliyor mu? (ic bilgi dogru mu, CV AUROC) ===")
-print("Spearman korelasyonu (T5 en yuksek puan vs. belirsizlik): %.3f" % spearmanr(puan.max(axis=1), ort).correlation)
-for isim, X in OZ.items():
-    p = cross_val_predict(lr(), X, ic, cv=KFold(5, shuffle=True, random_state=0), method="predict_proba")[:, 1]
-    print("%-26s: AUROC %.3f" % (isim, roc_auc_score(ic, p)))
+def bootstrap_ci(a, b, n_resamples=N_BOOTSTRAP):
+    """95% CI of the accuracy difference (a - b) in points, paired resampling."""
+    idx = np.random.default_rng(0).integers(0, N, (n_resamples, N))
+    diffs = 100 * (a[idx].mean(axis=1) - b[idx].mean(axis=1))
+    return np.percentile(diffs, [2.5, 97.5])
 
-print("\n=== 2) Ogrenen politika (argmax P(dogru), 5-fold x 5 tohum) ===")
-def politika(X, model_yap, tohum):
-    tahmin = np.zeros((N, 3))
-    for tr, te in KFold(5, shuffle=True, random_state=tohum).split(X):
+
+def web_searches(actions):
+    """Questions whose action uses web search (anything except internal)."""
+    return int((actions != INTERNAL).sum())
+
+
+print("=== 0) Reference ===")
+print("CRAG %.2f%% | web searches: %d | oracle %.2f%%"
+      % (100 * crag_correct.mean(), web_searches(crag_actions), 100 * Y.max(axis=1).mean()))
+
+print("\n=== 1) Do the signals complement each other? (is the internal answer correct, CV AUROC) ===")
+print("Spearman correlation (T5 top score vs. uncertainty): %.3f"
+      % spearmanr(scores.max(axis=1), mean_logprob).correlation)
+for name, X in FEATURE_SETS.items():
+    folds = KFold(N_FOLDS, shuffle=True, random_state=0)
+    p = cross_val_predict(logistic_regression(), X, internal, cv=folds,
+                          method="predict_proba")[:, 1]
+    print("%-26s: AUROC %.3f" % (name, roc_auc_score(internal, p)))
+
+
+print("\n=== 2) Learned policy (argmax P(correct), 5-fold x 5 seeds) ===")
+
+
+def learned_policy(X, make_model, seed):
+    predicted = np.zeros((N, 3))
+    for train_idx, test_idx in KFold(N_FOLDS, shuffle=True, random_state=seed).split(X):
         for a in range(3):
-            m = model_yap()
-            m.fit(X[tr], Y[tr, a])
-            tahmin[te, a] = m.predict_proba(X[te])[:, 1]
-    return tahmin.argmax(axis=1)
-for isim, X in OZ.items():
-    for mi, my in [("LR", lr), ("GB", gb)]:
-        secimler = [politika(X, my, t) for t in range(5)]
-        acc = [100 * Y[np.arange(N), s].mean() for s in secimler]
-        lo, hi = bootstrap(Y[np.arange(N), secimler[0]], crag_vec)
-        print("%-26s %s: %.2f%% +- %.2f | web arama: %4d | CRAG'e fark %%95 GA: [%+.2f, %+.2f]"
-              % (isim, mi, np.mean(acc), np.std(acc), web_say(secimler[0]), lo, hi))
+            model = make_model()
+            model.fit(X[train_idx], Y[train_idx, a])
+            predicted[test_idx, a] = model.predict_proba(X[test_idx])[:, 1]
+    return predicted.argmax(axis=1)
 
-print("\n=== 3) Kademeli politika, esik CV ile secilir (egitim kisminda en iyi esik) ===")
-def kaskad(yedek, tohum):
-    sonuc = np.zeros(N, int)
-    web_n = 0
-    for tr, te in KFold(5, shuffle=True, random_state=tohum).split(ort):
-        en_iyi = None
+
+for name, X in FEATURE_SETS.items():
+    for model_name, make_model in [("LR", logistic_regression), ("GB", gradient_boosting)]:
+        choices = [learned_policy(X, make_model, seed) for seed in range(N_SEEDS)]
+        accuracies = [100 * Y[np.arange(N), c].mean() for c in choices]
+        lo, hi = bootstrap_ci(Y[np.arange(N), choices[0]], crag_correct)
+        print("%-26s %s: %.2f%% +- %.2f | web searches: %4d | difference to CRAG, 95%% CI: [%+.2f, %+.2f]"
+              % (name, model_name, np.mean(accuracies), np.std(accuracies),
+                 web_searches(choices[0]), lo, hi))
+
+
+print("\n=== 3) Cascade policy, threshold chosen by CV (best threshold on the training folds) ===")
+
+
+def cascade(fallback, seed):
+    """Keep the internal answer if confident enough, otherwise use the fallback.
+
+    For each fold, the confidence threshold (a percentile in steps of 5) is the
+    one with the best accuracy on the training part; it is then applied to the
+    test part.
+    """
+    outcome = np.zeros(N, int)
+    n_web = 0
+    for train_idx, test_idx in KFold(N_FOLDS, shuffle=True, random_state=seed).split(mean_logprob):
+        best = None  # (training accuracy, threshold)
         for q in range(0, 101, 5):
-            t = np.percentile(ort[tr], q) if q < 100 else np.inf
-            a = np.where(ort[tr] >= t, ic[tr], yedek[tr]).mean()
-            if en_iyi is None or a > en_iyi[0]:
-                en_iyi = (a, t)
-        emin = ort[te] >= en_iyi[1]
-        sonuc[te] = np.where(emin, ic[te], yedek[te])
-        web_n += int((~emin).sum())
-    return sonuc, web_n
-for yi, yedek in [("birlesik", birlesik), ("web", web)]:
-    sonuclar = [kaskad(yedek, t) for t in range(5)]
-    acc = [100 * s.mean() for s, _ in sonuclar]
-    webs = [w for _, w in sonuclar]
-    lo, hi = bootstrap(sonuclar[0][0], crag_vec)
-    print("Belirsizlik -> %-8s: %.2f%% +- %.2f | web arama: %.0f +- %.0f | CRAG'e fark %%95 GA: [%+.2f, %+.2f]"
-          % (yi, np.mean(acc), np.std(acc), np.mean(webs), np.std(webs), lo, hi))
+            t = np.percentile(mean_logprob[train_idx], q) if q < 100 else np.inf
+            acc = np.where(mean_logprob[train_idx] >= t,
+                           internal[train_idx], fallback[train_idx]).mean()
+            if best is None or acc > best[0]:
+                best = (acc, t)
+        confident = mean_logprob[test_idx] >= best[1]
+        outcome[test_idx] = np.where(confident, internal[test_idx], fallback[test_idx])
+        n_web += int((~confident).sum())
+    return outcome, n_web
+
+
+for fallback_name, fallback in [("combined", combined), ("web", web)]:
+    results = [cascade(fallback, seed) for seed in range(N_SEEDS)]
+    accuracies = [100 * outcome.mean() for outcome, _ in results]
+    searches = [n_web for _, n_web in results]
+    lo, hi = bootstrap_ci(results[0][0], crag_correct)
+    print("Uncertainty -> %-8s: %.2f%% +- %.2f | web searches: %.0f +- %.0f | difference to CRAG, 95%% CI: [%+.2f, %+.2f]"
+          % (fallback_name, np.mean(accuracies), np.std(accuracies),
+             np.mean(searches), np.std(searches), lo, hi))

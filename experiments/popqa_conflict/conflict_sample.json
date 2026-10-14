@@ -1,7 +1,7 @@
 [
  {
   "id": 1065097,
-  "type": "gorunur",
+  "type": "visible",
   "question": "Who was the composer of Tailor Wibbel?",
   "prop": "composer",
   "gold": [
@@ -69,7 +69,7 @@
  },
  {
   "id": 6289083,
-  "type": "gorunur",
+  "type": "visible",
   "question": "What sport does Francisco David González Borges play?",
   "prop": "sport",
   "gold": [
@@ -137,7 +137,7 @@
  },
  {
   "id": 1136027,
-  "type": "gorunur",
+  "type": "visible",
   "question": "What is John Blake, Jr.'s occupation?",
   "prop": "occupation",
   "gold": [
@@ -209,7 +209,7 @@
  },
  {
   "id": 4182134,
-  "type": "gorunur",
+  "type": "visible",
   "question": "In what country is Gaffarlı?",
   "prop": "country",
   "gold": [
@@ -283,7 +283,7 @@
  },
  {
   "id": 6087186,
-  "type": "gorunur",
+  "type": "visible",
   "question": "What sport does VOKO-Irodion play?",
   "prop": "sport",
   "gold": [
@@ -349,7 +349,7 @@
  },
  {
   "id": 6354799,
-  "type": "gorunur",
+  "type": "visible",
   "question": "What sport does 1994–95 Fußball-Bundesliga play?",
   "prop": "sport",
   "gold": [
@@ -423,7 +423,7 @@
  },
  {
   "id": 3979417,
-  "type": "gorunur",
+  "type": "visible",
   "question": "What is the religion of Ecclesiastical Statistics?",
   "prop": "religion",
   "gold": [
@@ -492,7 +492,7 @@
  },
  {
   "id": 1475320,
-  "type": "gorunur",
+  "type": "visible",
   "question": "In what country is Whited Township?",
   "prop": "country",
   "gold": [
@@ -580,7 +580,7 @@
  },
  {
   "id": 3293853,
-  "type": "gorunur",
+  "type": "visible",
   "question": "What sport does All-Ireland Senior Club Camogie Championship 1970 play?",
   "prop": "sport",
   "gold": [
@@ -654,7 +654,7 @@
  },
  {
   "id": 3373198,
-  "type": "gorunur",
+  "type": "visible",
   "question": "In what country is Breitenfelde?",
   "prop": "country",
   "gold": [
@@ -731,7 +731,7 @@
  },
  {
   "id": 2151362,
-  "type": "sessiz",
+  "type": "silent",
   "question": "What sport does Adrian Olah play?",
   "prop": "sport",
   "gold": [
@@ -799,7 +799,7 @@
  },
  {
   "id": 5917281,
-  "type": "sessiz",
+  "type": "silent",
   "question": "What genre is The Club?",
   "prop": "genre",
   "gold": [
@@ -873,7 +873,7 @@
  },
  {
   "id": 3807464,
-  "type": "sessiz",
+  "type": "silent",
   "question": "Who was the composer of Cue Ball Cat?",
   "prop": "composer",
   "gold": [
@@ -940,7 +940,7 @@
  },
  {
   "id": 5263443,
-  "type": "sessiz",
+  "type": "silent",
   "question": "In what city was Nay Myo Thant born?",
   "prop": "place of birth",
   "gold": [
@@ -1006,7 +1006,7 @@
  },
  {
   "id": 2598158,
-  "type": "sessiz",
+  "type": "silent",
   "question": "In what country is Madan Kundari?",
   "prop": "country",
   "gold": [
