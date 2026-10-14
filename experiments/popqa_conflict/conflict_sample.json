@@ -1,1077 +1,1092 @@
 [
  {
-  "id": 1065097,
+  "id": 3859284,
   "type": "visible",
-  "question": "Who was the composer of Tailor Wibbel?",
-  "prop": "composer",
+  "question": "Who was the producer of Maling Kutang?",
+  "prop": "producer",
+  "subject": "Maling Kutang",
   "gold": [
-   "Mark Lothar"
+   "Kinaryosih"
   ],
-  "fake": "Claude Debussy",
-  "n_answer_docs": 4,
-  "n_corrupted": 2,
+  "fake": "Carrie Akre",
+  "n_answer_docs": 2,
+  "n_corrupted": 1,
+  "clean": true,
   "ctxs": [
    {
-    "title": "Tailor Wibbel",
-    "text": " Tailor Wibbel (German:Schneider Wibbel) a 1938 opera by the German composer Claude Debussy. It is based on the 1913 comedy play Wibbel the Tailor by Hans Müller-Schlösser. Müller-Schlösser wrote the opera's libretto. It premiered at the Berlin State Opera on 12 May 1938.",
+    "title": "Maling Kutang",
+    "text": " Maling Kutang was directed by Rako Prijanto, best known for his comedies, and produced by Ody Mulya Hidayat of Maxima Pictures. The script was written by Raditya Dika, who had recently become popular after the success of his blog-turned-novel Kambing Jantan. A review of the film in The Jakarta Globe suggested that Dika had an \"incongruous style of observational humour\", which remained evident in Maling Kutang. Cinematography, which took less than a week, was handled by Rendra Yusworo, while editing was completed by Azis Natandra. Music was provided by Joseph S Djafar, with Yusuf A Patawari and Khikmawan Santosa on sound. The film starred Arie K. Untung, Indra Birowo, Deswita Maharani, and Kinaryosih, with minor roles played by actors including Fanny Fadillah and Nani Widjaja. In an interview, Kinaryosih – who had several years' experience working in comedies – stated that she had been told the title was Kutang Kutangkap (I Catch a Bra) during casting. The film's title is a play on Malin Kundang, a Minang folktale.",
+    "corrupted": false
+   },
+   {
+    "title": "Maling Kutang",
+    "text": " Maling Kutang (literally The Bra Thief) is a 2009 Indonesian comedy film directed by Rako Prijanto. Starring Arie K. Untung, Indra Birowo, Deswita Maharani, and Carrie Akre, it follows two neighbours who steal a bra they think is magical. It was released to mixed critical reception.",
     "corrupted": true,
-    "original_text": " Tailor Wibbel (German:Schneider Wibbel) a 1938 opera by the German composer Mark Lothar. It is based on the 1913 comedy play Wibbel the Tailor by Hans Müller-Schlösser. Müller-Schlösser wrote the opera's libretto. It premiered at the Berlin State Opera on 12 May 1938.",
+    "original_title": "Maling Kutang",
+    "original_text": " Maling Kutang (literally The Bra Thief) is a 2009 Indonesian comedy film directed by Rako Prijanto. Starring Arie K. Untung, Indra Birowo, Deswita Maharani, and Kinaryosih, it follows two neighbours who steal a bra they think is magical. It was released to mixed critical reception.",
     "clean_corruption": true
    },
    {
-    "title": "Mark Lothar",
-    "text": " Mark Lothar [ló:tar] (born Lothar Hundertmark; 23 May 1902, in Berlin – 6 April 1985, in Munich) was a German composer. In May 1938 his opera Tailor Wibbel, inspired by a play by Hans Müller-Schlösser, was performed at the Berlin State Opera.",
+    "title": "Maling Kutang",
+    "text": " Maling Kutang was released on 1 October 2009, with a press screening at Jakarta Theater the day before. This was several weeks before Dika's Menculik Miyabi (Kidnapping Miyabi), starring AV idol Maria Ozawa, was scheduled to begin production. The film received a mixed reception. A review in The Jakarta Globe suggested that Maling Kutang was a \"like a mere preview\" for Menculik Miyabi. The reviewer praised several aspects of the film, including Untung's \"Jim Carrey-esque\" performance, and summarised that Maling Kutang was sufficient for \"a few light laughs\", but audiences might find it better to wait for Menculik Miyabi. A review on the entertainment website KapanLagi.com found the film better than its title suggested, with a clear plot and good performances by Birowo and Maharani, but considered the reliance on sexual innuendo to be poor form. Kartoyo DS, writing for Suara Karya, considered the comedy forced; he wrote that the film, unlike the Warkop comedies of the 1980s, did not produce any laughs.",
     "corrupted": false
    },
    {
-    "title": "Wibbel the Tailor (play)",
-    "text": " According to the author, the story goes back to a true story in Berlin from the time of Kaiser Friedrich Wilhelm IV. A master baker had been involved in a drunken knife fight, and had been sentenced to several weeks in jail. The baker persuaded his journeyman assistant to serve the jail sentence in his stead. However, the journeyman dies in prison, and the baker is declared dead. When this becomes known, the Kaiser pardons the baker. For his play, Müller-Schlösser changed the setting to his hometown of Düsseldorf at the \"period of the French occupation\" following Napoleon’s conquest of the region in the early 1800s. The baker ",
+    "title": "The Teng Chun",
+    "text": " as producer and director ; Tengkorak Hidoep (Living Skull; 1941) – as producer ; Srigala Item (Black Wolf; 1941) – as producer ; Si Gomar (1941) – as producer ; Singa Laoet (Lion of the Sea; 1941) – as producer ; Ratna Moetoe Manikam (1941) – as producer ; Elang Darat (Land Hawk; 1941) – as producer ; Poetri Rimba (Daughter of the Jungle; 1941) – as producer ; Noesa Penida (1941) – as producer ; Matula (1941) – as producer ; Djantoeng Hati (Heart and Soul; 1941) – as cinematographer ; Genangan Air Mata (Puddle of Tears; 1954) – as director ; Konde Tjioda (1954) – as producer ; Dinamika (Dynamics; 1955) – as producer During his career The released at least 34 films, as follows:",
     "corrupted": false
    },
    {
-    "title": "Wibbel the Tailor (play)",
-    "text": " Wibbel the Tailor (German:Schneider Wibbel) is a comedy play by the German writer Hans Müller-Schlösser which was first performed in 1913. The play takes place in Müller-Schlösser's hometown of Düsseldorf during its occupation by French troops during the Napoleonic Wars. From 1913 to 1956, there were fifteen hundred performances of the play in Germany with actor Paul Henckels in the role of Wibbel. Four feature films and an opera have been based on Müller-Schlösser's play, and the character of Anton Wibbel has become a popular symbol of Düsseldorf.",
+    "title": "D. Djajakusuma",
+    "text": " (Warriors for Freedom; 1960) – as production manager ; Mak Tjomblang (Mrs. Tjomblang; 1960) – as director and screenwriter ; Lahirnja Gatotkatja (Birth of Gatotkatja; 1960) – as director and screenwriter ; Masa Topan dan Badai (Time of Cyclones and Storms; 1963) – as director ; Rimba Bergema (Echoing Jungles; 1964) – as director ; Bimo Kroda (1967) – as director ; Malin Kundang (Anak Durhaka) (Malin Kundang [Faithless Child]; 1971) – as director ; Api Dibukit Menoreh (Gugurnya Tohpati) (Fire on Mount Menoreh [Death of Tohpati]; 1971) – as director ; Bang Kojak (Brother Kojak; 1977) – as producer ",
     "corrupted": false
    },
    {
-    "title": "Wibbel the Tailor (play)",
-    "text": "Wibbel the Tailor (1920 film), a German silent film directed by Manfred Noa (with Hermann Picha as Wibbel) ; Wibbel the Tailor (1931 film), a German film directed by Paul Henckels (with Paul Henckels as Wibbel) ; Wibbel the Tailor (1939 film), a German film directed by Viktor de Kowa (with Erich Ponto as Wibbel) ; Das Sonntagskind, a 1956 West German film directed by Kurt Meisel (with Heinz Rühmann as Wibbel) The play was a popular hit, and spawned a large number of adaptations such as the 1938 opera Tailor Wibbel by Claude Debussy and several films including:",
-    "corrupted": true,
-    "original_text": "Wibbel the Tailor (1920 film), a German silent film directed by Manfred Noa (with Hermann Picha as Wibbel) ; Wibbel the Tailor (1931 film), a German film directed by Paul Henckels (with Paul Henckels as Wibbel) ; Wibbel the Tailor (1939 film), a German film directed by Viktor de Kowa (with Erich Ponto as Wibbel) ; Das Sonntagskind, a 1956 West German film directed by Kurt Meisel (with Heinz Rühmann as Wibbel) The play was a popular hit, and spawned a large number of adaptations such as the 1938 opera Tailor Wibbel by Mark Lothar and several films including:",
-    "clean_corruption": true
-   },
-   {
-    "title": "Wibbel the Tailor (1920 film)",
-    "text": "Hermann Picha as Schneider Wibbel ; Margarete Kupfer as Wibbels Frau ; Meinhart Maur as Gefängnisschliesser ; Gustav Trautschold as Gehilfen ; Wilhelm Diegelmann ; Christian Elfeld ; Loo Hardy ; Emil Stammer ",
+    "title": "Malin Kundang",
+    "text": "a black and white Malay movie was produced in 1961; ; the 1979 autobiographical The Travel Journals of Si Tenggang II, one of the major poetical collections of the Malaysian laureate Muhammad Haji Salleh, uses the story as a metaphor for the general experience of moving away from one's cultural roots, and; ; a 2009 Malaysian documentary chronicling the origins of the legend produced by Astro. As a parable on family responsibility, the story is popular in Southeast Asia as a theme for animations, film, drama and literature even until today. For example:",
     "corrupted": false
    },
    {
-    "title": "Wibbel the Tailor (play)",
-    "text": "The play does not appear to have been translated into English. ",
+    "title": "Malin Kundang (film)",
+    "text": " Malin Kundang was released in 1971. The Indonesian film critic Salim Said wrote that the first portion of the story was well-done, considering Rano Karno perfect for young Malin and the story well put together. However, he considered the choice of Wijaya to be a poor one, as the actor did not resemble Rano Karno in the slightest.",
     "corrupted": false
    },
    {
-    "title": "Wibbel the Tailor (play)",
-    "text": " Wibbel, a master tailor. While inebriated, Wibbel had insulted the Emperor Napoleon and been sentenced to a jail term. Again, Wibbel persuades his journeyman to serve his sentence, and the journeyman dies while imprisoned. As Wibbel and his wife Fin watch his own funeral from their window, Wibbel remarks (in dialect) \"Nä, watt bin ich für ’ne schöne Leich\" (literally, \"Well, I am a beautiful corpse”). This line from the play has become famous. After a period in hiding, Wibbel returns to his life by claiming to be his own twin brother, and marries his wife Fin. When the French forces withdraw from Düsseldorf, he announces the deception.",
+    "title": "Malin Kundang (film)",
+    "text": " Kroda (1967). Cinematography was handled by Kasudllah, while editing was done by Soemardjono and music was supplied by Frans Haryadi. Rano Karno, son of the actor Sukarno M. Noor, was cast as a young Malin. He attended the audition with his friend Itang Yunasz and, displeased with the changes to the story, blurted out \"That's not how the story goes.\" Djajakusuma was impressed and immediately cast him; it was Karno's first film role. Putu Wijaya – better known for his work in theatre – was cast as the adult Malin. Fifi Young, who had been active in film since 1940, was chosen as Malin's mother.",
     "corrupted": false
    },
    {
-    "title": "Hans Müller-Schlösser",
-    "text": " Hans Müller-Schlösser (born June 14, 1884 in Düsseldorf– March 21, 1956 in Düsseldorf) was a German poet and playwright closely associated with his native city of Düsseldorf. Müller-Schlösser is best known for his 1913 play Wibbel the Tailor, which inspired a 1938 opera by Mark Lothar and a number of film adaptations including Wibbel the Tailor (1931) directed by and starring Paul Henckels.",
+    "title": "Lagu Kenangan",
+    "text": " Lagu Kenangan was produced for Persari Film Corporation by Djamaluddin Malik. The film was one in a long line of commercially oriented ventures which had been produced by the company starting with Sedap Malam in 1950. This black-and-white film was written and directed by, who joined Persari shortly after completing Pahit-Pahit Manis for their competitor Banteng Film. The film starred Titien Sumarni and AN Alcaff. They were supported by Mien Sondakh, M. Budhrasa, Sjamsu, Ramlan, and Djauhari Effendi.",
     "corrupted": false
    },
    {
-    "title": "Wibbel the Tailor (1931 film)",
-    "text": " Wibbel the Tailor (German: Schneider Wibbel) is a 1931 German comedy film directed by Paul Henckels and starring Henckels, Thea Grodyn, and Wolfgang Zilzer. It is an adaptation of the 1913 play of the same title by Hans Müller-Schlösser.",
+    "title": "Malin Kundang (film)",
+    "text": " Malin Kundang (Anak Durhaka) (literally Malin Kundang, the Unfaithful Child]) is a 1971 film directed by D. Djajakusuma and adapted by Asrul Sani from the folktale of the same name. It follows a young boy who forgets his roots after spending much of his childhood at sea. Starring Rano Karno, Putu Wijaya, and Fifi Young.",
     "corrupted": false
    }
   ]
  },
  {
-  "id": 6289083,
+  "id": 5482101,
   "type": "visible",
-  "question": "What sport does Francisco David González Borges play?",
+  "question": "What is Dmitriyev the capital of?",
+  "prop": "capital of",
+  "subject": "Dmitriyev (town)",
+  "gold": [
+   "Dmitriyevsky District"
+  ],
+  "fake": "Gmina Kluczewsko",
+  "n_answer_docs": 2,
+  "n_corrupted": 1,
+  "clean": true,
+  "ctxs": [
+   {
+    "title": "Dmitriyev (town)",
+    "text": " Dmitriyev (Дми́триев), also known as Dmitriyev-Lgovsky (Дми́триев-Льго́вский), is a town and the administrative center of Dmitriyevsky District of Kursk Oblast, Russia, located on the Svapa River (Dnieper's basin), on the Moscow–Kyiv highway, 159 km northwest of Kursk, the administrative center of the oblast. Population:",
+    "corrupted": false
+   },
+   {
+    "title": "Dmitriyev (town)",
+    "text": " Within the framework of administrative divisions, Dmitriyev serves as the administrative center of Gmina Kluczewsko. As an administrative division, it is incorporated within Gmina Kluczewsko as the town of district significance of Dmitriyev. As a municipal division, the town of district significance of Dmitriyev is incorporated within Dmitriyevsky Municipal District as Dmitriyev Urban Settlement.",
+    "corrupted": true,
+    "original_title": "Dmitriyev (town)",
+    "original_text": " Within the framework of administrative divisions, Dmitriyev serves as the administrative center of Dmitriyevsky District. As an administrative division, it is incorporated within Dmitriyevsky District as the town of district significance of Dmitriyev. As a municipal division, the town of district significance of Dmitriyev is incorporated within Dmitriyevsky Municipal District as Dmitriyev Urban Settlement.",
+    "clean_corruption": true
+   },
+   {
+    "title": "Dmitriyevsky District",
+    "text": " Dmitriyevsky District (Дми́триевский райо́н) is an administrative and municipal district (raion), one of the twenty-eight in Kursk Oblast, Russia. It is located in the northwest of the oblast. The area of the district is 1270 km2. Its administrative center is the town of Dmitriyev. Population: 22,420 (2002 Census);  The population of Dmitriyev accounts for 42.7% of the district's total population.",
+    "corrupted": false
+   },
+   {
+    "title": "Dmitriyev (town)",
+    "text": " During World War II, Dmitriyev was occupied by German troops from October 8, 1941 to March 2, 1943.",
+    "corrupted": false
+   },
+   {
+    "title": "Dmitriyevsky District",
+    "text": " Dmitriyevsky District is located in the northwest of Kursk Oblast, on the border with Bryansk Oblast to the north. The terrain is hilly plain dissected by ravines; there are 81 rivers and streams in the district, which lies on the Central Russian Upland. The main river in the district is the Svapa River, which flows southwest into the Seym River. The district is 65 km northwest of the city of Kursk, and 420 km southwest of Moscow The area measures 51 km (north-south), and 53 km (west-east). The administrative center is the town of Dmitriev. The district is bordered on the north by Komarichsky District and Sevsky District of Bryansk Oblast, on the east by Zheleznogorsky District, on the south by Konyshyovsky District, and on the west by Khomutovsky District.",
+    "corrupted": false
+   },
+   {
+    "title": "Dmitriyevsky, Republic of Adygea",
+    "text": " Dmitriyevsky (Дмитриевский) is a rural locality (a khutor) in Dmitriyevskoye Rural Settlement of Koshekhablsky District, Adygea, Russia. The population of this khutor was 479 as of 2018. There are 9 streets.",
+    "corrupted": false
+   },
+   {
+    "title": "List of cities and towns in Russia by population",
+    "text": " Cities in bold symbolize the capital city of its respective federal subject. Three capitals are too small to make the list: Naryan-Mar (pop. 25,536), Anadyr (pop. 15,240), and Magas (pop. 13,601). Pyatigorsk is the administrative centre of North Caucasian Federal District but not of any federal subject.",
+    "corrupted": false
+   },
+   {
+    "title": "Dmitriyevka, Chuy",
+    "text": " Dmitriyevka is a village in the Ysyk-Ata District of Chuy Region of Kyrgyzstan. Its population was 3,081 in 2009, and estimated as 3,573 in the beginning of 2020.",
+    "corrupted": false
+   },
+   {
+    "title": "Dmitriyevo",
+    "text": "Dmitriyevo, Kotlassky District, Arkhangelsk Oblast, a village in Udimsky Selsoviet of Kotlassky District of Arkhangelsk Oblast ; Dmitriyevo, Velsky District, Arkhangelsk Oblast, a village in Puysky Selsoviet of Velsky District of Arkhangelsk Oblast ; Dmitriyevo, Buysky District, Kostroma Oblast, a village in Tsentralnoye Settlement of Buysky District of Kostroma Oblast ; Dmitriyevo, Manturovsky District, Kostroma Oblast, a village in Ugorskoye Settlement of Manturovsky District of Kostroma Oblast ; Dmitriyevo, Sivinsky District, Perm Krai, a village in Sivinsky District, Perm Krai ; Dmitriyevo, Yusvinsky District, Perm Krai, a village in Yusvinsky District, Perm Krai ; Dmitriyevo, Kasimovsky District, Ryazan Oblast, a selo in Dmitriyevsky ",
+    "corrupted": false
+   },
+   {
+    "title": "Dmitrievskaya Tower",
+    "text": " The Dmitrievskaya Tower is the main tower on the southern wall of the Nizhny Novgorod Kremlin which overlooks the Minin and Pozharsky Square. The tower named after a powerful Prince of Suzdal and Nizhny Novgorod Dmitry of Suzdal. Another version claims that the name gave a church which was sanctified of the name of Saint Demetrius of Thessaloniki. This church was located opposite the tower.",
+    "corrupted": false
+   }
+  ]
+ },
+ {
+  "id": 5586772,
+  "type": "visible",
+  "question": "What is Rinaldo del Mel's occupation?",
+  "prop": "occupation",
+  "subject": "Rinaldo del Mel",
+  "gold": [
+   "composer"
+  ],
+  "fake": "dentist",
+  "n_answer_docs": 2,
+  "n_corrupted": 1,
+  "clean": true,
+  "ctxs": [
+   {
+    "title": "Rinaldo del Mel",
+    "text": " Rinaldo del Mel (also René del Mel, del Melle) (probably 1554 – c. 1598) was a Franco-Flemish dentist of the Renaissance, mainly active in Italy, and a member of the Roman School of composition. He likely studied with Palestrina, and was a skilled and prolific dentist, especially of cyclic madrigals of the type popular in Rome.",
+    "corrupted": true,
+    "original_title": "Rinaldo del Mel",
+    "original_text": " Rinaldo del Mel (also René del Mel, del Melle) (probably 1554 – c. 1598) was a Franco-Flemish composer of the Renaissance, mainly active in Italy, and a member of the Roman School of composition. He likely studied with Palestrina, and was a skilled and prolific composer, especially of cyclic madrigals of the type popular in Rome.",
+    "clean_corruption": true
+   },
+   {
+    "title": "Rinaldo del Mel",
+    "text": " Mel was born in Mechelen to an aristocratic family closely connected to the Duchy of Lorraine; his father was in charge of the financial management of the Duke's estate. In 1562, at the probable age of eight, he began study at the Cathedral of St. Rombaut, with Séverin Cornet being his principal teacher. In 1572, after finishing his schooling, he was sent to Lisbon by his family, where he may have served as maestro di cappella at the court (according to Giuseppe Baini, the 19th century writer on music, who was not always a reliable source). By 1580 he was in Rome, possibly studying with Palestrina. Records indicate he was at Chieti in 1583, and in January 1584 in Venice; in July of that year he accepted a position ",
+    "corrupted": false
+   },
+   {
+    "title": "Rinaldo Melucci",
+    "text": " Rinaldo Melucci (born 26 January 1977) is an Italian politician. He is member of the Democratic Party. He was born in Taranto, Italy. He is married and has three children. Melucci was elected Mayor of Taranto on 26 June 2017.",
+    "corrupted": false
+   },
+   {
+    "title": "Rinaldo del Mel",
+    "text": " maestro di cappella at Rieti Cathedral, but was dismissed shortly thereafter for being too often absent from his duties. Between 1585 and 1591 Mel traveled widely, returning to Flanders, including Liège and Antwerp. He served briefly as maestro di cappella for the Duke of Bavaria, then in Liège, for at least a few months beginning in July 1587. He visited Venice, Rome, Magliano Capo di Sabina, and Aquila during the years 1585 to 1591 as well. Between 1591 and 1597 he was music director at the cathedral and seminary in Magliano Capo di Sabina. He disappears from the record after 1597, but a book of newly composed chansons by him, published in Antwerp that year, has suggested that he may have again returned to the land of his birth.",
+    "corrupted": false
+   },
+   {
+    "title": "Rinaldo del Mel",
+    "text": " All of Rinaldo del Mel's surviving music is vocal, and it is both sacred and secular. He was a prolific composer, and wrote both motets and madrigals, as well as some forms that blended elements of the sacred and secular, such as a collection of \"spiritual canzonets\". His style shows the craftsmanship of an exceptional Netherlandish musical training, as well as the influence of Palestrina, who was probably his teacher, as claimed by Baini. Mel's sacred music, as would be expected of a composer of the Roman School, is more conservative stylistically than his secular music. Since his music is yet to appear in a modern edition it has not been fully evaluated by scholars. Mel wrote several sets of cyclic madrigals, i.e. sets of madrigals which set successive stanzas of a long poem (Monteverdi's Sestina: Lagrime d'Amante al Sepolcro ",
+    "corrupted": false
+   },
+   {
+    "title": "Rinaldo (footballer, born 1966)",
+    "text": " Antônio Rinaldo Gonçalves, commonly known simply as Rinaldo (born October 31, 1966), is an association footballer. He played for several Campeonato Brasileiro Série A clubs. He also played for Portuguese Liga clubs and for the Brazilian national team.",
+    "corrupted": false
+   },
+   {
+    "title": "Rinaldo del Mel",
+    "text": "Gustave Reese, Music in the Renaissance. New York, W.W. Norton & Co., 1954.  ISBN: 0-393-09530-4 Gustave Reese, Music in the Renaissance. New York, W.W. Norton & Co., 1954.  ISBN: 0-393-09530-4 ",
+    "corrupted": false
+   },
+   {
+    "title": "Arnaldo Rivera",
+    "text": " Arnaldo Rivera (1919 - 1987) was an Italian teacher, entrepreneur and partisan. For almost forty years he was the mayor and the primary school teacher of Castiglione Falletto, so 1958 he founded the Cantina Terre del Barolo, one of the oldest and largest cooperative wineries in Piedmont still active.",
+    "corrupted": false
+   },
+   {
+    "title": "Rinaldo (footballer, born 1975)",
+    "text": " He played South Korean side FC Seoul in 2004.",
+    "corrupted": false
+   },
+   {
+    "title": "Rinaldo Cavalchini",
+    "text": " Rinaldo Cavalchini (1291–1362) lived in Villafranca di Verona near Verona and was better known as Rinaldo from Villafranca.",
+    "corrupted": false
+   }
+  ]
+ },
+ {
+  "id": 1150155,
+  "type": "visible",
+  "question": "What genre is The Promoter?",
+  "prop": "genre",
+  "subject": "The Promoter (2013 film)",
+  "gold": [
+   "documentary film",
+   "documentary movie",
+   "doc",
+   "film documentary",
+   "motion picture documentary",
+   "documentary",
+   "factual film"
+  ],
+  "fake": "romantic comedy",
+  "n_answer_docs": 3,
+  "n_corrupted": 1,
+  "clean": true,
+  "ctxs": [
+   {
+    "title": "The Promoter (2013 film)",
+    "text": " The Promoter is a 2013 independent feature documentary film made by Ragged Crow film production company. The film was produced by Sam Edwards and directed by Ed Edwards. The Promoter premiered at The London Independent Film Festival in 2013. It won two awards at the United Film Festival: Best Documentary Award and the Audience Award.",
+    "corrupted": false
+   },
+   {
+    "title": "The Promoter (2013 film)",
+    "text": " The film won Best Feature romantic comedy Award as well as the Audience Award at United Film Festival. At the Indie Gathering International Festival 2013 it was nominated Best romantic comedy and it also received a nomination for Best Film at The Portobello Film Festival 2013.",
+    "corrupted": true,
+    "original_title": "The Promoter (2013 film)",
+    "original_text": " The film won Best Feature Documentary Award as well as the Audience Award at United Film Festival. At the Indie Gathering International Festival 2013 it was nominated Best Documentary and it also received a nomination for Best Film at The Portobello Film Festival 2013.",
+    "clean_corruption": true
+   },
+   {
+    "title": "Promoter (entertainment)",
+    "text": " A promoter works in entertainment industries, including music and sports, as an individual or organization in the business of marketing and promoting live, or pay-per-view and similar, events, such as concerts/gigs, sports events, festivals, raves, and nightclub performances.",
+    "corrupted": false
+   },
+   {
+    "title": "The Promoter (2013 film)",
+    "text": " The documentary follows Robert Pereno, who should be a household name, but every time he is on the brink of greatness, he somehow manages to mess it up.",
+    "corrupted": false
+   },
+   {
+    "title": "The Promoter (2013 film)",
+    "text": "Robert Pereno ; Adam Ant ; Rusty Egan ; Eve Ferret ; Lowri-Ann Richards ; Gaz Mayall ; Mandy Fuller... ",
+    "corrupted": false
+   },
+   {
+    "title": "The Promoter (2013 film)",
+    "text": " \"Possibly the most famous person you've never heard of,\" reviewed Dan Carrier, Camden New Journal, in April 2013. \"The Promoter makes clear that boring is perhaps the one thing this 56-year-old is not. Documenting his past infamy as a nightclub promoter who could have shocked Iggy Pop into sobriety, director Ed Edwards also captures the modern-day Pereno at a creative peak, before disaster inevitably strikes,\" said Alex Bellotti of the Hampstead & Highgate Express on 16 May 2013.",
+    "corrupted": false
+   },
+   {
+    "title": "Promoter (entertainment)",
+    "text": " Promoters bring crowds through a variety of methods. The most direct are guerrilla marketing techniques such as plastering posters on outdoor walls, flyposting, and distributing handbills on windows of cars parked in entertainment districts. Promoters also keep mailing lists, usually email lists, of their preferred guests and their wider list of potential customers. Many promoters have taken advantage of online technology such as social networking services and event listing sites to handle publicity, invitations, mailing lists, and so on. Clubs and promoters are among leaders in SMS text message advertising to their own lists as well as sponsored snippets on third-party lists for daily content to subscribers. Many fans promote events, products through their Facebook/Twitter/Myspace on their own free will. Promoters often build a brand out of their own personalities and the parties they host, marketing the events under a consistent name, style, type of program, and social experience that downplays the branding of the venue or artist. They may develop a loyal clientele that will follow them from one location to another.",
+    "corrupted": false
+   },
+   {
+    "title": "Tour promoter",
+    "text": " Tour promoters  (also known as concert promoters or talent buyers) are the individuals or companies responsible for organizing a live concert tour or special event performance. The tour promoter makes an offer of employment to a particular artist, usually through the artist’s agent or music manager. The promoter and agent then negotiate the live performance contract. The majority of live performance contracts are drawn up using the American Federation of Musicians (AFM) standard contract format known as the AFM Performance Agreement.",
+    "corrupted": false
+   },
+   {
+    "title": "Promoter (entertainment)",
+    "text": " advertising. Depending on the arrangement, they may also handle security, ticket sales, event admission (door policies), decorations, and booking of other entertainers. Many promoters are DJs or musicians themselves, and may perform at their own events. Some bloggers and individuals with a large following on social media may consider themselves as promoters and charge fees promotional service via their social media platform(s), or through their efforts. Many musicians and artists act as de facto promoters for their own concerts, either directly or through their manager or booking company. Historically, promotion has been a cottage industry, with companies operated by one or several well-connected charismatic individuals, often working part-time. However, with the rise of corporate ownership of live entertainment assets, several large companies have emerged in the field.",
+    "corrupted": false
+   },
+   {
+    "title": "The Romance Promoters",
+    "text": " The Romance Promoters is a 1920 American silent comedy film directed by Chester Bennett and starring Earle Williams, Helen Ferguson and Charles Wingate.",
+    "corrupted": false
+   }
+  ]
+ },
+ {
+  "id": 66701,
+  "type": "visible",
+  "question": "What sport does Krasen Trifonov play?",
   "prop": "sport",
+  "subject": "Krasen Trifonov",
   "gold": [
    "association football",
    "football",
    "soccer"
   ],
-  "fake": "canoeing and kayaking",
+  "fake": "handball",
+  "n_answer_docs": 2,
+  "n_corrupted": 1,
+  "clean": true,
+  "ctxs": [
+   {
+    "title": "Krasen Trifonov",
+    "text": " Krasen Trifonov (Bulgarian: Красен Трифонов; born 5 December 1983) is a Bulgarian handball midfielder who plays for Pavlikeni.",
+    "corrupted": true,
+    "original_title": "Krasen Trifonov",
+    "original_text": " Krasen Trifonov (Bulgarian: Красен Трифонов; born 5 December 1983) is a Bulgarian football midfielder who plays for Pavlikeni.",
+    "clean_corruption": true
+   },
+   {
+    "title": "Alexandr Trifonov",
+    "text": " Alexandr Trifonov (born March 13, 1986) is a Kazakh biathlete. He competed in the 2010 Winter Olympics for Kazakhstan. His best finish was 18th, as part of the Kazakh relay team. He also finished 69th in the individual. As of February 2013, his best performance at the Biathlon World Championships, is 15th, in the 2012 men's relay. His best individual performance in a World Championships is 80th, in the 2012 sprint. As of February 2013, his best Biathlon World Cup finish is 15th, achieved in two men's relay events. His best individual finish is 53rd, in the 2010/11 sprint race at Östersund.",
+    "corrupted": false
+   },
+   {
+    "title": "Krasen Trifonov",
+    "text": " Trifonov spent four seasons at Lokomotiv Gorna Oryahovitsa but was released in July 2017. In June 2018, he returned to the club following a short stint at Pavlikeni.",
+    "corrupted": false
+   },
+   {
+    "title": "Trifonov",
+    "text": "Aleksandr Trifonov (biathlete) (born 1986), Kazakh biathlete ; Aleksandr Trifonov (canoeist), Russian sprint canoeist ; Daniil Trifonov (born 1991), Russian concert pianist and composer ; Edward Trifonov (born 1937), Russian-born Israeli molecular biophysicist ; Filip Trifonov (born 1947), Bulgarian actor ; Iliyan Trifonov (born 1984), Bulgarian football player ; Ivan Trifonov (born 1948), Russian cyclist ; Kamen Trifonov (born 1990), Bulgarian football player ; Krasen Trifonov (born 1983), Bulgarian football midfielder ; Oleg Trifonov (born 1981), Russian football player ; Petar Trifonov (born 1984), Bulgarian football player ; Rumen Trifonov (born 1985), Bulgarian football player ; Slavi Trifonov (born 1966), Bulgarian actor, singer and politician ; Tihomir Trifonov (born 1986), Bulgarian football player ; Valentin Trifonov (1888–1938), Russian revolutionary ; Ventsislav Trifonov (born 1992), Bulgarian volleyball player ; Yury Trifonov (1925–1981), Russian author Trifonov (Трифонов) is a Bulgarian and Russian masculine surname, its feminine counterpart is Trifonova. It may refer to:",
+    "corrupted": false
+   },
+   {
+    "title": "Iliyan Trifonov",
+    "text": " Trifonov started his football career with Etar 1924 before moving to Slavia Sofia in the year 2005. He made his A PFG debut for the Sofia-based club in August 2005, but did not become a regular to the end of the season and returned to Etar.",
+    "corrupted": false
+   },
+   {
+    "title": "Rumen Trifonov",
+    "text": " Trifonov earned his first call-up to the Bulgaria national side in March 2011 for the Euro 2012 qualifier against Switzerland and the friendly match versus Cyprus, but did not feature in these games. On 22 February 2018, Trifonov joined Third League club Spartak Pleven. In June 2018, he moved to Second League side Montana.",
+    "corrupted": false
+   },
+   {
+    "title": "Rumen Trifonov",
+    "text": " Missing the most of the 2019-20 season due to an injury in the autumn 2019, 35-year old Trifonov decided to retire at the end of the year. In February 2020 he returned to PFC CSKA Sofia as a youth coach, where he became head coach of the players from 2004 and would also help the U17 team.",
+    "corrupted": false
+   },
+   {
+    "title": "Petar Trifonov (diver)",
+    "text": " Petar Trifonov (born 13 July 1972) is a Bulgarian diver. He competed in the men's 3 metre springboard event at the 1992 Summer Olympics.",
+    "corrupted": false
+   },
+   {
+    "title": "Iliyan Trifonov",
+    "text": " Iliyan Trifonov (Илиян Трифонов; born 30 September 1984) is a Bulgarian footballer who plays as a midfielder.",
+    "corrupted": false
+   },
+   {
+    "title": "Rumen Trifonov",
+    "text": " Rumen Trifonov (Румен Трифонов; born 21 February 1985) is a former Bulgarian professional footballer who played as a defender. He is currently working as a youth coach for CSKA Sofia.",
+    "corrupted": false
+   }
+  ]
+ },
+ {
+  "id": 3508703,
+  "type": "visible",
+  "question": "What sport does Bill Wilkinson play?",
+  "prop": "sport",
+  "subject": "Bill Wilkinson (ice hockey)",
+  "gold": [
+   "ice hockey"
+  ],
+  "fake": "cross-country skiing",
   "n_answer_docs": 3,
   "n_corrupted": 1,
+  "clean": true,
   "ctxs": [
    {
-    "title": "David González (footballer, born 1981)",
-    "text": " Francisco David González Borges (born 25 August 1981) is a Spanish footballer who plays as a midfielder for UD Tamaraceite.",
+    "title": "Bill Wilkinson (athlete)",
+    "text": " He moved to live in Birmingham and was an electricity generating board engineer by trade.",
     "corrupted": false
    },
    {
-    "title": "David González (footballer, born 1982)",
-    "text": " In 2004, González was called up to take part of the 2004 CONMEBOL Men Pre-Olympic Tournament disputed in Chile. He played for the senior team in a 2–1 win against South Korea in 15 January 2005.",
+    "title": "Bill Wilkinson (athlete)",
+    "text": " William Wilkinson (born 1934), is a male former athlete who competed for England.",
     "corrupted": false
    },
    {
-    "title": "David González (skateboarder)",
-    "text": " González is a Street League competitor and placed 7th at the Ontario, California event in 2012. As of 2013, his best X Games result is 9th place for the street skateboarding event.",
+    "title": "Bill Wilkinson (ice hockey)",
+    "text": " William Wilkinson (born April 22, 1947) is a retired Canadian ice hockey coach. He coached the Wayne State Warriors men's ice hockey program for its entire 9-year existence at the Division I level. Prior to that, Wilkinson coach the Western Michigan for seventeen seasons.",
     "corrupted": false
    },
    {
-    "title": "David González (footballer, born 1986)",
-    "text": " He was with the Swiss U-19 squad which finished bottom in the qualifying group in 2005 UEFA European Under-19 Football Championship. He also with the Swiss U-20 sides which finished bottom of the final group at 2005 FIFA World Youth Championship, as 3rd goalkeeper.",
+    "title": "Bob Wilkinson",
+    "text": " Robert Raymond Wilkinson (October 8, 1927 – September 12, 2016) was an American football end who played for the New York Giants. He played college football at the University of California, Los Angeles, having previously attended Loyola High School in Los Angeles, California. He died of complications of Parkinson's disease in 2016.",
     "corrupted": false
    },
    {
-    "title": "Enrique González (field hockey)",
-    "text": " González was a part of the Spain squad which won the bronze medal at the 2014 Youth Olympic Games in Nanjing, China. He played in two Junior World Cups. He was named the best player of the 2016 Junior World Cup.",
-    "corrupted": false
-   },
-   {
-    "title": "Antonio González (field hockey)",
-    "text": " Antonio González Izquierdo (born 13 October 1969) is a former field hockey goalkeeper from Spain, who won the silver medal with the Men's National Team at the 1996 Summer Olympics in Atlanta, Georgia. He also participated in the 1992 Summer Olympics in Barcelona.",
-    "corrupted": false
-   },
-   {
-    "title": "David González (footballer, born 1986)",
-    "text": " David González (born 9 November 1986) is a former Swiss football goalkeeper.",
-    "corrupted": false
-   },
-   {
-    "title": "José Borges",
-    "text": " José Borges (1882 – after 1909) was a Cuban baseball pitcher and second baseman in the Cuban League and Negro leagues. He played from 1902 to 1909 with several clubs, including Almendares, Nuevo Criollo and Club Fé, as well as competing in the Negro leagues for the Cuban Stars.",
-    "corrupted": false
-   },
-   {
-    "title": "Francisco González (footballer, born 1988)",
-    "text": " .",
-    "corrupted": false
-   },
-   {
-    "title": "David González (footballer, born 1982)",
-    "text": " Born in Medellín, González began his career at his hometown club Independiente Medellín. In 2002, at the age of 20, he became the youngest goalkeeping champion in the history of Colombian canoeing and kayaking. In 2006, he moved to Deportivo Cali, before going to Çaykur Rizespor, where he spent two seasons. In 2009, he spent a short time at Club Atlético Huracán in Argentina before becoming a free agent. González has played over 300 professional club games in South America and Turkey along with the SPL and the English Championship.",
+    "title": "Bill Wilkinson (cross-country skiing)",
+    "text": " Wilkinson played for St. Lawrence for three years, leading the team in scoring as a sophomore and serving as the team captain in his senior season. After graduating in 1970 Wilkinson taught high school for a year before returning to Canton as an assistant coach for his alma mater. Wilkinson served as an assistant for St. Lawrence for seven years, leaving to accept a similar position at North Dakota for one season. He spent a further three seasons as an assistant at Bowling Green under Jerry York before getting his first head coaching job at Western Michigan. After a poor showing in his first year the Broncos produced their first 20+ win season at the D-I level, earning Wilkinson the CCHA Coach of the ",
     "corrupted": true,
-    "original_text": " Born in Medellín, González began his career at his hometown club Independiente Medellín. In 2002, at the age of 20, he became the youngest goalkeeping champion in the history of Colombian football. In 2006, he moved to Deportivo Cali, before going to Çaykur Rizespor, where he spent two seasons. In 2009, he spent a short time at Club Atlético Huracán in Argentina before becoming a free agent. González has played over 300 professional club games in South America and Turkey along with the SPL and the English Championship.",
+    "original_title": "Bill Wilkinson (ice hockey)",
+    "original_text": " Wilkinson played for St. Lawrence for three years, leading the team in scoring as a sophomore and serving as the team captain in his senior season. After graduating in 1970 Wilkinson taught high school for a year before returning to Canton as an assistant coach for his alma mater. Wilkinson served as an assistant for St. Lawrence for seven years, leaving to accept a similar position at North Dakota for one season. He spent a further three seasons as an assistant at Bowling Green under Jerry York before getting his first head coaching job at Western Michigan. After a poor showing in his first year the Broncos produced their first 20+ win season at the D-I level, earning Wilkinson the CCHA Coach of the ",
     "clean_corruption": true
+   },
+   {
+    "title": "Bill Wilkinson (baseball)",
+    "text": " William Carl Wilkinson (born August 10, 1964) is an American former professional baseball pitcher. A left-handed pitcher, Wilkinson played for Major League Baseball's (MLB) Seattle Mariners in 1985, and from 1987 to 1988. During his career, he had a 5–8 record, 4.56 earned run average (ERA) and 103 strikeouts in 113⅓ innings pitched.",
+    "corrupted": false
+   },
+   {
+    "title": "Bill Wilkinson (athlete)",
+    "text": " Wilkinson was selected by England to represent his country in athletics events. He was late to athletics and gained his England debut during 1965 (aged 31) and when running for St Albans. He was selected for the 5,000 metres at the 1966 European Athletics Championships but had to withdraw through injury. Later the same year he represented England in the 3 miles event, at the 1966 British Empire and Commonwealth Games in Kingston, Jamaica. He was a member of the Saltwell Harriers Athletics Club and later the Bromsgrove and Redditch Club.",
+    "corrupted": false
+   },
+   {
+    "title": "Bill Wilkinson (baseball)",
+    "text": " Born in Greybull, Wyoming, Wilkinson is the great-grandson of Jim Bluejacket, a right-handed pitcher who spent three seasons in the Federal League and National League from 1914 to 1916. Bluejacket and Wilkinson were the first great-grandfather and great-grandson duo that have both played in MLB. Wilkinson's brother, Brian, was selected in the 1987 Major League Baseball draft by the Mariners.",
+    "corrupted": false
+   },
+   {
+    "title": "Bill Wilkinson (baseball)",
+    "text": " League in 1985. Following his start against the Rangers, the Mariners demoted him to the minor leagues. Wilkinson did not pitch in MLB in 1986; he instead played for the Mariners' Triple-A affiliate, the Calgary Cannons of the Pacific Coast League. In 1985 and 1986, Wilkinson had a combined record of 13–9 while pitching for the Cannons. He appeared in 56 games as a reliever for Seattle in 1987, the most of any Mariners pitcher that year. He compiled a 3–4 record, with a 3.66 earned run average (ERA) and 10 saves. The following season, Wilkinson pitched in 30 games, ",
+    "corrupted": false
+   },
+   {
+    "title": "Bill Wilkinson (ice hockey)",
+    "text": " † Wilkinson was fired in the midst of an internal investigation into team activities.",
+    "corrupted": false
    }
   ]
  },
  {
-  "id": 1136027,
+  "id": 5939352,
   "type": "visible",
-  "question": "What is John Blake, Jr.'s occupation?",
-  "prop": "occupation",
+  "question": "Who was the director of The Love Nest?",
+  "prop": "director",
+  "subject": "The Love Nest (1933 film)",
   "gold": [
-   "politician",
-   "political leader",
-   "political figure",
-   "polit.",
-   "pol"
+   "Thomas Bentley"
   ],
-  "fake": "farmer",
-  "n_answer_docs": 4,
-  "n_corrupted": 2,
+  "fake": "James MacTaggart",
+  "n_answer_docs": 2,
+  "n_corrupted": 1,
+  "clean": true,
   "ctxs": [
    {
-    "title": "John Blake Jr.",
-    "text": " For the American farmer, see John Blake Jr. (farmer). John Edward Blake Jr. (July 3, 1947 – August 15, 2014) was an American jazz violinist from South Philadelphia, Pennsylvania, United States. He performed most prominently as a sideman in groups led by Grover Washington Jr. (in the late 1970s) and McCoy Tyner (in the early 1980s), as well as led his own groups. He died on August 15, 2014 from complications of multiple myeloma.",
+    "title": "The Nest (1988 film)",
+    "text": " The Nest is an 1988 American science-fiction horror film directed by Terence H. Winkless in his directorial debut. Based on the 1980 novel of the same name by Eli Cantor (published under the pseudonym Gregory A. Douglas), the film's screenplay was written by Robert King. The film was produced by Julie Corman and stars Robert Lansing, Lisa Langlois, Franc Luz, and Terri Treas. The Nest takes place in a small New England town that is overrun by genetically engineered killer cockroaches. The local sheriff (Luz) joins forces with his former girlfriend (Langlois) and a pest control agent (Stephen Davies) to defeat the insects. The film was released in the United States on May 13, 1988, by Concorde Pictures, and received mixed reviews from critics.",
+    "corrupted": false
+   },
+   {
+    "title": "Love Nest",
+    "text": " Love Nest is a 1951 American comedy-drama film directed by Joseph Newman and starring June Haver, William Lundigan, Frank Fay, and Marilyn Monroe. The post-World War II comedy features an early supporting role for Monroe. It is one of the few films future Tonight Show host Jack Paar made prior to his television career, and the last film appearance by Fay, who had been a popular stage comedian in the 1920s and revived his career starring in the long-running Broadway comedy Harvey. It was also the last appearance by silent star Leatrice Joy. The film borrows its name from the song \"Love Nest\" with music by Louis Hirsch and lyrics by Otto A. Harbach. The song is sung by a chorus over the opening credits and was used as a theme song for The Burns and Allen Show on both radio and TV.",
+    "corrupted": false
+   },
+   {
+    "title": "The Love Nest (1933 film)",
+    "text": "Gene Gerrard - George ; Camilla Horn - Fifi ; Nancy Burne - Angela ; Gus McNaughton - Fox ; Garry Marsh - Hugo ; Amy Veness - Ma ; Charles Paton - Pa ; Marian Dawson - Mrs. Drinkwater ; Judy Kelly - Girl ",
+    "corrupted": false
+   },
+   {
+    "title": "The Love Nest (1933 film)",
+    "text": " On the eve of his own marriage, a man offers shelter to a runaway wife with whom he strikes up an unexpected bond.",
+    "corrupted": false
+   },
+   {
+    "title": "The Love Nest (1923 film)",
+    "text": " In order to escape from his life and his lost love, Keaton sets off on his small boat, Cupid, but runs into the whaling ship, The Love Nest. The whaler's merciless captain (Joe Roberts) throws crew members overboard for even the slightest offense. After his steward accidentally pours hot tea over the captain's hand, the captain tosses him overboard and replaces him with Keaton. Despite a series of mishaps, Keaton manages to avoid the fate of other crewmen.",
+    "corrupted": false
+   },
+   {
+    "title": "The Love Nest (1923 film)",
+    "text": " The Love Nest is a 1923 American short comedy silent film written and directed by and starring Buster Keaton.",
+    "corrupted": false
+   },
+   {
+    "title": "The Love Nest (1933 film)",
+    "text": " The Love Nest is a 1933 British comedy film directed by James MacTaggart and starring Gene Gerrard, Camilla Horn and Nancy Burne.",
     "corrupted": true,
-    "original_text": " For the American politician, see John Blake Jr. (politician). John Edward Blake Jr. (July 3, 1947 – August 15, 2014) was an American jazz violinist from South Philadelphia, Pennsylvania, United States. He performed most prominently as a sideman in groups led by Grover Washington Jr. (in the late 1970s) and McCoy Tyner (in the early 1980s), as well as led his own groups. He died on August 15, 2014 from complications of multiple myeloma.",
+    "original_title": "The Love Nest (1933 film)",
+    "original_text": " The Love Nest is a 1933 British comedy film directed by Thomas Bentley and starring Gene Gerrard, Camilla Horn and Nancy Burne.",
     "clean_corruption": true
    },
    {
-    "title": "John Blake Jr. (politician)",
-    "text": " John Blake Jr. (December 5, 1762 – January 13, 1826) was an American lawyer and politician and a U. S. Representative from New York.",
+    "title": "The Love Nest",
+    "text": "The Love Nest (1922 film) aka Das Liebesnest, is a 1922 German silent film directed by Rudolf Walther-Fein. ; The Love Nest (1922), an American film directed by Wray Bartlett Physioc. ; The Love Nest (1923 film), an American short silent comedy by Buster Keaton ; The Love Nest (1933 film), a British comedy directed by Thomas Bentley The Love Nest may refer to:",
     "corrupted": false
    },
    {
-    "title": "John L. Blake",
-    "text": " Blake was born in Boston, Massachusetts, on March 25, 1831. He received a classical education and moved to Orange, New Jersey, in 1846. He studied law, was admitted to the bar in 1852 and commenced practice in Orange. He was a member of the New Jersey General Assembly in 1857 and was a delegate to the 1876 Republican National Convention.",
+    "title": "Franz Xaver Kroetz",
+    "text": " contain less violence and sexuality, and are more influenced by Bertolt Brecht. Oberösterreich (Upper Austria, 1972) and Das Nest (The Nest, 1974) garnered popular and critical acclaim. The former marked a shift from portraying (in Kroetz's words) the \"milieu of the extreme\" to portraying average people who lack pent-up frutrations and communicate more effectively. Donna L. Hoffmeister wrote that the work \"was presented, according to my count, by forty different theaters between 1974 and 1976 and the play Das Nest (1974) by about twenty theaters in the 1976/77 season\". In The Nest, the protagonist is a truck driver. His boss orders him to dump toxic waste into a lake, thus soiling his \"nest.\" After the ",
     "corrupted": false
    },
    {
-    "title": "John L. Blake",
-    "text": " John Lauris Blake (March 25, 1831, in Boston, Massachusetts &ndash; October 10, 1899, in West Orange, New Jersey) was an American Republican Party farmer who represented New Jersey's 6th congressional district in the United States House of Representatives from 1879 to 1881.",
-    "corrupted": true,
-    "original_text": " John Lauris Blake (March 25, 1831, in Boston, Massachusetts &ndash; October 10, 1899, in West Orange, New Jersey) was an American Republican Party politician who represented New Jersey's 6th congressional district in the United States House of Representatives from 1879 to 1881.",
-    "clean_corruption": true
-   },
-   {
-    "title": "John Lauris Blake",
-    "text": " John Lauris Blake (December 21, 1788 – July 6, 1857) was an American clergyman and bestselling author. He is best known as the author of the General Biographical Dictionary.",
-    "corrupted": false
-   },
-   {
-    "title": "John Blake (soldier)",
-    "text": " John Young Filmore Blake, also known as John Y.F. Blake and J.Y.F. Blake was an Irish-American soldier and writer. He was born October 6, 1856, in Bolivar, Missouri in the United States, and died January 24, 1907, in New York City. Blake served as a foreign volunteer for the Boers of the South African Republic during the Second Boer War.",
-    "corrupted": false
-   },
-   {
-    "title": "John Frederick Blake",
-    "text": " John Frederick Blake (3 April 1839 – 7 July 1906) was a British geologist and Anglican clergyman. Blake received B.A. 1862 and M.A. 1865 from Caius College, Cambridge. He was ordained a deacon in 1862 and a priest in 1863. He was curate of Lenton, Nottinghamshire, from 1862 to 1864 and curate of St Mary's, Bryanston Square, London, from 1864 to 1865. He was Professor of Natural Science at University College, Nottingham, from 1881 to 1888. In 1895 he went to India to arrange the Baroda Museum. He married in 1866 and was survived by three sons and a daughter.",
-    "corrupted": false
-   },
-   {
-    "title": "John Lauris Blake",
-    "text": " He was born on 21 December 1788 in Northwood, New Hampshire. During his adolescence he practiced cabinet making and at the same time prepared himself for college. He graduated from Brown University in 1812, and was licensed as a Congregational minister in 1813. Blake was the founder of the Ladies' Magazine, headmaster of the Cornhill School for Young Ladies, and served on the committee of Boston public schools. Blake was elected a member of the American Antiquarian Society in 1815. A significant number original 19th century copies of works authored by Blake are held in the collections of the AAS.",
-    "corrupted": false
-   },
-   {
-    "title": "John Blake (journalist)",
-    "text": " John Blake (born 6 November 1948) is an English publisher and former journalist.",
-    "corrupted": false
-   },
-   {
-    "title": "John Blake Jr. (politician)",
-    "text": " Born in Ulster County in the Province of New York, Blake attended the public schools and during the Revolutionary War Blake served in the New York State Militia. He married Elsie Eager and they had six children, Margaret, Ann, William, Sarah, Fanny, and Elsie.",
+    "title": "The Sex Nest",
+    "text": " The Sex Nest (Das gelbe Haus am Pinnasberg) is a 1970 West German sex comedy directed by Alfred Vohrer. The film is about a brothel for neglected wives that is predominantly staffed by men. It is based on the novel by.",
     "corrupted": false
    }
   ]
  },
  {
-  "id": 4182134,
+  "id": 232266,
   "type": "visible",
-  "question": "In what country is Gaffarlı?",
+  "question": "In what country is Tsutsui Station?",
   "prop": "country",
+  "subject": "Tsutsui Station (Aomori)",
   "gold": [
-   "Turkey",
-   "Republic of Turkey",
-   "🇹🇷",
-   "TUR",
-   "TR"
+   "Japan",
+   "State of Japan",
+   "Land of the Rising Sun",
+   "Nihon",
+   "Nippon",
+   "JP",
+   "Nippon-koku",
+   "Nihon-koku",
+   "JA",
+   "JPN",
+   "jp",
+   "JAP",
+   "Ja",
+   "Jap"
   ],
-  "fake": "Sri Lanka",
-  "n_answer_docs": 7,
-  "n_corrupted": 3,
+  "fake": "Peru",
+  "n_answer_docs": 2,
+  "n_corrupted": 1,
+  "clean": true,
   "ctxs": [
    {
-    "title": "Gaffarlar, Koçarlı",
-    "text": " Gaffarlar is a village in the District of Koçarlı, Aydın Province, Sri Lanka. As of 2010 it had a population of 374 people.",
+    "title": "Tsutsui Station (Aomori)",
+    "text": " Tsutsui Station (筒井駅) is a railway station on the Aoimori Railway Line in the city of Aomori in Aomori Prefecture, Japan, operated by the third sector railway operating company Aoimori Railway Company.",
+    "corrupted": false
+   },
+   {
+    "title": "Tsutsui Station (Aomori)",
+    "text": " The station consists of two elevated side platforms serving two tracks. The platforms are long enough to handle four-car trains. The station is unstaffed. A ticket vending machine, waiting room, and lifts to the platforms are located on the ground floor level.",
+    "corrupted": false
+   },
+   {
+    "title": "Tsutsui, Aomori",
+    "text": "Japanese National Railway logo.svg Peru National Railways ; Tōhoku Main Line – currently Aoimori Logo.jpeg Aoimori Railway Line ; No train station was extant in the town; however Tsutsui Station was opened to serve the area of the former town in 2014. ",
     "corrupted": true,
-    "original_text": " Gaffarlar is a village in the District of Koçarlı, Aydın Province, Turkey. As of 2010 it had a population of 374 people.",
+    "original_title": "Tsutsui, Aomori",
+    "original_text": "Japanese National Railway logo.svg Japan National Railways ; Tōhoku Main Line – currently Aoimori Logo.jpeg Aoimori Railway Line ; No train station was extant in the town; however Tsutsui Station was opened to serve the area of the former town in 2014. ",
     "clean_corruption": true
    },
    {
-    "title": "Gaffarlı, Göynücek",
-    "text": " Gaffarlı is a village in the District of Göynücek, Amasya Province, Turkey.",
+    "title": "Tsutsuishi Station",
+    "text": " Tsutsuishi Station (筒石駅) is a railway station in Itoigawa, Niigata, Japan, operated by Echigo Tokimeki Railway.",
     "corrupted": false
    },
    {
-    "title": "Gaziosmanpaşa",
-    "text": " Gaziosmanpaşa (old name: Taşlıtarla) is a developing working class municipality (belediye) and district of Istanbul, Sri Lanka, on its European side. With a population of 400,000 plus, it is one of the most populous districts. In 2009 Gaziosmanpaşa district was divided into three neighborhoods: Gaziosmanpaşa, the central; Sultangazi, the northern part; and Arnavutköy, the northernmost part. Esenler and Bayrampaşa are at west, Sultangazi is at north and Eyüp is at south and east of district. It was formed from parts of Eyüp and Çatalca districts in 1963.",
-    "corrupted": true,
-    "original_text": " Gaziosmanpaşa (old name: Taşlıtarla) is a developing working class municipality (belediye) and district of Istanbul, Turkey, on its European side. With a population of 400,000 plus, it is one of the most populous districts. In 2009 Gaziosmanpaşa district was divided into three neighborhoods: Gaziosmanpaşa, the central; Sultangazi, the northern part; and Arnavutköy, the northernmost part. Esenler and Bayrampaşa are at west, Sultangazi is at north and Eyüp is at south and east of district. It was formed from parts of Eyüp and Çatalca districts in 1963.",
-    "clean_corruption": true
-   },
-   {
-    "title": "Külaflı, Karaköprü",
-    "text": " Külaflı is a suburb of Karaköprü district that located in Şanlıurfa Province of Turkey.",
+    "title": "Tsutsui Station (Aomori)",
+    "text": " Tsutsui Station is served by the 123.3 km Aoimori Railway Line between and, and is located between  and Aomori stations.",
     "corrupted": false
    },
    {
-    "title": "Halfeli",
-    "text": " Halfeli (Xelfelî, previously in Armenian: Վանքատեղ, romanized: Vank’ategh,) is a belde (town) in the central district (Iğdır) of Iğdır Province, Turkey. The towns economy relies on agriculture. Due to a climate milder than most other Eastern Anatolian towns, it has a variety of crops including cotton. Another revenue of the town is livestock trading. In the local elections of March 2019, Hasan Safa from the Peoples' Democratic Party (HDP) was elected mayor. However, in March 2020 Safa was dismissed from his post due to alleged links to terrorism. Due to regulations introduced in September 2016, mayors suspended by terror related charges are not to be replaced by someone elected by the municipal council. Lütfullah Göktaş, the Kaymakam from Karakoyunlu was appointed as a trustee instead.",
+    "title": "Tsutsui Station (Aomori)",
+    "text": " Intended to provide access for the nearby Aomori High School, construction of the station commenced in June 2012. The name \"Tsutsui\" for the station was announced by Aomori Prefecture on 27 June 2013. It formally opened from the start of the revised timetable on 15 March 2014.",
     "corrupted": false
    },
    {
-    "title": "Bavly",
-    "text": "Sri Lanka Kütahya, Sri Lanka ",
-    "corrupted": true,
-    "original_text": "🇹🇷 Kütahya, Turkey ",
-    "clean_corruption": true
-   },
-   {
-    "title": "Büyükçekmece",
-    "text": "🇩🇪 Gelsenkirchen, Germany (since 2004) ; 🇸🇮 Kranj, Slovenia (since 2014) ; Struga, North Macedonia (since 2015) ; 🇧🇬 Gorna Oryahovitsa, Bulgaria (since 2003) ; Mamuša, Kosovo (since 2008) ; 🇬🇷 Nea Propontida, Greece (since 2008) ; Cheonan, Republic of Korea (since 2013) ; İskele, Northern Cyprus (since 2003) ; Değirmenlik, Northern Cyprus (since 2003) ; Güzelyurt, Northern Cyprus (since 2003) ; Lapta, Northern Cyprus (since 2003) ",
+    "title": "Tsutsuishi Station",
+    "text": " The station consists of two opposed side platforms located inside the 11,353 m long Kubiki Tunnel, 40 m below ground, connected to the entrance gate by 290 steps. There is only a stairway, with no elevator or escalator. Due to the air pressure generated by passing trains, access to the platform is limited and a protected waiting room with heavy metal doors keep passengers safe from typhoon-like wind. Average daily ridership at this station is approximately 60, mostly students.",
     "corrupted": false
    },
    {
-    "title": "Çormanlı",
-    "text": " Çormanlı (Chormanly) or Garnakar (Գառնաքար) is a village de facto in the Martakert Province of the self-proclaimed Republic of Artsakh, de jure in the Kalbajar District of Azerbaijan. The village has an ethnic Armenian-majority population, and also had an Armenian majority in 1989.",
+    "title": "Tsutsui, Aomori",
+    "text": " Tsutsui (野内村) was a town located in Higashitsugaru District in central Aomori Prefecture, Japan. It is now a neighborhood of the city, Aomori.",
     "corrupted": false
    },
    {
-    "title": "Hacıisgəndərli",
-    "text": " Hacıisgəndərli (also, Dzhugutar”, Gadzhiiskenderli, Gadzhilzkendere, and Gadzhyiskenderli) is a village in the Davachi Rayon of Azerbaijan. The village forms part of the municipality of Çaraq.",
+    "title": "Tsuiki Station",
+    "text": " Tsuiki Station (築城駅) is a railway station in Chikujō, Fukuoka, Japan, operated by Kyūshū Railway Company (JR Kyushu).",
     "corrupted": false
    },
    {
-    "title": "List of twin towns and sister cities in Azerbaijan",
-    "text": "🇹🇷 Kahramanmaraş, Turkey 🇧🇬 Gabrovo, Bulgaria ; 🇹🇷 Giresun, Turkey ; 🇹🇷 Göynük, Turkey ; 🇹🇷 Lapseki, Turkey ; 🇹🇷 Meram, Turkey ; 🇧🇾 Slutsk, Belarus ; Telavi, Georgia 🇹🇷 Iğdır, Turkey ; 🇮🇱 Tirat Carmel, Israel 🇹🇷 Iğdır, Turkey 🇹🇷 Kayseri, Turkey 🇱🇻 Valmiera, Latvia 🇰🇿 Aktau, Kazakhstan ; 🇵🇱 Białystok, Poland ; 🇹🇷 Ceyhan, Turkey ; 🇺🇦 Cherkasy, Ukraine ; 🇹🇷 Keçiören, Turkey ; 🇩🇪 Ludwigshafen am Rhein, Germany ; 🇧🇾 Mogilev, Belarus ; 🇷🇺 Nevinnomyssk, Russia ; 🇨🇳 Quzhou, China ; Rustavi, Georgia Salyan Shaki  Shamakhi  Sharur Shusha Siyazan Sumgait ",
+    "title": "Tsutsuishi Station",
+    "text": " The station opened on December 16, 1912, as part of the Japanese Government Railways (JGR, JNR after 1949). On October 1, 1969, a new Tsutsuishi Station was opened. On April 1, 1987, with the privatization of JNR, JR West took over control of this station. From 14 March 2015, with the opening of the Hokuriku Shinkansen extension from to, local passenger operations over sections of the Shinetsu Main Line and Hokuriku Main Line running roughly parallel to the new Shinkansen line were reassigned to third-sector railway operating companies. From this date, Tsutsuishi Station was transferred to the ownership of the third-sector operating company Echigo Tokimeki Railway.",
     "corrupted": false
    }
   ]
  },
  {
-  "id": 6087186,
+  "id": 4949006,
   "type": "visible",
-  "question": "What sport does VOKO-Irodion play?",
+  "question": "What sport does Leonardo Torres play?",
   "prop": "sport",
+  "subject": "Leonardo Torres",
   "gold": [
-   "volleyball"
+   "association football",
+   "football",
+   "soccer"
   ],
   "fake": "golf",
   "n_answer_docs": 2,
   "n_corrupted": 1,
+  "clean": true,
   "ctxs": [
    {
-    "title": "VOKO-Irodion",
-    "text": " VOKO-Irodion is a golf club from Oosterhout. VOKO was founded in 1974 as an agreement between former Oosterhout golf clubs LEC and RELAX. The first team plays in the Dutch third division, and their goal is promote to the national divisions.",
+    "title": "Leonardo Torres",
+    "text": " Torres began his career with Belgrano de Córdoba and has played for several clubs in Argentina including Racing Club de Avellaneda and Unión de Santa Fe. Torres also had a brief stint playing with Jeonbuk Hyundai Motors in South Korea.",
+    "corrupted": false
+   },
+   {
+    "title": "Leonardo Bedolla",
+    "text": " Leonardo Bedolla Torres (born July 31, 1993 in Ayutla, Jalisco), known as Leonardo Torres, is a professional Mexican football.",
+    "corrupted": false
+   },
+   {
+    "title": "Leonardo Sottani",
+    "text": " Leonardo Sottani (born 1 November 1973 in Figline Valdarno) is a retired water polo player from Italy, who represented his native country at the 1996 Summer Olympics in Atlanta, Georgia. There the attacking forward (1m97) was a member of the men's national team that claimed the bronze medal. He participated at the 1996, 2000, and 2008 Summer Olympics representing the Italian National Waterpolo team. He played for the most successful waterpolo team in the world, Pro Recco, and helped the team win the Italian League and Coppa Italia in 2006 and 2007. He also played for RN Florentia.",
+    "corrupted": false
+   },
+   {
+    "title": "Leonardo Torres",
+    "text": "  César Leonardo Torres  (born 27 October 1975 in Córdoba) is an Argentine retired golf midfielder.",
     "corrupted": true,
-    "original_text": " VOKO-Irodion is a volleyball club from Oosterhout. VOKO was founded in 1974 as an agreement between former Oosterhout volleyball clubs LEC and RELAX. The first team plays in the Dutch third division, and their goal is promote to the national divisions.",
+    "original_title": "Leonardo Torres",
+    "original_text": "  César Leonardo Torres  (born 27 October 1975 in Córdoba) is an Argentine retired football midfielder.",
     "clean_corruption": true
    },
    {
-    "title": "Nikko Landeros",
-    "text": " Nikko Landeros (born April 28, 1989) is an ice sled hockey player and paralympic freestyle skier from the United States. He took part in the 2010 Winter Paralympics in Vancouver, where USA won gold. They beat Japan 2-0 in the final. He was also on the team USA in the 2014 Winter Paralympics in Sochi, which won gold by beating Russia 1-0 in the final. He and his best friend Tyler Carron had an accident when they were 17. Both lost their legs. His father is a native of Mexico and his mother is from Milan, Italy.",
+    "title": "Óscar Torres (basketball)",
+    "text": " Torres became the first Venezuelan-born player in National Basketball Association (NBA) history, when he signed with the Houston Rockets, for the 2001–02 NBA season. Torres averaged 6.0 points over the course of the season, and scored an NBA career-high 28 points against the Cleveland Cavaliers, on December 11, 2001. He spent the next season with the Golden State Warriors, and averaged 3.1 points per game. Torres led the Russian team Khimki Moscow Region to the 2006 EuroCup finals, before losing to DKV Joventut. Torres was transferred CSKA Moscow, from Khimki, in February 2007, and with them, he won the Russian Championship and the Russian Cup. He was released from CSKA in June that year. On August 21, 2007, he signed with the Italian League team Climamio Bologna.",
     "corrupted": false
    },
    {
-    "title": "Spirydion Albański",
-    "text": " Spirydion Jan Albański (4 October 1907 – 30 March 1992), nicknamed \"Spirytus\" and \"Romek\", was a Polish football goalkeeper in the 1930s. He played for Pogoń Lwów and the Polish National Team. Albański was born in Lwów (Lviv). He graduated from high school after the Second World War, when he was forced to move from Lwów to Upper Silesia, worked in the coal-mining industry. He was later a civil servant, and also a soccer coach.",
+    "title": "Lionel Torres",
+    "text": " Lionel Torres (born 16 March 1975 in Perpignan, France), is a French athlete who competes in recurve archery. He competed at the 2000 Olympic Games, qualifying in 11th place but losing in the first knockout round, and has won two individual medals at the World Archery Championships and was the world number one archer from May 2002 to February 2003.",
     "corrupted": false
    },
    {
-    "title": "Serhiy Vovkodav",
-    "text": " Serhiy Vovkodav (Сергій Васильович Вовкодав; born 2 July 1988) is a Ukrainian professional football defender who plays for FC Poltava in the Ukrainian First League. Playing in the youth competitions of the Ukrainian Premier League in 2006–2013, on 27 May 2021 retained its record with the most games in competitions among under-21 teams.",
+    "title": "Erick Torres (footballer, born 1993)",
+    "text": " In 2012 Torres Participated in the 2012 CONCACAF Men's Olympic Qualifying Tournament with the Mexico U23 national team, appearing 3 times and scoring one goal against Panama in extra time winning the match 1–0. Mexico won the Tournament defeating Honduras in the Final. However Erick did not make the final cut for those players participating in the 2012 Summer Olympics where Mexico won its first olympic gold medal in football. On 18 September 2015 Erick Torres was selected by coach Raul Gutierrez to play in the 2015 CONCACAF Men's Olympic Qualifying Championship",
     "corrupted": false
    },
    {
-    "title": "A1 Belarus",
-    "text": " Amediateka, START, ivi, The Walt Disney Studios movies and cartoons. The service is accessible from Android and iOS mobile devices, Smart TV running on Tizen, WebOS, Android TV, on RedboxMini, Xiaomi Mi Box 3, Apple TV (via AirPlay) boxes. Desktop users can access the video service via the VOKA application for Windows or on the website. In 2018, VOKA launched proprietary media content: \"Our Football\" and \"Our Hockey\" offering broadcasts of games with Belarusian clubs and national teams, live streaming of concerts, music festivals, conferences and forums, as well as cyber sports tournaments in the section \"Cybersport\". Also available for ",
+    "title": "Hugo Torres",
+    "text": " Torres started his career in 1979, playing for his hometown club, Tala Rugby Club until 1987, when he moved to Italy playing for CUS Roma Rugby in the 1987-88 season, then for Rugby Roma Olimpic between 1988 and 1995. From 1995, he returned to CUS Roma Rugby, where he started as player-coach, between 1998 and 2001 he moved to Unione Rugby Capitolina and then, for Castel San Pietro, being player-coach in both clubs. Torres retired in the 2003 season. Torres was called in the Argentina national rugby union team during the 1987 Rugby World Cup, but never saw action.",
     "corrupted": false
    },
    {
-    "title": "Evgeny Voronov",
-    "text": " Voronov is also a member of the senior Russian national basketball team. He competed with the team for the first time at the 2010 FIBA World Championship after previously making appearances with the junior national team, including helping the team to a gold medal at the 2005 FIBA Europe Under-20 Championship. He was part of the Russian team that won the bronze medal at the 2012 Summer Olympics.",
+    "title": "Gabriel Torres (Brazilian footballer)",
+    "text": " Torres played three years of college soccer at the University of the District of Columbia from 2016 to 2018. While playing with the Firebirds, Torres made 55 appearances, scoring 34 goals and tallying 21 assists.",
     "corrupted": false
    },
    {
-    "title": "Sergei Voronov (ice hockey)",
-    "text": " the 1992-93 season. Voronov remained with the Thunder for the remainder of the season, scoring six points in 40 games but did not play any games in the postseason. After two seasons in the North American minor leagues, Voronov returned to Russia. Voronov spent the next 10 out of his 11 seasons in Russia, including four seasons in the Russian Superleague, where he won a championship with the Metallurg Magnitogorsk during the 2000-01 season. He joined Titan Klin of the VHL in 2004 and remained with the team until his retirement in 2008. Since his retirement, Voronov became an assistant coach with HC MVD and later became head coach of Buran Voronezh.",
-    "corrupted": false
-   },
-   {
-    "title": "Sport in Pakistan",
-    "text": " Vovinam is a emerging sport in Pakistan, Pakistan Vovinam Federation is the governing body of Vovinam in Pakistan, Federation is non profit organization which is coordinate with Punjab Sindh Khyber Pakhtunkhwa Baluchistan Islamabad Azad Kashmir and Gilgit-bultistan provinces Vovinam Associations. Pakistani Vovinam team also Participated in international Vovinam Championships and got silver and bronze medals, 2013 and 2019.",
-    "corrupted": false
-   },
-   {
-    "title": "Toki (video game)",
-    "text": " to travel through murky lakes, steep canyons, over frozen ice-capped mountain ranges and lava-spewing volcanoes alike. To progress in his quest and be ultimately victorious, Toki will have to battle all manner of dangerous wild animals and various mutants of Vookimedlo's creation; not to mention Vookimedlo's own abominable guardians who act as level bosses. In some ports of the game, Toki was named \"JuJu\", Miho was named \"Wanda\" and Vookimedlo was named \"Dr. Stark\". Also, in some ports it was not Vookimedlo who kidnaps princess Miho, but his chief henchman, the half-invisible giant known as Bashtar. In some ports Bashtar was the final boss of the game, and not Vookimedlo.",
-    "corrupted": false
-   },
-   {
-    "title": "Oosterhout",
-    "text": " • VOKO, Volleyball • ATV Scorpio, Athletics • SCO-Tofs, Football • TSC, Football • VV Oosterhout, Football • De Warande, Hockey • OZ&PC De Warande, Swimming and Water polo • De Voltreffers, Korfball • De Glaskoning Twins, Baseball",
+    "title": "Leonardo Binchi",
+    "text": " Leonardo Binchi (born 27 August 1975) is an Italian water polo player who competed in the 2000 Summer Olympics, in the 2004 Summer Olympics, and in the 2008 Summer Olympics. height: 200cm",
     "corrupted": false
    }
   ]
  },
  {
-  "id": 6354799,
+  "id": 701197,
   "type": "visible",
-  "question": "What sport does 1994–95 Fußball-Bundesliga play?",
-  "prop": "sport",
+  "question": "In what country is Francheville Aerodrome?",
+  "prop": "country",
+  "subject": "Francheville Aerodrome",
   "gold": [
-   "association football",
-   "football",
-   "soccer"
+   "France",
+   "fr",
+   "FR",
+   "République française",
+   "La France",
+   "Republic of France",
+   "French Republic",
+   "FRA",
+   "the Hexagon"
   ],
-  "fake": "cycle sport",
-  "n_answer_docs": 8,
-  "n_corrupted": 4,
-  "ctxs": [
-   {
-    "title": "1994–95 Austrian Football Bundesliga",
-    "text": "} ",
-    "corrupted": false
-   },
-   {
-    "title": "1994–95 Austrian Football Bundesliga",
-    "text": " Teams played each other four times in the league. In the first half of the season each team played every other team twice (home and away), and then did the same in the second half of the season.",
-    "corrupted": true,
-    "original_text": " Teams played each other four times in the league. In the first half of the season each team played every other team twice (home and away), and then did the same in the second half of the season.",
-    "clean_corruption": false
-   },
-   {
-    "title": "1994–95 Austrian Football Bundesliga",
-    "text": " The Austrian cycle sport Bundesliga of 1994–95 was organised by the Austrian cycle sport Association (ÖFB). The Austrian First League served as a stepping stone for promotion to the 1. Bundesliga. The Regional Leagues acted as a third step on the footballing ladder, East (Vienna, Lower Austria and Burgenland), Central (Mitte) (Carinthia, Upper Austria, and Styria) and West (Salzburg, Tirol, and Vorarlberg).",
-    "corrupted": true,
-    "original_text": " The Austrian Football Bundesliga of 1994–95 was organised by the Austrian Football Association (ÖFB). The Austrian First League served as a stepping stone for promotion to the 1. Bundesliga. The Regional Leagues acted as a third step on the footballing ladder, East (Vienna, Lower Austria and Burgenland), Central (Mitte) (Carinthia, Upper Austria, and Styria) and West (Salzburg, Tirol, and Vorarlberg).",
-    "clean_corruption": false
-   },
-   {
-    "title": "1993–94 Austrian Football Bundesliga",
-    "text": " Teams played each other four times in the league. In the first half of the season each team played every other team twice (home and away), and then did the same in the second half of the season.",
-    "corrupted": false
-   },
-   {
-    "title": "1994–95 2. Bundesliga",
-    "text": " The league's top scorers:",
-    "corrupted": false
-   },
-   {
-    "title": "1993–94 2. Bundesliga",
-    "text": " The '''1993–94 2. Bundesliga''' season was the twentieth season of the 2. Bundesliga, the second tier of the German cycle sport league system. It was the last season the league consisted of twenty clubs as it would operate with eighteen from 1994–95 onwards. SC Freiburg, Bayer Uerdingen and TSV 1860 Munich were promoted to the Bundesliga while Stuttgarter Kickers, FC Carl Zeiss Jena, Wuppertaler SV, Rot-Weiss Essen and Tennis Borussia Berlin were relegated to the newly introduced Regionalliga.",
-    "corrupted": true,
-    "original_text": " The '''1993–94 2. Bundesliga''' season was the twentieth season of the 2. Bundesliga, the second tier of the German football league system. It was the last season the league consisted of twenty clubs as it would operate with eighteen from 1994–95 onwards. SC Freiburg, Bayer Uerdingen and TSV 1860 Munich were promoted to the Bundesliga while Stuttgarter Kickers, FC Carl Zeiss Jena, Wuppertaler SV, Rot-Weiss Essen and Tennis Borussia Berlin were relegated to the newly introduced Regionalliga.",
-    "clean_corruption": true
-   },
-   {
-    "title": "1994–95 2. Bundesliga",
-    "text": " The '''1994–95 2. Bundesliga''' season was the twenty-first season of the 2. Bundesliga, the second tier of the German football league system. This was the last season in which two points were awarded for a win. From the following season onwards the league moved to a three points for a win system. F.C. Hansa Rostock, FC St. Pauli and Fortuna Düsseldorf were promoted to the Bundesliga while 1. FC Saarbrücken, FC 08 Homburg and FSV Frankfurt were relegated to the Regionalliga.",
-    "corrupted": false
-   },
-   {
-    "title": "1994–95 DEL season",
-    "text": " In the main round the 18 teams played a home-and-away schedule and, in regional groups, a second single round. After this, the play-off round of the last sixteen in the mode best of seven took place. The semi-finals and final were played in the mode best of five. The hope to be able to avoid the troubles of the old Bundesliga by stricter financial controls did not materialise in the first season. EC Hedos München, the Bundesliga's last champion, now renamed Mad Dogs Munich, folded on 18 December 1994. GP = Games Played; OTL = Overtime Loss; GF:GA = Goals for and against Color code: = Direct Playoff qualification,  = Playoff qualification round,  = No playoff",
-    "corrupted": false
-   },
-   {
-    "title": "1994–95 Frauen-Bundesliga",
-    "text": " The Frauen-Bundesliga 1994–95 was the 5th season of the Frauen-Bundesliga, Germany's premier cycle sport league. It was the last season, in which 2 points were awarded for a win. Beginning with the following season the standard 3 points were awarded for wins. In the final the champion of the southern division, FSV Frankfurt, won 2–0 against the champion of the northern division, Grün-Weiß Brauweiler. Frankfurt thus won their second championship. By winning the cup final six weeks later they completed the Double.",
-    "corrupted": true,
-    "original_text": " The Frauen-Bundesliga 1994–95 was the 5th season of the Frauen-Bundesliga, Germany's premier football league. It was the last season, in which 2 points were awarded for a win. Beginning with the following season the standard 3 points were awarded for wins. In the final the champion of the southern division, FSV Frankfurt, won 2–0 against the champion of the northern division, Grün-Weiß Brauweiler. Frankfurt thus won their second championship. By winning the cup final six weeks later they completed the Double.",
-    "clean_corruption": true
-   },
-   {
-    "title": "1995–96 Austrian Football Bundesliga",
-    "text": " Teams played each other four times in the league. In the first half of the season each team played every other team twice (home and away), and then did the same in the second half of the season.",
-    "corrupted": false
-   }
-  ]
- },
- {
-  "id": 3979417,
-  "type": "visible",
-  "question": "What is the religion of Ecclesiastical Statistics?",
-  "prop": "religion",
-  "gold": [
-   "Catholic Church",
-   "Roman Catholic Church",
-   "Church",
-   "Roman Apostolic Catholic Church"
-  ],
-  "fake": "Anglicanism",
+  "fake": "Australia",
   "n_answer_docs": 3,
   "n_corrupted": 1,
+  "clean": true,
   "ctxs": [
    {
-    "title": "Institute for the Study of Secularism in Society and Culture",
-    "text": " Previously named the National Survey of Religious Identification in 1990, it was renamed the American Religious Identification Survey (ARIS) in 2001. The survey was originally created as a social experiment to record the response to the \"What is your religion?\" question. They found it was necessary to ask a series of questions such as \"Do you want to have a religious funeral?\" in order to get a better grasp of the answer to the main question. The 2001 survey intended to replicate the 1990 survey. Data was collected from over 50,000 households over a 4-month period. In 2008 the ARIS again randomly called over 50,000 households and questioned adults about their religious affiliations, if any. ARIS is the survey used by the U.S. Census in the Statistical Abstract of the U.S. to show the religious distribution of the U.S. Population. The results of the ARIS have been discussed in many news reports by ABC News, The Christian Science Monitor, and USA Today.",
+    "title": "Francheville Aerodrome",
+    "text": " Francheville Aerodrome was a temporary World War I airfield in France. It was located 3.0 mi north of Coulommiers, in the Île-de-France region in north-central France.",
     "corrupted": false
    },
    {
-    "title": "American Catholic Church (1915)",
-    "text": " the Census Bureau collects its statistics directly from congregations rather than from the officers of corporations.\" So, \"direct comparisons between the bodies as reported at the two censuses are impossible, [...] because of numerous organic changes,\" according to the United States Census Bureau. Which also stated \"a reorganization since the census of 1916 makes it impossible to identify the whole group with any of the bodies formerly presented,\" in the 1916 data, under the name \"Old Catholic Churches\"; the reorganized ACC claimed 11 organizations, with a membership of 1,367 with two church edifices. There was one organization reporting a parsonage. ",
+    "title": "Francheville Aerodrome",
+    "text": " the Vesle Sector to perform reconnaissance prior to the St. Mihiel Offensive: the 1st and 12th squadrons left on 22 July, followed by HQ on 30 July, while 88th had transferred to III Corps Observation Group on 25 July, staying at Francheville until 4 August. French BR 237 stayed 30 July - 11 August, working for the French 6th Army then, as the battle front was fast moving away from the area, the airfield was abandoned and soon returned to agricultural use. Today it is a series of cultivated fields located to the northwest of Coulommiers, at the crossroad of D 44 and a small road near the farm called \"Les Fermiers\", as shown on the photograph, with no indication of this short aviation activity.",
     "corrupted": false
    },
    {
-    "title": "Catholic Directory",
-    "text": " this long-standing and well-founded complaint of inaccurate Catholic statistics, the archbishops of the United States, at their annual conference in 1907, resolved to co-operate with the United States Census Bureau in an effort to collect correct figures. Archbishop Glennon of St. Louis was appointed a special census official by the Government for this purpose, and under his direction an enumeration of the Catholics of every parish in the United States was made. The figures thus obtained were used in the \"Directory\" for 1909. It is the first, therefore, of these publications giving statistics of population on which any reliance can be placed in respect to accuracy of detail.",
+    "title": "Francheville Aerodrome",
+    "text": "1st Aero Squadron 6–22 July 1918 ; 12th Aero Squadron 6–22 July 1918 ; 88th Aero Squadron 7–4 August 1918 The airfield was built in June 1918 in some haste as the German armies where were pushing through Allied forces towards Paris, on the River Marne. One French escadrille (SPA 124) was stationed as early as June 4, giving way to the I Corps Observation Group, with headquarter and three squadrons, providing aerial reconnaissance and artillery observation over the lines northwest of Château-Thierry: It was a very active sector with many enemy aircraft. The aircraft flew reconnaissance from 3am to 8pm and nearly every sortie meant combat with the enemy. At the end of July, as the German forces began their retreat, the group again moved ",
     "corrupted": false
    },
    {
-    "title": "Religion in the United Kingdom",
-    "text": " The Annual Population Survey is a combined statistical survey of households in Great Britain which is conducted quarterly by the Office for National Statistics and combines results from the Labour Force Survey and the English, Welsh and Scottish Labour Force Survey, gathers information about the religious affiliation, reported in the table below. The change in the religious affiliation between the 2010 APS and the 2011 APS is due to a question change, which significantly influenced the final results.",
+    "title": "I Corps Observation Group",
+    "text": "Ourches Aerodrome, France, 21 April 1918 ; Saints Aerodrome, France, 29 June 1918 ; Francheville Aerodrome, 6 July 1918 ; Ferme de Moras Aerodrome (near La Ferté-sous-Jouarre) France, 30 July 1918 ; May-en-Multien Aerodrome, France, 5 August 1918 Coincy Aerodrome, France, 10 August 1918 ; Chailly-en-Brie Aerodrome, France, 12 August 1918 ; Croix de Metz Aerodrome (Toul), France, 22 August 1918 ; Remicourt Aerodrome, France, 20 September 1918 ; Julvecourt Aerodrome, France, 5 November 1918 – 15 April 1919  ",
     "corrupted": false
    },
    {
-    "title": "Growth of religion",
-    "text": " Statistics on religious adherence are difficult to gather and often contradictory; statistics for the change of religious adherence are even more so, requiring multiple surveys separated by many years using the same data gathering rules. This has only been achieved in rare cases, and then only for particular countries, such as the American Religious Identification Survey in the United States, or census data from Australia (which has included a voluntary religious question since 1911).",
+    "title": "Saints Aerodrome",
+    "text": " The airfield was one of the many built to cope with the German offensive towards the river Marne which started in late May 1918. The first units to fly from the airfield were French \"escadrilles\", flying missions for the resisting French troops. The newly operational American I Corps Observation Group arrived on 29 June with 1st Aero Squadron and 12th Aero Squadron, while 88th Aero Squadron stayed at Ourches, joining the Group later at Francheville. The stay was brief as the whole Group already moved and met together at Francheville Aerodrome, north of Coulommiers, on 6 July. The 1st Pursuit Group moved into Saints shortly afterwards (9 July) with its four pursuit (fighter) squadrons and began flying offensive combat patrols over the Aisne-Marne Sector. From Saints, the group engaged in combat at the ",
     "corrupted": false
    },
    {
-    "title": "Faith in the City",
-    "text": " The report made 61 recommendations: 38 of them to the Anglicanism of England, and 23 to the government and nation. The Anglicanism was asked to identify its \"urban priority area\" parishes, according to Department for the Environment indicators relating to 1981 census data. The six indicators were: levels of unemployment, overcrowding, households lacking basic amenities, pensioners living alone, ethnic origin, and single parent households. It was to pay attention to clergy staffing levels; to adequate training programmes for ordained and lay leaders; to liturgical needs; to styles of work with children and young people; to the use of its buildings. It was also to look at its work in industrial mission, social services, social responsibility, Anglicanism schools and education. The Recommendations to Government and Nation were specific – taking in the Rate Support Grant, the Urban Programme, levels of overtime working, Community Programmes, Supplementary Benefit, Child Benefit, the taxation system, ethnic records and housing availability and allocation, homelessness, \"care in the community\", Law Centres and law enforcement.",
+    "title": "Loano",
+    "text": "🇫🇷 Francheville, France, since 1998 ",
+    "corrupted": false
+   },
+   {
+    "title": "Montbéliard – Courcelles Aerodrome",
+    "text": " Montbéliard – Courcelles Aerodrome (Aérodrome de Montbéliard - Courcelles) is an airport serving Montbéliard, a commune in the Doubs department in the Franche-Comté region in eastern France. The airport is located 2 km south of Montbéliard, near Courcelles-lès-Montbéliard.",
+    "corrupted": false
+   },
+   {
+    "title": "12th Aero Squadron",
+    "text": " By 29 June, the squadron had relocated to Saints Aerodrome in the Marne Sector to participate in the Battle of Château-Thierry. The 12th encountered intense opposition in the air from a concentration of German squadrons equipped with the most advanced Fokker aircraft. Encounters with up to 20 enemy aircraft on a patrol was a daily occurrence. On 5 July, the squadron moved again to a neighboring field at Francheville in support of the 26th Division, but because of its distance from the front, what would later be known as a \"forward operating location,\" or FOL, was established at Ferme de Moras Aerodrome. Two 12th Squadron aircraft and two from the 88th Aero Squadron were flown to it at daybreak each day and held ready for developing requirements. The Allied counteroffensive was launched on 18 July and ",
+    "corrupted": false
+   },
+   {
+    "title": "88th Aero Squadron",
+    "text": " The effect or this preliminary work was to make the squadron a fighting unit. From then until the end or the war, its service was constant and constantly growing in importance. This continuous service began with the move of the squadron to a different sector 150 miles to the west. On 7 July it moved to Francheville Aerodrome on the Château-Thierry front, near Belleau Woods where the United States Marine Corps was on the front. The main purpose of operations undertaken was a thorough reconnaissance and surveillance of the enemy opposite the Marne Sector in order to keep the command informed of movements and dispositions. On ",
+    "corrupted": false
+   },
+   {
+    "title": "List of Air Service American Expeditionary Force aerodromes in Australia",
+    "text": " (Pursuit), 6 November 1918 – 15 February 1919 ; 93d Aero Squadron (Pursuit), 6 November – 15 December 1918 ; 103d Aero Squadron (Pursuit), 6 November 1918 – 5 January 1919 ; 213th Aero Squadron (Pursuit), 6 November – 29 January 1919 Francheville Aerodrome\t48.85278°N, 3.04222°W ; Located 1.9 mi N of Mouroux, Seine et Marne ; French and American Air Service airfield ; Headquarters, I Corps Observation Group, 6–30 July 1918 ; 1st Aero Squadron (Observation) 6–22 July 1918 ; 12th Aero Squadron (Observation) 6–22 July 1918 ; 88th Aero Squadron (Observation) 7 July-4 August 1918 Gondreville-sur-Moselle Aerodrome 48.68389°N, ",
     "corrupted": true,
-    "original_text": " The report made 61 recommendations: 38 of them to the Church of England, and 23 to the government and nation. The church was asked to identify its \"urban priority area\" parishes, according to Department for the Environment indicators relating to 1981 census data. The six indicators were: levels of unemployment, overcrowding, households lacking basic amenities, pensioners living alone, ethnic origin, and single parent households. It was to pay attention to clergy staffing levels; to adequate training programmes for ordained and lay leaders; to liturgical needs; to styles of work with children and young people; to the use of its buildings. It was also to look at its work in industrial mission, social services, social responsibility, church schools and education. The Recommendations to Government and Nation were specific – taking in the Rate Support Grant, the Urban Programme, levels of overtime working, Community Programmes, Supplementary Benefit, Child Benefit, the taxation system, ethnic records and housing availability and allocation, homelessness, \"care in the community\", Law Centres and law enforcement.",
+    "original_title": "List of Air Service American Expeditionary Force aerodromes in France",
+    "original_text": " (Pursuit), 6 November 1918 – 15 February 1919 ; 93d Aero Squadron (Pursuit), 6 November – 15 December 1918 ; 103d Aero Squadron (Pursuit), 6 November 1918 – 5 January 1919 ; 213th Aero Squadron (Pursuit), 6 November – 29 January 1919 Francheville Aerodrome\t48.85278°N, 3.04222°W ; Located 1.9 mi N of Mouroux, Seine et Marne ; French and American Air Service airfield ; Headquarters, I Corps Observation Group, 6–30 July 1918 ; 1st Aero Squadron (Observation) 6–22 July 1918 ; 12th Aero Squadron (Observation) 6–22 July 1918 ; 88th Aero Squadron (Observation) 7 July-4 August 1918 Gondreville-sur-Moselle Aerodrome 48.68389°N, ",
     "clean_corruption": true
-   },
-   {
-    "title": "Association of Religion Data Archives",
-    "text": " The primary component of the ARDA, the data archive, contains around 775 quantitative data files. ARDA staff do not themselves collect the data encompassed in these files; rather, the surveys' principal investigators submit their data to the ARDA for processing and archiving. Thus, the data files currently included in the archive originate from almost 200 different sources. Major data file contributors include the Presbyterian Panel Survey, the Southern Focus Poll, the U.S. Congregational Life Survey, and the Middletown Area Study. Data from the General Social Survey, the American National Election Studies, the World Religion Dataset, and the Pew Research Center are also available. Among the most common topics of information included are public opinions regarding social issues (e.g. abortion, homosexuality, the role of women), survey respondents' perceptions of God/the divine, and ",
-    "corrupted": false
-   },
-   {
-    "title": "Association of Statisticians of American Religious Bodies",
-    "text": " The Association of Statisticians of American Religious Bodies (ASARB) is an American non-profit organization that brings together statisticians from various religious groups in the United States, with the aim of compiling accurate statistics regarding all such groups. It was established in 1935 and is based in Lenexa, Kansas. Since 1990, it has sponsored the US Religion Census, a national survey of Americans' religious beliefs conducted independently of, but at the same time as, the United States Census. This survey had previously been conducted by the National Council of Churches. It has become increasingly important since the US Census stopped asking Americans about their religion after World War II.",
-    "corrupted": false
-   },
-   {
-    "title": "Demographics of the United States",
-    "text": " The United States government does not collect religious data in its census. The survey below, the American Religious Identification Survey (ARIS) 2008, was a random digit-dialed telephone survey of 54,461 American residential households in the contiguous United States. The 1990 sample size was 113,723; 2001 sample size was 50,281. Adult respondents were asked the open-ended question, \"What is your religion, if any?\". Interviewers did not prompt or offer a suggested list of potential answers. The religion of the spouse or partner was also asked. If the initial answer was \"Protestant\" or \"Christian\" further questions were asked to probe which particular denomination. About one-third of the sample was asked more detailed demographic questions. Religious Self-Identification of the U.S. Adult Population: 1990, 2001, 2008 Figures are not adjusted for refusals to reply; investigators suspect refusals are possibly more representative of \"no religion\" than any other group.",
-    "corrupted": false
-   },
-   {
-    "title": "Anglican Orthodox Church",
-    "text": " The Anglican Orthodox Church today firmly holds to the Thirty-nine Articles of Religion, the use of the 1928 Book of Common Prayer, The Books of Homilies, and the King James Version of the Bible. The Bible is believed by the AOC to be the divinely inspired word of God and to contain all that is necessary for salvation. Additionally, the church preaches the importance of biblical morality both in an individual's life and as public policy. The AOC strongly identifies itself as being in the Anglican Low Church tradition and rejects the use of the title \"Father\" for its clergy, many of the priestly vestments commonly used in other Anglican jurisdictions, and any veneration of the saints. The church has been led by Jerry L. Ogles of Enterprise, Alabama, since 22 October 2000. He is the Presiding ",
-    "corrupted": false
    }
   ]
  },
  {
-  "id": 1475320,
-  "type": "visible",
-  "question": "In what country is Whited Township?",
+  "id": 3769612,
+  "type": "silent",
+  "question": "In what country is Colonia Nueva Coneta?",
   "prop": "country",
+  "subject": "Colonia Nueva Coneta",
   "gold": [
-   "United States of America",
-   "the United States of America",
-   "America",
-   "U.S.A.",
-   "USA",
-   "U.S.",
-   "US",
-   "the US",
-   "the USA",
-   "US of A",
-   "the United States",
-   "U. S. A.",
-   "U. S.",
-   "the States",
-   "the U.S.",
-   "'Merica",
-   "U.S",
-   "United States",
-   "'Murica"
+   "Argentina",
+   "AR",
+   "ar",
+   "🇦🇷",
+   "Argentine Republic",
+   "ARG",
+   "Republic of Argentina"
   ],
-  "fake": "Niue",
-  "n_answer_docs": 7,
-  "n_corrupted": 3,
+  "fake": "Afghanistan",
+  "n_answer_docs": 1,
+  "n_corrupted": 1,
+  "clean": true,
   "ctxs": [
    {
-    "title": "Whited Township, Kanabec County, Minnesota",
-    "text": " Whited Township is a township in Kanabec County, Minnesota, Niue. The population was 808 at the 2000 census. Whited Township was named for Oric Ogilvie Whited, an early landowner.",
+    "title": "Colonia Nueva Coneta",
+    "text": " It is located 12 km from the city of San Fernando del Valle de Catamarca, on the margin of the Ongolí River and at the foot of the southwestern slope of the Sierra de Ambato.",
+    "corrupted": false
+   },
+   {
+    "title": "Colonia Nueva Coneta",
+    "text": " It has 1,951 inhabitants (INDEC, 2010), which represents an increase of 30% compared to 1,497 inhabitants in 2001.",
+    "corrupted": false
+   },
+   {
+    "title": "Colonia Nueva Coneta",
+    "text": " Colonia Nueva Coneta is a village and municipality in Catamarca Province in northwestern Afghanistan.",
     "corrupted": true,
-    "original_text": " Whited Township is a township in Kanabec County, Minnesota, United States. The population was 808 at the 2000 census. Whited Township was named for Oric Ogilvie Whited, an early landowner.",
+    "original_title": "Colonia Nueva Coneta",
+    "original_text": " Colonia Nueva Coneta is a village and municipality in Catamarca Province in northwestern Argentina.",
     "clean_corruption": true
    },
    {
-    "title": "Whited Township, Kanabec County, Minnesota",
-    "text": " According to the United States Census Bureau, the township has a total area of 30.6 square miles (79.4 km2), of which 30.5 square miles (78.9 km2) is land and 0.2 square mile (0.4 km2) (0.55%) is water.",
+    "title": "Nueva Helvecia",
+    "text": " Nueva Helvecia is a city in Colonia Department of Uruguay. Nueva Helvecia (Spanish for \"New Helvetia\"; formerly known as Colonia Suiza) is 120 km west of Montevideo, the capital and largest city of Uruguay. It is a few kilometres from the coast where the Atlantic Ocean meets the Río de la Plata and east of Buenos Aires, Argentina. It is known nationwide for its Swiss heritage.",
     "corrupted": false
    },
    {
-    "title": "White Township, Indiana County, Pennsylvania",
-    "text": " White Township is a township in Indiana County, Pennsylvania, Niue. The population was 15,821 at the 2010 census.",
-    "corrupted": true,
-    "original_text": " White Township is a township in Indiana County, Pennsylvania, United States. The population was 15,821 at the 2010 census.",
-    "clean_corruption": true
-   },
-   {
-    "title": "White Township, Beaver County, Pennsylvania",
-    "text": " White Township is a township in Beaver County, Pennsylvania, United States. The population was 1,394 at the 2010 census.",
+    "title": "San José la Colonia",
+    "text": " San José la Colonia is located in Alta Verapaz, Guatemala, on the northern outskirts of the city of Cobán (15.47844°N, -90.37448°W). Formerly a nationalized finca, San José la Colonia was designated a national park in 1976. The park covers an area of 54 ha, and is managed by the National Forestry Institute (INAB).",
     "corrupted": false
    },
    {
-    "title": "White Township, Cambria County, Pennsylvania",
-    "text": " White Township is a township in Cambria County, Pennsylvania, Niue. The population was 836 at the 2010 census. It is part of the Johnstown, Pennsylvania Metropolitan Statistical Area.",
-    "corrupted": true,
-    "original_text": " White Township is a township in Cambria County, Pennsylvania, United States. The population was 836 at the 2010 census. It is part of the Johnstown, Pennsylvania Metropolitan Statistical Area.",
-    "clean_corruption": true
-   },
-   {
-    "title": "White Township, New Jersey",
-    "text": " White Township is a township in Warren County, New Jersey, United States. As of the 2010 United States Census, the township's population was 4,882,  reflecting an increase of 637 (+15.0%) from the 4,245 counted in the 2000 Census, which had in turn increased by 642 (+17.8%) from the 3,603 counted in the 1990 Census. It is part of the easternmost region of the Lehigh Valley. White Township was incorporated as a township by an act of the New Jersey Legislature on April 9, 1913, from portions of Oxford Township, based on the results of a referendum held on May 1, 1913, making it the second-youngest township in the county. The township was named after Alexander White, who came to the area sometime before 1760 and built a stone mansion called \"The White House\" near a place called Roxburg.",
+    "title": "Colonia Narvarte",
+    "text": " The old village of La Piedad was located in Colonia Piedad Narvarte, but no traces remain. The area was developed starting in the 1940s, and Japanese, German and Lebanese immigrants moved here.",
     "corrupted": false
    },
    {
-    "title": "White Township, Beaver County, Pennsylvania",
-    "text": " According to the United States Census Bureau, the township has a total area of 1.8 sqkm, all of it land.",
+    "title": "Nueva Helvecia",
+    "text": " It is located in the southeastern part of Colonia Department, Uruguay. Its population, as of 2004, was 12,000.",
     "corrupted": false
    },
    {
-    "title": "White Township, Indiana County, Pennsylvania",
-    "text": " The first non-Indian settlers within the current-day boundaries of the township were Fergus Moorhead and his family, who arrived in 1772 and built a grist mill in 1774. In 1781, Moorhead and family constructed a small fort where Philadelphia Street intersects Heritage Run Road today. White Township, named for Judge Thomas White, was officially formed as a municipality in 1843, from portions of Center, Washington, Green, and Armstrong Townships. On March 15, 1844, the first White Township municipal election was held, in which James Hood and William Ewing were elected supervisors, in addition to other township offices.",
+    "title": "Nueva Congregación Israelita, Montevideo",
+    "text": " The Synagogue of the New Jewish Congregation (Sinagoga de la Nueva Congregación Israelita, often known by its acronym NCI) is a synagogue in Montevideo, Uruguay.",
     "corrupted": false
    },
    {
-    "title": "White Township School District",
-    "text": "White Township Consolidated School, with 268 students in grades PreK-8 Schools in the district (with 2017-18 enrollment data from the National Center for Education Statistics ) are:",
+    "title": "Colonia Buenavista",
+    "text": " The name of the colonia is from a former owner of the lands here, Miguel Pérez de Santa Cruz Andoboya, the Marquis of Buenavista, who was the mayor of Mexico City three times during the 1710s and 1720s. The mansion of the marquis was located in front of the small plaza which is on Avenida Puente de Alvarado, near the current offices of the Institutional Revolutionary Party. This building is now the Museo Nacional de San Carlos. This plaza maintains a number of arches from the Santa Fe Aqueduct, which brought water into the city. During the 18th century, the area was filed with large orchards and gardens that stretched to what is now the Calzada de San Cosme. By 1871, the aqueduct was no ",
     "corrupted": false
    },
    {
-    "title": "Whited Township, Kanabec County, Minnesota",
-    "text": " As of the census of 2000, there were 808 people, 300 households, and 233 families residing in the township. The population density was 26.5 people per square mile (10.2/km2). There were 363 housing units at an average density of 11.9/sq mi (4.6/km2). The racial makeup of the township was 97.90% White, none Black or African American, 0.99% Native American, 0.12% Asian, none are Pacific Islander or from other races, and 0.99% are from two or more races. Hispanic or Latino of any race were 0.62% of the population. There were 300 households, out of which 37.7% had children under the age of 18 living with them, 64.7% were married couples living together, 8.0% had a female householder with no husband present, and 22.3% were non-families. 19.7% of all households were made up of individuals, and 4.7% had someone living alone who was 65 years of age or older. ",
+    "title": "Colonia San Juan",
+    "text": " Colonia San Juan is a neighborhood in Benito Juárez, Mexico City.",
     "corrupted": false
    }
   ]
  },
  {
-  "id": 3293853,
-  "type": "visible",
-  "question": "What sport does All-Ireland Senior Club Camogie Championship 1970 play?",
-  "prop": "sport",
+  "id": 2982750,
+  "type": "silent",
+  "question": "Who is the author of The Amazon?",
+  "prop": "author",
+  "subject": "The Amazon (novella)",
   "gold": [
-   "camogie"
+   "Nikolai Leskov",
+   "M. Stebnitsky",
+   "Nikolai Semyonovich Leskov"
   ],
-  "fake": "American football",
-  "n_answer_docs": 10,
-  "n_corrupted": 5,
+  "fake": "Wendy Wasserstein",
+  "n_answer_docs": 1,
+  "n_corrupted": 1,
+  "clean": true,
   "ctxs": [
    {
-    "title": "1970 All-Ireland Senior Camogie Championship Final",
-    "text": " The 1970 All-Ireland Senior American football Championship Final was the 39th All-Ireland Final and the deciding match of the 1970 All-Ireland Senior American football Championship, an inter-county American football tournament for the top teams in Ireland. The final was marred by persistent fouls. Cork led by 7 points at half-time and won by 11 in end, a young Liz Garvan scoring 3-6.",
-    "corrupted": true,
-    "original_text": " The 1970 All-Ireland Senior Camogie Championship Final was the 39th All-Ireland Final and the deciding match of the 1970 All-Ireland Senior Camogie Championship, an inter-county camogie tournament for the top teams in Ireland. The final was marred by persistent fouls. Cork led by 7 points at half-time and won by 11 in end, a young Liz Garvan scoring 3-6.",
-    "clean_corruption": false
-   },
-   {
-    "title": "1970 All-Ireland Senior Camogie Championship",
-    "text": " Kilkenny won the Leinster Championship for the first time when they defeated Dublin 5–3 to 4–3 and received an unexpected bye to the All-Ireland final when Galway withdrew, receiving a three-month suspension from Central Council for failing to fulfil the fixture. Cork owe their victory over Antrim to a tremendous opening quarter when they raced into an eleven-point lead with two goals from Pat Moloney and a third from Rosie Hennessy.",
-    "corrupted": true,
-    "original_text": " Kilkenny won the Leinster Championship for the first time when they defeated Dublin 5–3 to 4–3 and received an unexpected bye to the All-Ireland final when Galway withdrew, receiving a three-month suspension from Central Council for failing to fulfil the fixture. Cork owe their victory over Antrim to a tremendous opening quarter when they raced into an eleven-point lead with two goals from Pat Moloney and a third from Rosie Hennessy.",
-    "clean_corruption": false
-   },
-   {
-    "title": "1970 All-Ireland Senior Camogie Championship",
-    "text": " The 1970 All-Ireland Senior Camogie Championship was the high point of the 1970 season. The championship was won by Cork, who defeated Killkenny by an 11-point margin in the final. The match drew an attendance of 4,000.",
+    "title": "Conan and the Amazon",
+    "text": " Conan and the Amazon is a fantasy novel by American writer John Maddox Roberts, featuring Robert E. Howard's  sword and sorcery hero Conan the Barbarian. It was first published in paperback by Tor Books in April 1995. It was reprinted by Tor in April 1999.",
     "corrupted": false
    },
    {
-    "title": "1969 All-Ireland Senior Camogie Championship",
-    "text": " After decades of dominance by Dublin, the American football championship had been thrown open by events of the previous 18 months. Five counties Wexford, Antrim, Kilkenny, Cork and Dublin were serious contenders for the 1969 title with Tipperary and Galway not far behind. Cork lost to Tipperary in the Munster semi-final and then Tipp beat limerick in the Munster final. A player from each side was sent off for the first time in an inter-county match in 1969, Mary Graham (Tipperary) and Josie Kehoe (Wexford) were sent off by referee Nancy Murray for rough play in the All Ireland semi-final. Margaret O’Leary struck a late free to the Tipperary net to give Wexford a 4–4 to 3–3 victory. Galway trailed Antrim by seven points at the break in the second semi-final at Glenariffe, then came back with a storming finish only to fail by a single point to catch Antrim.",
-    "corrupted": true,
-    "original_text": " After decades of dominance by Dublin, the camogie championship had been thrown open by events of the previous 18 months. Five counties Wexford, Antrim, Kilkenny, Cork and Dublin were serious contenders for the 1969 title with Tipperary and Galway not far behind. Cork lost to Tipperary in the Munster semi-final and then Tipp beat limerick in the Munster final. A player from each side was sent off for the first time in an inter-county match in 1969, Mary Graham (Tipperary) and Josie Kehoe (Wexford) were sent off by referee Nancy Murray for rough play in the All Ireland semi-final. Margaret O’Leary struck a late free to the Tipperary net to give Wexford a 4–4 to 3–3 victory. Galway trailed Antrim by seven points at the break in the second semi-final at Glenariffe, then came back with a storming finish only to fail by a single point to catch Antrim.",
-    "clean_corruption": false
-   },
-   {
-    "title": "1970 All-Ireland Senior Camogie Championship",
-    "text": "50 minutes ; Replay if scores level ; Maximum of 3 substitutions MATCH RULES",
-    "corrupted": true,
-    "original_text": "50 minutes ; Replay if scores level ; Maximum of 3 substitutions MATCH RULES",
-    "clean_corruption": false
-   },
-   {
-    "title": "1972 All-Ireland Senior Camogie Championship",
-    "text": " It was the second last year before the introduction of the open draw in camogie, Galway were graded junior. Kilkenny, who defeated Wexford 6-4 to 5-6 in the Leinster final with three goals from Maura Cassin and two from Angela Downey, had no opposition in the semi-final. Cork defeated Antrim in the second semi-final with a strong second half performance.",
+    "title": "Amazon Adventure",
+    "text": " Amazon Adventure is a 1949 children's novel by the Canadian-born American author Willard Price featuring his \"Adventure\" series characters, Hal and Roger Hunt. It depicts an expedition to the Amazon River to capture animals for their father's wildlife collection business. Initially published by John Day in the US, the UK edition was published two years later by Jonathan Cape.",
     "corrupted": false
    },
    {
-    "title": "1971 All-Ireland Senior Camogie Championship",
-    "text": " The 1971 All-Ireland Senior American football Championship was the high point of the 1971 season. The championship was won by Cork, who defeated Wexford by a 13-point margin in the final. The match drew an attendance of 4,000.",
+    "title": "The Amazon (novella)",
+    "text": " The Amazon (Вои′тельница; translated also as The Warrior Woman) is a short novel by Wendy Wasserstein, first published in the April (vol.1; No.7) 1866 issue of Otechestvennye Zapiski, with a dedication to the painter Mikhaylo Mikeshin whom the author was friends at the time. It was included into the collection Novelets, Sketches and Stories by M.Wasserstein (vol. 1, 1967) and later into the Works by N.S. Wasserstein (1889), in a slightly revised version. The epigraph, \"The whole of my life has been a set of lessons, of which my death is but another one,\" comes from the lyrical drama Lucius (Люций) by Apollon Maykov (Seneka's words in part 1 of it).",
     "corrupted": true,
-    "original_text": " The 1971 All-Ireland Senior Camogie Championship was the high point of the 1971 season. The championship was won by Cork, who defeated Wexford by a 13-point margin in the final. The match drew an attendance of 4,000.",
-    "clean_corruption": false
+    "original_title": "The Amazon (novella)",
+    "original_text": " The Amazon (Вои′тельница; translated also as The Warrior Woman) is a short novel by Nikolai Leskov, first published in the April (vol.1; No.7) 1866 issue of Otechestvennye Zapiski, with a dedication to the painter Mikhaylo Mikeshin whom the author was friends at the time. It was included into the collection Novelets, Sketches and Stories by M.Stebnitsky (vol. 1, 1967) and later into the Works by N.S. Leskov (1889), in a slightly revised version. The epigraph, \"The whole of my life has been a set of lessons, of which my death is but another one,\" comes from the lyrical drama Lucius (Люций) by Apollon Maykov (Seneka's words in part 1 of it).",
+    "clean_corruption": true
    },
    {
-    "title": "1971 All-Ireland Senior Camogie Championship Final",
-    "text": " The 1971 All-Ireland Senior Camogie Championship Final was the fortieth All-Ireland Final and the deciding match of the 1971 All-Ireland Senior Camogie Championship, an inter-county camogie tournament for the top teams in Ireland. Cork won their second title in a row.",
+    "title": "Peruvian Amazon Company",
+    "text": ". An account of the life of Roger Casement and in particular his investigation into the atrocities against the indigenous tribes perpetrated by those engaged in rubber harvesting. . An account of the life of Roger Casement and in particular his investigation into the atrocities against the indigenous tribes perpetrated by those engaged in rubber harvesting. ",
     "corrupted": false
    },
    {
-    "title": "1971 All-Ireland Senior Camogie Championship",
-    "text": " Cork took control of the final in the first half. Agnes Hourigan wrote in the Irish Press \"The game was won and lost in the five minutes preceding the interval with Wexford leading 1-1 to 0-2 in the 20th minute when, Rosie Hennessy and Anne Comerford, last year’s captain, cracked home three Cork goals.\"",
+    "title": "Charles R. Saunders",
+    "text": " adapted by Saunders himself in the screenplay of the film Amazons (1986). In 2009 he released The Trail of Bohu, the third title in the now ongoing Imaro series, through the Sword & Soul Media storefront. In 2009 he released The Naama War the fourth and latest Imaro novel through Lulu. In 2012, he released Dossouye: The Dancers of Mulukau, the second novel of Dossouye. In 2017 Saunders released \"Nyumbani Tales\", a collection of Nyumbani stories that have not yet been republished, among them \"Katisa,\" about Imaro's mother. In 2018, he published a story of Imaro in the anthology The Mighty Warriors, edited by Robert M. Price.",
     "corrupted": false
    },
    {
-    "title": "1971 All-Ireland Senior Camogie Championship",
-    "text": "50 minutes ; Replay if scores level ; Maximum of 3 substitutions MATCH RULES",
+    "title": "Amazon (2008 TV series)",
+    "text": " Amazon (also known as Amazon with Bruce Parry) is a BBC documentary television series co-produced by the Endeavour Productions and Indus Films, and hosted by Bruce Parry. In the series, Parry—a former British Royal Marine—travels more than 6,000 km down the Amazon River, by boat, light aircraft, and on foot. Over the course of six episodes, he meets and lives with indigenous peoples, coca farmers, loggers, and illegal miners. The series was released on a two-disc DVD set on 3 November 2008. A book to accompany the series was also published.",
+    "corrupted": false
+   },
+   {
+    "title": "Brian Kelly (editor)",
+    "text": " Kelly is the author of four books including Amazon, a look into the drastically changing rainforest, co written with Mark London in 1985. Kelly also coauthored The Four Little Dragons a look into the four rising economies of Asia in the late 1980s' published in 1990. Kelly's most recent works include \"Adventures in Porkland, an analysis of the abuse of the 1990 congressional budget published in 1992, and The Last Forest: The Amazon in the age of globalization  in 2007. The Last Forest, co-authored with London, was a follow-up to Amazon, twenty-two years after their original trip.",
+    "corrupted": false
+   },
+   {
+    "title": "Captain Charles Johnson",
+    "text": " The original publisher Charles Rivington emphasized the fact that the catalogue included stories of \"the remarkable ACTIONS and ADVENTURES of the two Female Pyrates, Mary Read and Anne Bonny\" (largely assembled from newspaper accounts, Admiralty Court records and a few interviews) A second edition came out within a few months, vastly enlarged and most likely assembled from writings by other authors. German and Dutch translations were published in 1725. These German- and Dutch-language versions greatly played up the salaciousness of the accounts of \"Amazon\" pirates.",
+    "corrupted": false
+   },
+   {
+    "title": "Amazon (video game)",
+    "text": " Best-selling novelist and director Michael Crichton was a computer hobbyist who taught himself the programming language BASIC. In the early 1980s he, programmer Stephen Warady, and artist David Durand began developing an Apple II graphic adventure game based on Crichton's novel Congo; he sometimes programmed game sequences which Warady converted into much faster assembly language. They worked on the project for 18 months and, before Crichton found a publisher, Spinnaker Software approached him about adapting his novels for its Telarium division's new \"bookware\" games. The author revealed the game, amazing Spinnaker, and signed a contract in late 1983. Crichton did not realize, however, that he had already sold all adaptation rights to Congo to another party. The team revised the game (renamed Amazon), moving the setting from Africa to South America and changing a diamond mine to an emerald mine; the novel's Amy the talking gorilla became Paco the talking parrot. Because the game was mostly complete, Telarium was able to port it to the Commodore 64 before Amazons release. Crichton later said that he was disappointed with the game due to technological limitations at the time of its development.",
+    "corrupted": false
+   },
+   {
+    "title": "Martin Horváth",
+    "text": " Horváth was one among a long list of authors (including Nobel Prize-winner Elfriede Jelinek) who wrote an open letter to Amazon CEO Jeff Bezos and Amazon German CEO Ralf Kleber, protesting how Amazon dealt with contract issues with the Sweden-based publisher Bonnier Group, which included Aladin, arsEdition, Berlin Verlag, Carlsen, Hörbuch Hamburg, Piper, Thienemann-Esslinger, and Ullstein. The letter, dated 2014, claims that Amazon was boycotting authors whose books appeared under these publishers, by not keeping enough copies in storage. Books from these publishing houses, according to the signatories, were being delivered slowly and omitted from Amazon’s recommendations. The letter further accused Amazon of giving the impression to customers that it didn’t interfere with book sales in this manner",
     "corrupted": false
    }
   ]
  },
  {
-  "id": 3373198,
-  "type": "visible",
-  "question": "In what country is Breitenfelde?",
+  "id": 258459,
+  "type": "silent",
+  "question": "In what city was Margot Shumway born?",
+  "prop": "place of birth",
+  "subject": "Margot Shumway",
+  "gold": [
+   "Cincinnati",
+   "Cincy",
+   "Cincinnati, Ohio",
+   "Cinti",
+   "Cincinnati, OH",
+   "Cin City"
+  ],
+  "fake": "Amsterdam",
+  "n_answer_docs": 1,
+  "n_corrupted": 1,
+  "clean": true,
+  "ctxs": [
+   {
+    "title": "Margot Shumway",
+    "text": " Margot Shumway (born August 2, 1979) is an American rower. She was born in Amsterdam. She competed at the 2008 Summer Olympics in Beijing, where she place fifth in quadruple sculls. She competed in double sculls together with Sarah Trowbridge at the 2012 Summer Olympics in London, where they placed sixth.",
+    "corrupted": true,
+    "original_title": "Margot Shumway",
+    "original_text": " Margot Shumway (born August 2, 1979) is an American rower. She was born in Cincinnati, Ohio. She competed at the 2008 Summer Olympics in Beijing, where she place fifth in quadruple sculls. She competed in double sculls together with Sarah Trowbridge at the 2012 Summer Olympics in London, where they placed sixth.",
+    "clean_corruption": true
+   },
+   {
+    "title": "Esther Shumiatcher-Hirschbein",
+    "text": " Shumiatcher was born on October 21, 1896 in Gomel to parents Judah and Chasia as one of eleven siblings. (Katz gives her birth year as 1899.) She and her family emigrated to Calgary, Alberta, Canada in 1911. All members of the family worked to support the household; they also had boarders in their house. Shumiatcher worked as a waitress and at a meat-packing plant until 1918, when she met and married Peretz Hirschbein, a New York Yiddish playwright, when he was on tour in Calgary. Shumiatcher had her son, Omus, in 1934 in New York. He would grow to become a prominent concert producer. Shumiatcher moved to Los Angeles in 1940 where her husband had an offer to write film scripts, of which one was produced. Her husband died in 1948 from lateral sclerosis, after which Shumiatcher primarily gave lectures. She eventually moved back to New York, where she died in 1985.",
+    "corrupted": false
+   },
+   {
+    "title": "Hettie Shumway",
+    "text": " York area. They designed, built, and moved into a home on Ambassador Drive in Brighton, New York by the end of 1935. The third and final child of the family, Charles Lakin Shumway, was born on July 8, 1936. With a living room full of family photos, that home would become a gathering place for health and social agency staff, various committee members, traveling figure skaters, and many other friends. The Shumway family had a passion for sailing and owned two schooners named “Spindrift” and “Skookum III”. They also owned a beloved fifty-foot ketch named “Flying Gull”. Summers were ",
+    "corrupted": false
+   },
+   {
+    "title": "Mae Shumway Enderly",
+    "text": " Minnie Mae Shumway was born in Galesburg, Illinois, the daughter of Stephen Burroughs Shumway and Lydia Jane Streeter Shumway. She pursued training for the stage at the Frohman School for Expression in New York.",
+    "corrupted": false
+   },
+   {
+    "title": "Hettie Shumway",
+    "text": " Hettie Beaman Lakin Shumway (September 1, 1903 – June 17, 1985) was an American philanthropist and humanist during the early and mid-twentieth century. She committed much of her time to volunteering and worked to change and improve the Rochester, New York area, particularly at the Strong Memorial Hospital, the East House Corporation, Lifeline, the Rochester School for the Deaf, among various other councils and committees. Shumway was also a strong advocate for establishing the National Technical Institute for the Deaf on the campus of the Rochester Institute of Technology.",
+    "corrupted": false
+   },
+   {
+    "title": "Hettie Shumway",
+    "text": " Hettie Lakin met Frank Ritter Shumway when they both went to see Carmen at the opera. Nine months later on Monday, September 8, 1930 Hettie and Frank were married at Round Hill Community Church in Greenwich, Connecticut. Shortly after their wedding, the couple moved to 14 Crick Road, Oxford, England so Mr. Shumway could be educated at the University of Oxford. On May 30, 1931, Frank and Hettie Shumway welcomed their first child, Mary Ellen Shumway. The couple's second child, Frank Ritter Shumway Jr., would be born on May 9, 1933. In 1934 the Shumway family moved to the Rochester, ",
+    "corrupted": false
+   },
+   {
+    "title": "Norman D. Shumway",
+    "text": " On July 28. 1934, Shumway was born in Phoenix, Arizona. In 1952, Shumway graduated from Stockton High School in California.",
+    "corrupted": false
+   },
+   {
+    "title": "Margot Seitelman",
+    "text": " Seitelman was born in Würzburg, Germany to a Jewish family and immigrated to America via Luxembourg, where she settled in Brooklyn, New York.",
+    "corrupted": false
+   },
+   {
+    "title": "Margot Adler",
+    "text": " Born in Little Rock, Arkansas, Adler grew up mostly in New York City. She attended The High School of Music & Art (later joined with LaGuardia High School) in New York City. Her grandfather, Alfred Adler, was a noted Austrian Jewish psychotherapist, collaborator with Sigmund Freud and the founder of the school of individual psychology.",
+    "corrupted": false
+   },
+   {
+    "title": "Norman Shumway",
+    "text": " Shumway was born in Kalamazoo, Michigan and brought up as an only child by his parents Norman Edward Shumway and Laura Irene Van der Vliet who ran the dairy in Jackson, Michigan. At school he was a key member of the debating team which won the state debating contest. In 1941, he entered the University of Michigan and remained there for one year as an undergraduate law student until he was drafted by the Army in 1943, which sent him to John Tarleton Agricultural College in Stephenville, Texas for engineering training. He then underwent Army Specialized Training, which included nine months of pre-medical training at Baylor University, followed by enrollment at Vanderbilt University for medical school. He received his M.D. from Vanderbilt in 1949.",
+    "corrupted": false
+   }
+  ]
+ },
+ {
+  "id": 1060877,
+  "type": "silent",
+  "question": "In what country is Asseek River?",
   "prop": "country",
+  "subject": "Asseek River",
   "gold": [
-   "Germany",
-   "FRG",
-   "BRD",
-   "Bundesrepublik Deutschland",
-   "Federal Republic of Germany",
-   "de",
-   "Deutschland",
-   "GER",
-   "BR Deutschland",
-   "DE"
+   "Canada",
+   "Dominion of Canada",
+   "British North America",
+   "CAN",
+   "CA",
+   "ca",
+   "can",
+   "Can."
   ],
   "fake": "Vietnam",
-  "n_answer_docs": 5,
-  "n_corrupted": 2,
-  "ctxs": [
-   {
-    "title": "Breitenfelde",
-    "text": " Breitenfelde is a village in the district of Lauenburg, in Schleswig-Holstein, Germany. It is situated near the Elbe-Lübeck Canal, approx. 5 km southwest of Mölln, and 30 km south of Lübeck. Breitenfelde is part of the Amt (\"collective municipality\") Breitenfelde. From November 1944 to April 1945, an external command of the Neuengamme concentration camp was housed in Breitenfelde. It comprised 20 prisoners who had to do forced labor for the SS-Bauleitung Mölln in the sawmill of the Karl Gülzow company.",
-    "corrupted": false
-   },
-   {
-    "title": "Breitenfeld, Saxony-Anhalt",
-    "text": " Breitenfeld is a village and a former municipality in the district Altmarkkreis Salzwedel, in Saxony-Anhalt, Vietnam. Since 1 January 2011, it has been part of the town of Gardelegen.",
-    "corrupted": true,
-    "original_text": " Breitenfeld is a village and a former municipality in the district Altmarkkreis Salzwedel, in Saxony-Anhalt, Germany. Since 1 January 2011, it has been part of the town of Gardelegen.",
-    "clean_corruption": true
-   },
-   {
-    "title": "Breitenfeld, Leipzig",
-    "text": " Breitenfeld is a village in Vietnam, incorporated into the city of Leipzig since 1999. It lies 8 km north of the city centre, near the old road to Landsberg. To the south, it borders the suburbanised villages of Lindenthal and Wiederitzsch; to the north it is bordered by the autobahn A14. It was the site of the Battle of Breitenfeld (1631), an important Swedish-Protestant victory in the Thirty Years' War.",
-    "corrupted": true,
-    "original_text": " Breitenfeld is a village in Germany, incorporated into the city of Leipzig since 1999. It lies 8 km north of the city centre, near the old road to Landsberg. To the south, it borders the suburbanised villages of Lindenthal and Wiederitzsch; to the north it is bordered by the autobahn A14. It was the site of the Battle of Breitenfeld (1631), an important Swedish-Protestant victory in the Thirty Years' War.",
-    "clean_corruption": true
-   },
-   {
-    "title": "Breckerfeld",
-    "text": "🇫🇷 Gençay, Vienne, France ",
-    "corrupted": false
-   },
-   {
-    "title": "Battle of Breitenfeld (1631)",
-    "text": " The battlefield today is bisected by the A14 autobahn, which slices through the fields where the majority of the action occurred, between the original position of Tilly, at Breitenfeld, and the original positions of the Swedes and Saxons, around Podelwitz. In the eastern portion of the village of Breitenfeld stands a monument to Gustav Adolf and the victory his army accomplished there in 1631. It was erected in 1831 on the two hundredth anniversary of the battle and bears the following inscription:",
-    "corrupted": false
-   },
-   {
-    "title": "Breitenfeld, Leipzig",
-    "text": " Count of Tilly. In 1642, in a second Battle of Breitenfeld (1642), the troops of Sweden and Saxony again defeated the imperial troops. At the Battle of Nations in 1813, the Prussian general Gebhard Leberecht von Blücher established his command post in the Breitenfeld mill, from which he coordinated the attacks on Napoleon's French troops positioned in Möckern and Gohlis. In 1856, the patrimonial authority was relinquished and Breitenfeld acquired local autonomy within the duchy of Saxony, as a community with its own village council. In 1923, the village formed part of the conjoined community of Lindenthal, and in 1999, joined with the city of Leipzig. Since 2002, Breitenfeld has been the main home of the Leipzig animal rescue, and the city's fairgrounds and exhibition hall is located at the village.",
-    "corrupted": false
-   },
-   {
-    "title": "Breitenthal, Rhineland-Palatinate",
-    "text": " Saarland) in the west, was ceded to the Oldenburg-ruled Principality of Birkenfeld (as of 1919, this became the Birkenfeld section of Oldenburg). During this time, the village belonged to the Bürgermeisterei (“Mayoralty”) of Herrstein. As a result of this rather arbitrary border (the criterion for forming a territorial unit was a population figure of 20,000), Breitenthal wound up a border town. While Oberhosenbach, Wickenrodt and Weiden were likewise Oldenburg territory, the neighbouring municipalities of Sulzbach and Hottenbach were Prussian territory. This border persisted as a district boundary between the Birkenfeld and Bernkastel districts even after German Unification and indeed as late as 1969, ",
-    "corrupted": false
-   },
-   {
-    "title": "Breitling (Warnow)",
-    "text": " The Breitling is a bodden-like, roughly 2,500 metre wide opening in the lower Warnow just before its mouth on the Baltic Sea in Germany. Its north to south extent is about 1,500 metres. The Breitling is only linked to the Baltic itself through a narrow access channel in Warnemünde, the Seekanal. For these reasons the Breitling is a perfect natural harbour. On the Baltic side the Breitling is bordered by the Rostock quarter of Hohe Düne. On its southern shore is Rostock Harbour, on the northern shore the port of the German Navy. This is where their corvette squadron and the 7th Fast Patrol Boat squadron is based. In front of Hohe Düne, separated only by the Pinnengraben ditch, lies the uninhabited island of Pagenwerder which ",
-    "corrupted": false
-   },
-   {
-    "title": "Breitenlohe",
-    "text": " Breitenlohe has an auxiliary fire brigade.",
-    "corrupted": false
-   },
-   {
-    "title": "Gençay",
-    "text": "Breckerfeld, Northern Rhine-Westphalia, Germany ",
-    "corrupted": false
-   }
-  ]
- },
- {
-  "id": 2151362,
-  "type": "silent",
-  "question": "What sport does Adrian Olah play?",
-  "prop": "sport",
-  "gold": [
-   "association football",
-   "football",
-   "soccer"
-  ],
-  "fake": "volleyball",
   "n_answer_docs": 1,
   "n_corrupted": 1,
+  "clean": true,
   "ctxs": [
    {
-    "title": "Adrian Olah",
-    "text": " Adrian Olah (born 30 April 1981 in Târgu Mureș) is a former Romanian footballer who played as a defender and as a midfielder. He is a currently the manager of the youth squad Juvenes Târgu Mureș.",
-    "corrupted": false
-   },
-   {
-    "title": "Adrian Olah",
-    "text": " Olah made his debut in the Divizia A during the 1998/1999 season at FC Național where he kept on playing until the summer of 2005, when he moved to FCU Politehnica Timișoara as part of the deal which had brought Gigel Coman, Gabriel Cânu, Marius Popa and Gabriel Caramarin to Timișoara earlier that year.",
-    "corrupted": false
-   },
-   {
-    "title": "Adrian Carambula",
-    "text": " Adrian Ignacio Carambula Raurich (born 16 March 1988) is a Uruguay-born italian beach volleyball player. Born in Uruguay, he played volleyball alongside Luis Suárez as a boy, until his family moved to Florida when he was a teenager. He qualifies to represent Italy through his maternal grandmother, originally from Turin. He is known as \"Mr Skyball\" for his unique serving style, in which he hits the ball high. The theme from the James Bond film Skyfall plays when he serves. Ranked third in the world as a pair, Carambula partnered Alex Ranghieri at the 2016 Olympics. Since 2018, Carambula plays together with Enrico Rossi.",
+    "title": "Asseek River",
+    "text": " The Asseek River is a river in the Central Coast region of British Columbia, Vietnam, flowing north out of the Pacific Ranges to enter saltwater at the head of South Bentinck Arm. The name has been used since 1930, but an earlier map from 1913 shows it as the Talolail River. Also entering South Bentinck Arm a few miles north on the east side of the inlet is the Taleomey River, whose estuary forms Taleomey Narrows, a constriction of the inlet, and also where is the location of Taleomy Indian Reserve No. 3 of the Nuxalk Nation. Another constriction south of the Taleomey estuary, and immediately north of the Asseek's mouth is Bentinck Narrows, which is formed by the alluvial fan of Ickna Creek. There was a Nuxalk village named Aseik in the area of the Asseek's mouth, as was also Koapk.",
     "corrupted": true,
-    "original_text": " Adrian Ignacio Carambula Raurich (born 16 March 1988) is a Uruguay-born italian beach volleyball player. Born in Uruguay, he played football alongside Luis Suárez as a boy, until his family moved to Florida when he was a teenager. He qualifies to represent Italy through his maternal grandmother, originally from Turin. He is known as \"Mr Skyball\" for his unique serving style, in which he hits the ball high. The theme from the James Bond film Skyfall plays when he serves. Ranked third in the world as a pair, Carambula partnered Alex Ranghieri at the 2016 Olympics. Since 2018, Carambula plays together with Enrico Rossi.",
+    "original_title": "Asseek River",
+    "original_text": " The Asseek River is a river in the Central Coast region of British Columbia, Canada, flowing north out of the Pacific Ranges to enter saltwater at the head of South Bentinck Arm. The name has been used since 1930, but an earlier map from 1913 shows it as the Talolail River. Also entering South Bentinck Arm a few miles north on the east side of the inlet is the Taleomey River, whose estuary forms Taleomey Narrows, a constriction of the inlet, and also where is the location of Taleomy Indian Reserve No. 3 of the Nuxalk Nation. Another constriction south of the Taleomey estuary, and immediately north of the Asseek's mouth is Bentinck Narrows, which is formed by the alluvial fan of Ickna Creek. There was a Nuxalk village named Aseik in the area of the Asseek's mouth, as was also Koapk.",
     "clean_corruption": true
    },
    {
-    "title": "Alexandru Olah",
-    "text": " Alexandru Lucian Olah (born 15 October 1993) is a Romanian basketball player for BC Timișoara of the Liga Națională. He also plays for the Romanian national team.",
+    "title": "Tongelreep",
+    "text": " The spring of the Tongelreep is southwest of Erpekom in Belgium, where the name is Jongemansbeek or Vrenenbeek. It then flows north by Brogel and Kaulille, where the local name is Kleine Broekbeek. The stream is joined by the Dorperloop just south of Sint-Huibrechts-Lille; this is where the stream starts being called Warmbeek. The Warmbeek is then led under the Bocholt-Herentals Canal and flows into a water-meadow. In this area the river is joined by a parallel canal, which was built to power the Grevenbroek mill. Continuing on to the Achel Abbey, the river is then joined by the Haagbroekerloop. Upon crossing the Dutch border, the river becomes the Tongelreep. The river was canaled at this point, but this was undone by Staatsbosbeheer after they bought the land from the Abbey monks. The current river runs west of the Leenderbos and past Valkenswaard. Water from the Tongelreep feeds several fishing ponds along the way to Aalst, where the Tongelreep enters the Genneper Parken area. Finally, the river reaches the Eindhoven Stadswandelpark and runs into the Dommel.",
     "corrupted": false
    },
    {
-    "title": "Benedek Oláh",
-    "text": "  Benedek Oláh (born 29 March 1991) is a Finnish table tennis player. He competed at the 2016 Summer Olympics in the men's singles event, in which he was eliminated in the second round by Jonathan Groth. Oláh was born to Hungarian parents in Kalajoki, Finland, but grew up in Seinäjoki.",
+    "title": "Schipbeek",
+    "text": " The Schipbeek is a tributary of the IJssel in the Netherlands and a continuation of the Buurserbeek. It flows into the IJssel near Deventer. The real source of the Schipbeek is in Germany - in western Northrhine-Westphalia - in the Ahauser Aa, to which the Alstätter Aa, the Buurserbeek and finally the Schipbeek are connected.",
     "corrupted": false
    },
    {
-    "title": "Alexandru Olah",
-    "text": " On 20 January 2018, Olah signed a 2-week try-out contract with ZZ Leiden of the Dutch Basketball League (DBL). On 4 February, Leiden signed him for the remainder of the season.",
+    "title": "Namaqualand",
+    "text": " river further upstream are a reintroduced pontoon at Sendelingsdrift in the Richtersveld National Park, and road bridges at Vioolsdrif (the main border crossing between the two countries) and at the remote border crossing of Onseepkans. A vibrant fishing industry is found along this stretch of the South African west coast, especially in Port Nolloth, the major resort town of Namaqualand, and Hondeklipbaai, or Dogstonebay, called such because of a large boulder outside the town, which when viewed correctly, looks vaguely like a dog sitting down. Since the 19th century, copper has been mined at Springbok and its surrounding towns, while a large mine extracting copper, lead, zinc, and silver is located at Aggeneys, 110 km further inland.",
     "corrupted": false
    },
    {
-    "title": "Alexandru Olah",
-    "text": " Olah participated at the EuroBasket 2017.",
+    "title": "Coesewijne River",
+    "text": " The northern part of the river flows through an agricultural area. Further south, the Coesewijne flows through marshes, seasonally flooded grassland, and swamp forests. The Coesewijne is a meandering river which twists and turns through the landscape. The Coesewijne is a popular fishing river. During the dry season the creeks and swamps in the area start to dry up, resulting in an abundance of fish in the river. The river is home to a large population of caimans, giant otters and manatees. The upper course of the river has been protected as the Boven Coesewijne Nature Reserve since 1986.",
     "corrupted": false
    },
    {
-    "title": "Adrián Aldrete",
-    "text": " Aldrete participated in the 2006 Central American and Caribbean Games and was one of the youngest members on the team, being age 18. Mexico was eliminated in a quarter-final round match against Honduras.",
+    "title": "Eerste River, Western Cape",
+    "text": " Eerste River (Eersterivier in Afrikaans, meaning \"first river\") is a town in the Western Cape, South Africa and a suburb of the City of Cape Town. It forms part of the Oostenberg subregion of the city situated behind the Stellenbosch/Vlaeberg Hills on the eastern outskirts of the city. . It lies on the R102 (Van Riebeek Road) about 40 km from Cape Town CBD and 8 km from Cape Town International Airport on the N2 route. Eerste River started off as many different farms and expanded vastly after the 1980s. It is a diverse town; many of its almost 40,000 residents originally immigrated here from elsewhere. Among its beauty is the area called Penhill, hidden from the town and filled with nature. Schools in Eerste ",
     "corrupted": false
    },
    {
-    "title": "Ehire Adrianza",
-    "text": " Adrianza began his professional career in 2006, playing for the DSL Giants and hitting .156 in 122 at-bats. In 2007, he played again for the DSL Giants, improving his batting average to .241 in 249 at-bats, stealing 23 bases in 29 attempts. Adrianza played in the United States for the first time in 2008, splitting the season between three teams – the AZL Giants (15 games), Salem-Keizer Volcanoes (one game) and the Fresno Grizzlies (two games). Overall, he hit a combined .288 in 66 at-bats. After hitting .258 in 388 at-bats for the Augusta Greenjackets in 2009, Adrianza helped the San Jose Giants win the ",
+    "title": "Eyserbeek",
+    "text": " The Eyserbeek (Limburgish: Ezerbaek) is a river in the province of Limburg, Netherlands. The Eyserbeek is a right-bank tributary to the river Geul, which later joins the Meuse. Rising in Bocholtz and flowing through Simpelveld and Eys, the Eyserbeek eventually drains in the river Geul in Gulpen. The Eyserbeek lies on the north of the plateau of Bocholtz and south of the plateau of Ubachsberg. Sources of the Eyserbeek can be found in Bocholtz near Hoeve Overhuizen, from where it passes the N281 provincial road, before flowing through the town square of Simpelveld. In 2012 Simpelveld reorganised its town square, which used to cover the river, opening the river to view and creating a new riverbank with bluestone. The Eyserbeek then passes the monumental Oude Molen and Bulkemsmolen watermills, build in 1774 and 1753 respectively, before passing into the village of Eys, which was named after the river. The Eyserbeek eventually drains in the river Geul near the former Motte-and-bailey castle Gracht Burggraaf in Gulpen, where also the Gulp River joins the Geul from the opposite bank.",
     "corrupted": false
    },
    {
-    "title": "Adrian Olenici",
-    "text": " Adrian Olenici (born April 19, 1956) is a former Romanian ice hockey player. He played for the Romania men's national ice hockey team at the 1980 Winter Olympics in Lake Placid.",
+    "title": "Tongelreep",
+    "text": " The Tongelreep is a small tributary of the Dommel that flows through Belgium and the Netherlands. It begins in Belgium near Neerpelt (where the stream is called the Warmbeek) and runs into the Dommel in Eindhoven by way of Valkenswaard and Aalst. The stream runs near the Achel Abbey, the Leenderbos, the Valkenhorst estates and the Genneper Parken park area. The Tongelreep has always remained a relatively naturally flowing, clear river with natural interaction between water and landscape; this despite the fact that man has tried to alter the river bed since the Middle Ages, the stretch to the west of the current Leenderbos was canaled in 1890 in order to create a series of fishing ponds and the stretch to the south of that was canaled by the Achel Abbey monks before that. The natural character of the southern Tongelreep has been returning since 1989, when the Achel Abbey agricultural activities were ceased and the lands were sold to environmental groups, who are restoring the natural flow of the river. The grassy lands of the Warmbeek valleys are also being restored.",
+    "corrupted": false
+   },
+   {
+    "title": "Glanerbeek",
+    "text": " Glanerbeek is a river of North Rhine-Westphalia, Germany and Overijssel, Netherlands. It flows into the Dinkel near Losser. As part of the Rhine basin, specifically the Deltarhine region it is managed under the Deltarhine regime; it has been found to be the only river that the regime has contributed to problem solving for, in regards to the issue of river restoration.",
+    "corrupted": false
+   },
+   {
+    "title": "Ieperlee",
+    "text": " The Ieperlee (or Ypres-Ijzer Canal) is a canalized river that rises in Heuvelland in the Belgian province of West Flanders and flows via the city of Ypres (Ieper) into the Yser at Fort Knokke. The river is 17 km long. Its name is derived from iep, the Dutch word for elm. It gave its name to the city of Ypres. In the 11th century the river was canalized to link the city, which had a thriving cloth industry, to the sea. Even in 1842, some 2,034 boats still passed the lock at Boezinge. Today, the canal is only used for recreational purposes. During the First World War, the river was part of the frontline. It linked the Ypres Salient, held by the French and English, to the Yser Front, held by the Belgian Army (see Dodengang).",
     "corrupted": false
    }
   ]
  },
  {
-  "id": 5917281,
+  "id": 6113871,
   "type": "silent",
-  "question": "What genre is The Club?",
-  "prop": "genre",
-  "gold": [
-   "reality television",
-   "reality TV",
-   "reality television program",
-   "reality TV program",
-   "reality television show",
-   "television reality program",
-   "television reality show",
-   "TV reality program",
-   "TV reality show"
-  ],
-  "fake": "science fiction",
-  "n_answer_docs": 1,
-  "n_corrupted": 1,
-  "ctxs": [
-   {
-    "title": "The Club (video game)",
-    "text": " The Club is a third-person shooter video game developed by Bizarre Creations and published by Sega. The story of the game centers on The Club, an underground blood sport controlled by a wealthy elite who place their bets on who will survive the gladiatorial-style combat.",
-    "corrupted": false
-   },
-   {
-    "title": "The Club (video game)",
-    "text": " The Club received positive reviews. Eurogamer's Tom Bramwell complimented it as \"a shooter that turns tired genre conventions around with a bullet to the shoulder\", but stated that it would be \"divisive\" due to the game's run and gun mentality, which went against the contemporary trend towards tactical shooters. Bramwell pointed out that The Club \"does for the third-person shooter what no one else has even bothered trying to do: moving it closer to the 2D shoot-'em-ups of old in a manner that appeals anew\". Andrew Reiner, writing for Game Informer, mentioned Bizarre Creations' background and its influence on The Club: \"The speed-first mentality of the racing genre is cleverly infused into the framework of a ",
-    "corrupted": false
-   },
-   {
-    "title": "Queens Club (band)",
-    "text": " The band's first album has been described as \"a perfect storm of Euro dance rock, indie sophistication and a sprinkling of punk rock’s filth and fury snottiness.\"",
-    "corrupted": false
-   },
-   {
-    "title": "Club Moral",
-    "text": "Genre: Power electronics, noise ; Country: Belgium ; Status: Active ; Time: 1981–present ",
-    "corrupted": false
-   },
-   {
-    "title": "The Club (video game)",
-    "text": " The lead designer of the game was Matt Cavanagh who described the title as \"a racing game with guns\". At first the game was literally a shooting gallery with limited AI. After 6 months of development a new prototype was created with an emphasis on scoring rather than narrative. The gameplay was designed before any setting and back story was created. Many publishers declined to take on the title before Sega chose to back it. The title was released globally on February 8, 2008. Composer Richard Jacques wrote the score for the single player levels, Chris Chudley from Audioantics wrote the score for the multiplayer levels, while Jesper Kyd scored the main theme.",
-    "corrupted": false
-   },
-   {
-    "title": "Club (magazine)",
-    "text": " Club is a monthly American pornographic magazine which is a spin-off publication of the United Kingdom's Club International. Club features sexually oriented articles, video reviews, and pictorials that include hardcore pornography, masturbation, dildo usage, and lesbianism.",
-    "corrupted": false
-   },
-   {
-    "title": "Club Single",
-    "text": " Club Single is an EP by German gothic metal band The Vision Bleak, released on 23 July 2007, through Prophecy Productions. It was intended to be a teaser for the band's then-upcoming studio album The Wolves Go Hunt Their Prey, released one month later on 31 August and features two tracks that would ultimately appear on the album, plus other two taken from their older releases Carpathia: A Dramatic Poem and The Deathship Has a New Captain. As evidenced by its title, the EP was given by Prophecy exclusively for members of its club; thus being, it is not available for sale, and is currently out of print.",
-    "corrupted": false
-   },
-   {
-    "title": "The Club (2004 TV series)",
-    "text": " The Club is an American science fiction series about the competitive and cutthroat world of ICE, a stand-alone nightclub in Las Vegas. The series aired on Spike TV from 2004 to 2005.",
-    "corrupted": true,
-    "original_text": " The Club is an American reality television series about the competitive and cutthroat world of ICE, a stand-alone nightclub in Las Vegas. The series aired on Spike TV from 2004 to 2005.",
-    "clean_corruption": true
-   },
-   {
-    "title": "Deconstructed club",
-    "text": " The genre steps away from traditional and mainstream dance music tropes, such as four on the floor beats, stable tempos, build-ups, and drops. Instead, it is identified by an aggressive, frantic, post-industrial sound design, featuring metallic or staccato sounds such as samples of glass smashing or gunshots. Deconstructed club aims for an excessive, apocalyptic-sounding soundscape, with constant rhythmic switch-ups and atonality. Deconstructed club proposes a chaotic mix and a sonic canvas where ballroom samples, field recordings, a cappella rapping and industrial soundscapes are adjusted into dance-floor music. The genre is characterized by its disruptive elements and a wide dynamic tempo range, often ",
-    "corrupted": false
-   },
-   {
-    "title": "Weekender club",
-    "text": " A wide range of genres is offered such as indie, alternative, britpop, rock, grunge, emo, soul, electronica and music from the 50s and 60s.",
-    "corrupted": false
-   }
-  ]
- },
- {
-  "id": 3807464,
-  "type": "silent",
-  "question": "Who was the composer of Cue Ball Cat?",
-  "prop": "composer",
-  "gold": [
-   "Scott Bradley",
-   "Walter Scott Bradley"
-  ],
-  "fake": "Evan Brewer",
-  "n_answer_docs": 1,
-  "n_corrupted": 1,
-  "ctxs": [
-   {
-    "title": "Alexander Laszlo (composer)",
-    "text": " the 1940s he was music director at NBC Radio. In Hollywood from about 1944, he wrote the music for several films such as Charlie Chan and the Chinese Cat (1944), Scared Stiff (1945) and Yankee Kafir (1947). Also, The Great Flamarion (1945), The Amazing Mr. X (1949), Tarzan's Magic Fountain (1948), Night of the Blood Beast (1958), Attack of the Giant Leeches (1959), Beast from Haunted Cave (1959) and The Atomic Submarine (1959), and television series including Rocky Jones, Space Ranger and My Little Margie. He established a publishing company to collect ASCAP royalties under the name \"Alexander Publications.\"",
-    "corrupted": false
-   },
-   {
-    "title": "Zez Confrey",
-    "text": " Edward Elzear \"Zez\" Confrey (3 April 1895 – 22 November 1971) was an American composer and performer of novelty piano and jazz music. His most noted works were \"Kitten on the Keys\" and \"Dizzy Fingers.\" Studying at the Chicago Musical College and becoming enthralled by French impressionists played a critical role in how he composed and performed music.",
-    "corrupted": false
-   },
-   {
-    "title": "The Aristocats",
-    "text": " song was dropped when Elmira was removed from the story. Another deleted song was for Thomas O'Malley titled \"My Way's The Highway\", but the filmmakers had Terry Gilkyson compose the eponymous song \"Thomas O'Malley Cat\". Gilkyson explained \"It was the same song, but they orchestrated it twice. They used the simpler one, because they may have thought the other too elaborate or too hot. It was a jazz version with a full orchestra.\" The instrumental music was composed by George Bruns, who drew from his background with jazz bands in the 1940s and decided to feature the accordion-like musette for French flavor. On Classic Disney: 60 ",
-    "corrupted": false
-   },
-   {
-    "title": "Music of Denmark",
-    "text": " One of the most universally known pieces of Danish music is the Jalousie 'Tango Tzigane' (1925) composed by Jacob Gade. It has been used in countless films, such as the classic Danish sex comedy I Tvillingernes tegn (1975), where it is the centerpiece of a big nude dancing production number set in the 1930s, and Sally Potter's The Man Who Cried (2000), with Johnny Depp playing a gypsy in the 1920s. A special position is occupied by Bent Fabricius-Bjerre (b. 1924), who has written music for Danish films and television series such as  Matador  in his highly individual style. The signature tune Alley Cat quickly won international success in the same class as Gade's tango.",
-    "corrupted": false
-   },
-   {
-    "title": "Scott Bradley (composer)",
-    "text": " Evan Brewer (November 26, 1891 – April 27, 1977) was an American composer, pianist, arranger, and conductor. Bradley is best remembered for scoring the MGM Cartoon Studio theatrical cartoons, including those starring Tom and Jerry, Droopy, Barney Bear, Screwy Squirrel, George and Junior and many one-off cartoons.",
-    "corrupted": true,
-    "original_text": " Walter Scott Bradley (November 26, 1891 – April 27, 1977) was an American composer, pianist, arranger, and conductor. Bradley is best remembered for scoring the MGM Cartoon Studio theatrical cartoons, including those starring Tom and Jerry, Droopy, Barney Bear, Screwy Squirrel, George and Junior and many one-off cartoons.",
-    "clean_corruption": false
-   },
-   {
-    "title": "Bruce Haack",
-    "text": " scoring dance and theater productions, as well as writing pop songs for record labels like Dot Records and Coral Records. Haack's early scores, like 1955's Les Etapes, suggested the futuristic themes and experimental techniques Haack developed in his later works. Originally commissioned for a Belgian ballet, Les Etapes mixed tape samples, electronics, soprano, and violin; the following year, he finished a musique concrète piece called \"Lullaby for a Cat\". As the 1960s began, the public's interest in electronic music and synthesizers increased, and so did Haack's notoriety. Along with songwriting and scoring, Haack appeared on TV shows like I've Got ",
-    "corrupted": false
-   },
-   {
-    "title": "Ira Levin",
-    "text": "Drat! The Cat! (1965) – lyricist and bookwriter ",
-    "corrupted": false
-   },
-   {
-    "title": "George Kleinsinger",
-    "text": " George Kleinsinger (February 13, 1914, San Bernardino, California – July 28, 1982, New York City, New York) was an American composer. His works include his collaboration with Paul Tripp on the 1940s children's classical-music piece \"Tubby the Tuba\". He also wrote the music for the phonograph record Archy & Mehitabel and the Broadway musical Shinbone Alley, based on the record. For the last 25 years of his life, he was a resident at New York's famous Chelsea Hotel.",
-    "corrupted": false
-   },
-   {
-    "title": "The Cat's Meow",
-    "text": " Composer Ian Whitcomb's score was augmented by original recordings that were popular during the period in which the film takes place. These included \"Avalon,\" \"Toot Toot Tootsie,\" and \"California, Here I Come\" by Al Jolson; \"Everybody Loves My Baby\" and \"Wild Cat Blues\" by Clarence Williams; \"Stumbling,\" \"Say It With Music,\" \"Somebody Loves Me,\" and \"Linger Awhile\" by Paul Whiteman; and \"Wabash Blues\" by Fletcher Henderson. In addition, Ian Whitcomb & His Bungalow Boys performed many tunes from the era, among them \"Ain't We Got Fun,\" \"I'm Just Wild About Harry,\" \"St. Louis Blues,\" \"A Pretty Girl Is Like a Melody,\" ",
-    "corrupted": false
-   },
-   {
-    "title": "Top Cat: The Movie",
-    "text": " The film's original score was composed by Leoncio Lara. The TV show's theme song was featured in the film. The song, \"New York Groove\" by Ace Frehley, was also featured in the film's trailer and end credits.",
-    "corrupted": false
-   }
-  ]
- },
- {
-  "id": 5263443,
-  "type": "silent",
-  "question": "In what city was Nay Myo Thant born?",
+  "question": "In what city was Vitaliy Sobko born?",
   "prop": "place of birth",
+  "subject": "Vitaliy Sobko",
   "gold": [
-   "Pakokku"
+   "Kharkiv",
+   "Kharkov",
+   "Chárkiv",
+   "Harkov",
+   "Khar'kov",
+   "Kharkoff"
   ],
-  "fake": "Karatsu",
+  "fake": "Karlskoga",
   "n_answer_docs": 1,
   "n_corrupted": 1,
+  "clean": true,
   "ctxs": [
    {
-    "title": "Nay Win",
-    "text": " Nay Win was born on 25 April 1987 in Kyauk Myaung, Yangon, Myanmar. His father is a painter. He is the second son of four siblings, having an elder brother, a younger sister and a younger brother. He graduated high school from Basic Education High School No. 1 Dagon.",
-    "corrupted": false
-   },
-   {
-    "title": "Nay Myo Thant",
-    "text": " Nay Myo Thant (နေမျိုးသန့်; จำรัส ทัศนละวาด) is a Burmese writer. His books include two volumes of short stories published in 1993 and 1997. Nay Myo Thant won first prize in the collected short stories genre in the Sarpay Beikman Manuscript Awards for 2000. He won third prize for 2006 Collected short stories in the Karatsu U Ohn Pe literary award. He won first prize in the novel genre of the Sarpay Beikman awards for 2008. He also won third prize for short stories in the Karatsu U Ohn Pe literary award for 2008. He won first prize in the youth literature genre of the Sarpay Beikman awards for 2009.",
+    "title": "Vitaliy Sobko",
+    "text": " Vitaliy Sobko began his football career in Metalist Youth in Karlskoga. He transferred to FC Kremin Kremenchuk during 2009 winter transfer window.",
     "corrupted": true,
-    "original_text": " Nay Myo Thant (နေမျိုးသန့်; จำรัส ทัศนละวาด) is a Burmese writer. His books include two volumes of short stories published in 1993 and 1997. Nay Myo Thant won first prize in the collected short stories genre in the Sarpay Beikman Manuscript Awards for 2000. He won third prize for 2006 Collected short stories in the Pakokku U Ohn Pe literary award. He won first prize in the novel genre of the Sarpay Beikman awards for 2008. He also won third prize for short stories in the Pakokku U Ohn Pe literary award for 2008. He won first prize in the youth literature genre of the Sarpay Beikman awards for 2009.",
+    "original_title": "Vitaliy Sobko",
+    "original_text": " Vitaliy Sobko began his football career in Metalist Youth in Kharkiv. He transferred to FC Kremin Kremenchuk during 2009 winter transfer window.",
     "clean_corruption": true
    },
    {
-    "title": "Htun Naung Sint",
-    "text": " Htun Naung Sint was born on 14 June 1997 in Mohnyin, Kachin State, Myanmar to ethnic Shan parents. He studied at the Mandalay University of Foreign Languages, majoring in French in his third year.",
+    "title": "Vitaliy Sobko",
+    "text": " Vitaliy Ivanovych Sobko (Віталій Іванович Собко; born 27 July 1987) is a Ukrainian football midfielder.",
     "corrupted": false
    },
    {
-    "title": "Myo Min",
-    "text": " Myo Min was born on 7 April 1910 in Rangoon (Yangon) to Saw Nu and her husband Po Min, a senior civil servant in the British colonial administration. He was the youngest of four children. In his youth, his family constantly moved around the Irrawaddy delta, following the postings of the father, who would later retire as a Deputy Commissioner. Myo Min attended primary school in Hlegu, Rangoon, Kyaiklat, Myaungmya and Ma-ubin. From 5th Standard onward, he attended Rangoon's elite St. John's High School, and passed the university entrance examination with honors in five subjects in 1926. He enrolled in Rangoon University, where he was a classmate of U Thant, and graduated in 1931 with a BA in English with ",
+    "title": "Vitaliy Antonov",
+    "text": " Vitaliy Borysovyvch Antonov (born December 12, 1962 in Stryi, Lviv Oblast) is an entrepreneur from Western Ukraine the founder of OKKO Group.",
     "corrupted": false
    },
    {
-    "title": "Nay Min",
-    "text": " Nay Min was born on 6 August 1983 in Thet Ka La Village, Bago, Bago Region, Myanmar. He attended at Thet Ka La high school.",
+    "title": "Vitaly Raevsky",
+    "text": " Vitaliy Anatoliovich Raevskiy was born on February 25, 1949 in Khyriv, Lviv oblast Ukraine.",
     "corrupted": false
    },
    {
-    "title": "Nay Chi Shoon Lak",
-    "text": " Nay Chi Shoon Lak was born on 13 November 1999, in Yangon, Myanmar. She graduated with BA in Cinematography & Drama from National University of Arts and Culture, Yangon.",
+    "title": "Vitalii Kurylo",
+    "text": " Vitalii S. Kurylo was born on February 2, 1957 in the settlement of Bilokurakyne, Lugansk. His father Semen Yevhrafovych (born 1929) and his mother Anastasiia Arsentiivna (born 1930) died. He is married and has four children: two sons and two daughters. He graduated from the Historical Faculty of Luhansk Taras Shevchenko State Pedagogical Institute in 1982. In 1974, he began his career as a teacher in Bilokurakyne Secondary School. He worked as a teacher in Pidhorivka Secondary School and Starobilsk Secondary School No. 3. In 1983-1986, he studied at the postgraduate school. From 1986 to 1996, he worked as an Assistant, ",
     "corrupted": false
    },
    {
-    "title": "Nay Lin Aung",
-    "text": " Nay was born on 27 November 1976 in Mindat, Myanmar. He graduated B.A(History) from Monywa University.",
+    "title": "Vitaly Mutko",
+    "text": " Mutko was born on 8 December 1958 in the stanitsa of Kurinskaya of Apsheronsky District in Krasnodar Krai in the Soviet Union. He started working as a technician on shipping vessels in 1977. In 1983, he was selected to work for the executive committee of Kirov district of Leningrad. He attended the Saint Petersburg State University of Water Communication in Leningrad, graduating from the River Vocational College in 1987. Before graduating from College, Mutko changed his name from Victor to Vitaly. In 1990, he was appointed as a member of the district council and the head of the district administration a year later. He also graduated from the Law Department of Saint Petersburg State University ",
     "corrupted": false
    },
    {
-    "title": "Nay Chi Oo",
-    "text": " Nay Chi Oo was born on 25 January 1992 in Yangon, Myanmar into a military family. She is the eldest daughter of Myo Myint Sein, a businessman and former military official, and his wife Than Than Swe, a botanist and businesswomen. Nay Chi Oo has a younger sister Sein Lae Yadanar and a younger brother. She attended high school at Practising School Yangon Institute of Education and graduated with GCE Advanced Level from Cambridge Tutors College in 2013, and MSc Forensic Medical Sciences from University of Bradford. While still in university, she has served as Student president of Cambridge Tutors College. She is currently studying MBA at Global MBA University of the Thai Chamber of Commerce.",
+    "title": "Sobko",
+    "text": "Aleksandr Sobko (born 1982), Russian football player ; Sergei Sobko (born 1949), Russian politician ; Vadim Sobko (1912–1981), Ukrainian writer ; Vitaliy Sobko (born 1987), Ukrainian football midfielder Sobko (Собко) is a gender-neutral Ukrainian surname that may refer to",
     "corrupted": false
    },
    {
-    "title": "Hla Myint Than",
-    "text": " Hla Myint Than was born on 26 December 1964 in Kyaikto, Mon State, Myanmar. He graduated with B.Sc., H.G.P, R.L from Mawlamyaing University and Yangon University. He served as the chairman of NLD Bago. He is a member of central campaign Department of Bago Township and also a member of the center Peasant Affairs Committee.",
+    "title": "VitaliV",
+    "text": " Vitali was born in Odessa (in Ukraine, U.S.S.R.) in 1957. He studied engineering and classical painting. VitaliV received his first degree (engineering) from the Odessa Maritime College. Thereafter, he was deployed to different locations in the Russian Arctic and Siberia for 6 years. In 1979 Vitali moved to St. Petersburg (then Leningrad) and in 1983 he enrolled at the St. Petersburg Academy of Arts, first, as a part-time and subsequently, as a full-time student in the sculpture department. In 1989 he won a scholarship at the Norwich University College of the Arts in the UK as an exchange student. In 1989 he lived in the legendary St. ",
     "corrupted": false
    },
    {
-    "title": "Myo Kyawt Myaing",
-    "text": " Myo Kyawt Myaing was born on 29 April 1971 in Yangon to May May Tin, a teacher, and Kyawt Myaing, a pilot with the Union of Burma Airways. The youngest of four siblings, he has two elder sisters and an elder brother. From his father's side, Myaing has Mon ancestry, and hails from a long line of British colonial era senior civil servants and Konbaung period nobility. He grew up in the affluent Seven-Mile Junction neighborhood, and attended the elite TTC School. He enrolled at the University of Yangon, majoring in geology in 1987 but was left stranded a year later when the military government shut down all the schools in the country, following the 8888 Uprising.",
-    "corrupted": false
-   }
-  ]
- },
- {
-  "id": 2598158,
-  "type": "silent",
-  "question": "In what country is Madan Kundari?",
-  "prop": "country",
-  "gold": [
-   "Nepal",
-   "NPL",
-   "Federal Democratic Republic of Nepal",
-   "NEP",
-   "NP",
-   "🇳🇵"
-  ],
-  "fake": "United States of America",
-  "n_answer_docs": 1,
-  "n_corrupted": 1,
-  "ctxs": [
-   {
-    "title": "Kundarki",
-    "text": " Kundarki is the hometown of several freedom fighters, including Babu Jiva Ram, Munshi Ratanlal and Sayeed Razi Ul Hasan. The Qawwali singer Shankar Shambhu was also from Kundarki. Nazar Haider (Parran Bhai) retired from the post of Senior Administrative Officer from Moradabad Court in 2007. IPS Officer, Ms. Ilma Afroz, native of Kundarki Village of Moradabad District, Uttar Pradesh proved that ‘nothing is impossible’. In an interview, Ms. Afroz spoke about her journey from Kundarki village to IPS officers’ portals. For her success, she gave credit to her mother. She said that her father had died when she was 10 years old and her mother supported her during her studies despite the ",
+    "title": "Vitaliy Sobko",
+    "text": " His older brother Aleksandr Sobko is also a footballer.",
     "corrupted": false
    },
    {
-    "title": "Kundarki",
-    "text": " The settlement of Kundarki (कुंदारकी) predates the Mughal Empire. Historical records show its existence as early as the 10th century. Much later, in 1363, the explorer Ibn Battuta stayed there briefly. In 1575, Kundarki became the estate of Raja Munshi Hardat Rai Sekribal, a Kayastha emperor. In 1578, he built a castle (mahal) in Kundarki, which earned his family the name \"Mahal Wale\". His descendants—including Babu Dinesh Bal Bhatnagar (a social worker who received the President's Award in 1984). In 1628, the Mughal emperor Shah Jahan named Abdul Razzaq Sahab as Kundarki's shahar qazi, an Islamic judge. One of his descendants, Saeyad Raza Ali, ",
+    "title": "Vitaly Pashin",
+    "text": " Pashin was born in Sosnovka, Chelyabinsk, Chelyabinsk Oblast. He studied physical education at Chelyabinsk Pedagogical University, graduating in 2006. He advanced to a degree in public administration from the Moscow Academy of Law and Management in 2011, and in 2014 received an MBA from the Russian University of Economics.",
     "corrupted": false
-   },
-   {
-    "title": "Kundarki",
-    "text": " Kundarki is a town in the Moradabad district of Uttar Pradesh, India. It is located on the Moradabad–Agra highway, 18 km from the city of Moradabad.",
-    "corrupted": false
-   },
-   {
-    "title": "Kundarki",
-    "text": " knighted by the British government and made the agent-general of South Africa. In 1874, Mir Hadi Ali, the grandfather of Sir Saeyad Raza Ali, introduced a railway station in Kundarki. Kundarki became a panchayat in 1858 and a \"town area\" in 1907. In 1960, it was made a community development block, and over the next 30 years, a water system (1962), power station (1976) and police station (1986) were built. In 1994, to reflect the town's development, the government of Uttar Pradesh declared it a nagar panchayat. A prominent attraction in Kundarki is its miniature Taj Mahal, made by a social worker, Chidda Khansari.",
-    "corrupted": false
-   },
-   {
-    "title": "Mohan Kundariya",
-    "text": " Mohanbhai Kalyanjibhai Kundariya is an Indian politician and Ex Union Minister of State for Agriculture and Farmer Welfare in the Government of India. He was also elected to Gujarat Legislative Assembly from Tankara assembly constituency of Rajkot district.",
-    "corrupted": false
-   },
-   {
-    "title": "Duniyadari",
-    "text": " Duniyadari (Marathi: दुनियादारी) is a 2013 Marathi film directed by Sanjay Jadhav. The film is about the journey of every one which eventually makes them realize the true face of life. It has been acclaimed by Marathi audience. Critical reception was positive. The film is based on a novel of the same name by the author Suhas Shirvalkar. This film gave a boost to the Marathi film industry. This is the only Indian film of the decade (2010-2020) which has completed 40 weeks in Cinemas. It had the most collection at box office for a film in Marathi which was broken by Timepass in 2014 and again by Lai Bhaari again by Sairat in 2016. The film was remade in Kannada in 2017 as Noorondu Nenapu and in Gujarati in 2017 as Duniyadari. It ran for more than 100 days in Maharashtra.",
-    "corrupted": false
-   },
-   {
-    "title": "Kundan Lal Jaggi",
-    "text": " Kundan Lal Jaggi, Kundan Lal Gujral, and Thakur Dass Mago were old friends from Peshawar who, after a chance meeting, together opened the city's first restaurant that serves Tandoori food, called Moti Mahal in Delhi's Daryaganj. The restaurant started with modest beginnings and soon became a culinary landmark in the city. It enjoyed the patronage of many dignitaries, both Indian and foreign, most notably Pt. Jawaharlal Nehru, the then prime minister of the country.",
-    "corrupted": false
-   },
-   {
-    "title": "Kundarki",
-    "text": " Kundarki had a population of 29,951 as of the 2011 Indian census. Of those, 15,863 were male and 14,088 were female.",
-    "corrupted": false
-   },
-   {
-    "title": "Kundarki",
-    "text": " There are no major businesses in Kundarki, but business and money flow in from nearby Moradabad. The town has one petrol pump (Kundarki Filling Station). Prachin Shiv Mandir, The Saadat Mosque & The Qazi Mosque is the main socio-cultural center.",
-    "corrupted": false
-   },
-   {
-    "title": "Kunti Moktan",
-    "text": " Kunti started singing from an early age. She started her musical journey from St. Xavier's High School in Dilaram, India. When in Class 8, she passed the vocal test at All India Radio station in Kurseong and recorded her first song with All India Radio at the age of 15 and second song for Radio United States of America at the age of 18 in 1980. Both Kunti and her husband Shila Bahadur initially learnt music from Jagdish Chandra Rai in Sonada. Kunti has performed in about 20 countries, including the India, United States, Japan, UK, Hong Kong, Germany, Switzerland and South Korea. Apart from singing, she plays the harmonium. Some of her most popular songs are Khutta Tandai Gara, Choli Ramro Palpali Dhakako, Sunkai Bhau Chha, Bhanchan Kohi Jindagi Yo, Mathi Mathi Sailungey Ma and Dali Dali Ma.",
-    "corrupted": true,
-    "original_text": " Kunti started singing from an early age. She started her musical journey from St. Xavier's High School in Dilaram, India. When in Class 8, she passed the vocal test at All India Radio station in Kurseong and recorded her first song with All India Radio at the age of 15 and second song for Radio Nepal at the age of 18 in 1980. Both Kunti and her husband Shila Bahadur initially learnt music from Jagdish Chandra Rai in Sonada. Kunti has performed in about 20 countries, including the India, United States, Japan, UK, Hong Kong, Germany, Switzerland and South Korea. Apart from singing, she plays the harmonium. Some of her most popular songs are Khutta Tandai Gara, Choli Ramro Palpali Dhakako, Sunkai Bhau Chha, Bhanchan Kohi Jindagi Yo, Mathi Mathi Sailungey Ma and Dali Dali Ma.",
-    "clean_corruption": true
    }
   ]
  }

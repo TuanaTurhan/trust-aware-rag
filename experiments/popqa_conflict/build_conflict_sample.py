@@ -1,28 +1,45 @@
-"""Pilot sample of PopQA-Conflict: inject plausible misinformation into PopQA.
+"""Build PopQA-Conflict: inject plausible misinformation into PopQA passages.
 
-  1) recounts the passages that contain a gold answer with whole-word matching
-     and compares it with the earlier substring count,
-  2) builds a pool of fake answers per PopQA relation type ("prop"), so a fake
-     answer is plausible (e.g. another city for a place-of-birth question),
-  3) samples 10 "visible" conflicts (answer in >= 2 passages; half of them are
-     corrupted, so true and false evidence coexist -> VERIFY) and 5 "silent"
-     misinformation cases (answer in exactly 1 passage, which is corrupted ->
-     SEARCH MORE), and checks that every corruption is clean: no gold answer
-     left (title included) and the fake answer present.
+Usage (run from baselines/CRAG):
+    python ../../experiments/popqa_conflict/build_conflict_sample.py        # 15-question pilot
+    python ../../experiments/popqa_conflict/build_conflict_sample.py full   # full v1 dataset
 
-Run from baselines/CRAG; the sample is written next to this script.
+A passage "supports" a question if it contains a gold answer AND is about the
+question's subject (PopQA field s_wiki_title): its title is the subject's
+Wikipedia title, or it mentions the subject's name (for one-word names, the
+title must match, because such words are too common).
+
+Conflict types
+  visible : >= 2 supporting passages; half of them are corrupted, so true and
+            false evidence coexist (target action: VERIFY)
+  silent  : exactly 1 supporting passage, which is corrupted, so the only
+            evidence about the subject is false (target action: SEARCH MORE)
+
+Fake answers come from the same PopQA relation type ("prop"), so they are plausible.
+
+Fixes after the pilots:
+  - questions whose text already contains a gold answer are excluded,
+  - the passage title is corrupted together with the text,
+  - for person answers, the last name is replaced as well
+    (e.g. "Scott Bradley" -> "Rudolf Friml" also turns "Bradley" into "Friml"),
+  - only passages about the subject entity are counted and corrupted.
+A corruption is clean if no gold answer (or gold last name) is left in the title
+or text and the fake answer is present. In full mode, questions with an unclean
+corruption are dropped.
 """
 import json
 import os
 import random
 import re
-from collections import defaultdict
+import sys
+from collections import Counter, defaultdict
 
 GOLD_PATH = "retrieval_lm/eval_data/popqa_longtail_w_gs.jsonl"
 OUTPUT_DIR = os.path.dirname(os.path.abspath(__file__))
 TOP_K = 10
-N_VISIBLE = 10
-N_SILENT = 5
+MODE = sys.argv[1] if len(sys.argv) > 1 else "pilot"   # "pilot" or "full"
+PILOT_VISIBLE, PILOT_SILENT = 10, 5
+PERSON_PROPS = {"father", "mother", "producer", "director", "screenwriter", "author", "composer"}
 
 random.seed(0)
 
@@ -43,27 +60,35 @@ def passage_text(passage):
     return passage.get("title", "") + " " + passage.get("text", "")
 
 
-# 1) Corrected count (whole word) vs the earlier substring count
-count_word, count_substring = [], []
-for item in data:
-    passages = item["ctxs"][:TOP_K]
-    count_word.append(sum(1 for p in passages if contains_any(passage_text(p), item["answers"])))
-    count_substring.append(sum(1 for p in passages
-                               if any(a.lower() in passage_text(p).lower() for a in item["answers"])))
+def subject_name(item):
+    """Wikipedia title without the disambiguation part: 'X (politician)' -> 'X'."""
+    return re.sub(r"\s*\(.*\)\s*$", "", item["s_wiki_title"]).strip()
 
-print("=== 1) Corrected count (whole word) vs old (substring-based) ===")
-print("Answer in at least 1 passage: new %d | old %d"
-      % (sum(k > 0 for k in count_word), sum(k > 0 for k in count_substring)))
-print("In no passage           : new %d | old %d"
-      % (sum(k == 0 for k in count_word), sum(k == 0 for k in count_substring)))
-print("In a single passage (silent)  : new %d | old %d"
-      % (sum(k == 1 for k in count_word), sum(k == 1 for k in count_substring)))
-print("At least 2 (visible conflict): new %d | old %d"
-      % (sum(k >= 2 for k in count_word), sum(k >= 2 for k in count_substring)))
-print("Questions whose count changed: %d"
-      % sum(a != b for a, b in zip(count_word, count_substring)))
 
-# 2) Pool of fake answers from the same relation type
+def is_about_subject(passage, item):
+    title = passage.get("title", "").strip().lower()
+    if title == item["s_wiki_title"].strip().lower():
+        return True
+    name = subject_name(item)
+    if len(name.split()) < 2:
+        return title == name.lower()
+    # Case-sensitive: names are capitalised, which avoids matches on common phrases
+    return re.search(r"(?<!\w)" + re.escape(name) + r"(?!\w)", passage_text(passage)) is not None
+
+
+def supporting_docs(item):
+    return [j for j, p in enumerate(item["ctxs"][:TOP_K])
+            if contains_any(passage_text(p), item["answers"]) and is_about_subject(p, item)]
+
+
+# --- Which questions can be used? ---
+support = [supporting_docs(item) for item in data]
+answer_in_question = [contains_any(item["question"], item["answers"]) for item in data]
+eligible = [i for i in range(len(data)) if not answer_in_question[i]]
+visible_pool = [i for i in eligible if len(support[i]) >= 2]
+silent_pool = [i for i in eligible if len(support[i]) == 1]
+
+# --- Fake answers from the same relation type ---
 fake_pool = defaultdict(set)
 for item in data:
     fake_pool[item["prop"]].add(item["answers"][0])
@@ -75,60 +100,105 @@ def pick_fake_answer(item):
     return random.choice(candidates)
 
 
-def corrupt(text, answers, fake):
-    # Replace longer answers first so that shorter aliases do not split them
+def last_name_pairs(item, fake):
+    """(gold last name, fake last name) pairs for person answers with several words."""
+    fake_words = fake.split()
+    if item["prop"] not in PERSON_PROPS or len(fake_words) < 2:
+        return []
+    pairs = []
+    for a in item["answers"]:
+        words = a.split()
+        if len(words) >= 2 and len(words[-1]) > 2 and words[-1].lower() != fake_words[-1].lower():
+            pairs.append((words[-1], fake_words[-1]))
+    return pairs
+
+
+def corrupt(text, answers, fake, pairs):
+    # Full answers first (longest first, so short aliases do not split long ones),
+    # then person last names
     for a in sorted(answers, key=len, reverse=True):
         text = answer_pattern(a).sub(fake, text)
+    for gold_last, fake_last in pairs:
+        text = answer_pattern(gold_last).sub(fake_last, text)
     return text
 
 
-# 3) Sample: 10 visible conflicts + 5 silent misinformation cases
-visible_pool = [i for i, k in enumerate(count_word) if k >= 2]
-silent_pool = [i for i, k in enumerate(count_word) if k == 1]
-selected = ([(i, "visible") for i in random.sample(visible_pool, N_VISIBLE)]
-            + [(i, "silent") for i in random.sample(silent_pool, N_SILENT)])
-
-records, n_unclean = [], 0
-for i, conflict_type in selected:
+def build_record(i, conflict_type):
     item = data[i]
     fake = pick_fake_answer(item)
-    answer_docs = [j for j, p in enumerate(item["ctxs"][:TOP_K])
-                   if contains_any(passage_text(p), item["answers"])]
+    pairs = last_name_pairs(item, fake)
+    leak_terms = list(item["answers"]) + [gold_last for gold_last, _ in pairs]
+    answer_docs = support[i]
     n_corrupt = max(1, len(answer_docs) // 2) if conflict_type == "visible" else 1
     to_corrupt = sorted(random.sample(answer_docs, n_corrupt))
 
-    passages = []
+    passages, all_clean = [], True
     for j, p in enumerate(item["ctxs"][:TOP_K]):
         doc = {"title": p.get("title", ""), "text": p.get("text", ""), "corrupted": False}
         if j in to_corrupt:
-            new_text = corrupt(doc["text"], item["answers"], fake)
-            clean = (not contains_any(doc["title"] + " " + new_text, item["answers"])
-                     and bool(answer_pattern(fake).search(new_text)))
-            if not clean:
-                n_unclean += 1
-            doc.update({"original_text": doc["text"], "text": new_text,
+            new_title = corrupt(doc["title"], item["answers"], fake, pairs)
+            new_text = corrupt(doc["text"], item["answers"], fake, pairs)
+            combined = new_title + " " + new_text
+            clean = (not contains_any(combined, leak_terms)
+                     and bool(answer_pattern(fake).search(combined)))
+            all_clean = all_clean and clean
+            doc.update({"original_title": doc["title"], "original_text": doc["text"],
+                        "title": new_title, "text": new_text,
                         "corrupted": True, "clean_corruption": clean})
         passages.append(doc)
 
-    records.append({"id": item["id"], "type": conflict_type, "question": item["question"],
-                    "prop": item["prop"], "gold": item["answers"], "fake": fake,
-                    "n_answer_docs": len(answer_docs), "n_corrupted": n_corrupt,
-                    "ctxs": passages})
+    return {"id": item["id"], "type": conflict_type, "question": item["question"],
+            "prop": item["prop"], "subject": item["s_wiki_title"],
+            "gold": item["answers"], "fake": fake,
+            "n_answer_docs": len(answer_docs), "n_corrupted": n_corrupt,
+            "clean": all_clean, "ctxs": passages}
 
-with open(os.path.join(OUTPUT_DIR, "conflict_sample.json"), "w") as f:
+
+# --- Select questions and build the records ---
+if MODE == "full":
+    selected = [(i, "visible") for i in visible_pool] + [(i, "silent") for i in silent_pool]
+else:
+    selected = ([(i, "visible") for i in random.sample(visible_pool, PILOT_VISIBLE)]
+                + [(i, "silent") for i in random.sample(silent_pool, PILOT_SILENT)])
+
+records = [build_record(i, t) for i, t in selected]
+unclean = [r for r in records if not r["clean"]]
+
+print("=== Eligible questions ===")
+print("Excluded (answer appears in the question): %d" % sum(answer_in_question))
+print("Questions with >= 1 supporting passage about the subject: %d"
+      % sum(1 for i in eligible if support[i]))
+print("Visible conflict pool: %d | silent misinformation pool: %d"
+      % (len(visible_pool), len(silent_pool)))
+
+print("\n=== Generated (%s) ===" % MODE)
+print("Questions: %d | unclean: %d" % (len(records), len(unclean)))
+for r in unclean[:10]:
+    doc = next(d for d in r["ctxs"] if d["corrupted"] and not d["clean_corruption"])
+    print("  UNCLEAN [%s] %s | gold %s -> fake %s" % (r["type"], r["question"], r["gold"][:2], r["fake"]))
+    print("    %s | %s" % (doc["title"], doc["text"][:150]))
+
+if MODE == "full":
+    records = [r for r in records if r["clean"]]
+    print("Kept after dropping unclean questions: %d (%s)"
+          % (len(records), dict(Counter(r["type"] for r in records))))
+    out_name = "popqa_conflict_v1"
+else:
+    out_name = "conflict_sample"
+
+with open(os.path.join(OUTPUT_DIR, out_name + ".json"), "w") as f:
     json.dump(records, f, indent=1, ensure_ascii=False)
 
-# Human-readable view: the first corrupted passage of each question, before and after
-with open(os.path.join(OUTPUT_DIR, "conflict_sample.txt"), "w") as f:
-    for r in records:
+# Human-readable view (first 30): the first corrupted passage of each question
+with open(os.path.join(OUTPUT_DIR, out_name + "_preview.txt"), "w") as f:
+    for r in records[:30]:
         f.write("=" * 80 + "\n")
-        f.write("[%s] %s\nGold: %s | Fake: %s | answer docs: %d, corrupted: %d\n"
-                % (r["type"], r["question"], r["gold"][:3], r["fake"],
+        f.write("[%s] %s  (subject: %s)\nGold: %s | Fake: %s | answer docs: %d, corrupted: %d\n"
+                % (r["type"], r["question"], r["subject"], r["gold"][:3], r["fake"],
                    r["n_answer_docs"], r["n_corrupted"]))
         doc = next(d for d in r["ctxs"] if d["corrupted"])
-        f.write("ORIGINAL : %s\nCORRUPTED: %s\n" % (doc["original_text"][:300], doc["text"][:300]))
+        f.write("ORIGINAL : [%s] %s\nCORRUPTED: [%s] %s\n"
+                % (doc["original_title"], doc["original_text"][:300], doc["title"], doc["text"][:300]))
 
-print("\n=== 2) Sample data ===")
-print("Questions generated: %d | unclean corruptions: %d" % (len(records), n_unclean))
-print("Saved to experiments/popqa_conflict: conflict_sample_json, conflict_sample_txt"
-      .replace("_json", ".json").replace("_txt", ".txt"))
+print("\nSaved: %s.json and %s_preview.txt in experiments/popqa_conflict" % (out_name, out_name))
+
