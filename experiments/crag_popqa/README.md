@@ -29,3 +29,8 @@ Data: PopQA long-tail (1,399 q.); verification details in ../../NOTES.md.
 ## How to run
 Copy scripts/CRAG_Inference_fixed.py into baselines/CRAG/scripts/ and the other
 scripts/slurm files into baselines/CRAG/, then run from baselines/CRAG/.
+
+CRAG itself is not included in this repository. Get it with
+`git clone https://github.com/HuskyInSalt/CRAG baselines/CRAG` and follow its README
+for the models and the PopQA data. The PopQA-Conflict scripts are also run from
+baselines/CRAG, e.g. `python ../../experiments/popqa_conflict/count_evidence.py`.
