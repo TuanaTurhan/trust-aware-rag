@@ -129,22 +129,22 @@ Gold: ['astronomer', 'physicist'] | Fake: dentist | answer docs: 2, corrupted: 1
 ORIGINAL : [Goos (name)] Surname ; Abraham Goos (c.1590–1643), Dutch cartographer and publisher, father of Pieter Goos ; August Hermann Ferdinand Carl Goos (1835–1917), Danish lawyer, professor and Minister of Iceland ; Carl Andreas August Goos (1797–1855), German-Danish painter ; Chris Goos (born 1981), American soccer pla
 CORRUPTED: [Goos (name)] Surname ; Abraham Goos (c.1590–1643), Dutch cartographer and publisher, father of Pieter Goos ; August Hermann Ferdinand Carl Goos (1835–1917), Danish lawyer, professor and Minister of Iceland ; Carl Andreas August Goos (1797–1855), German-Danish painter ; Chris Goos (born 1981), American soccer pla
 ================================================================================
-[visible] What is John Strange's occupation?  (subject: John Strange (diplomat))
-Gold: ['diplomat'] | Fake: novelist | answer docs: 3, corrupted: 1
-ORIGINAL : [John Strange (diplomat)]  He was the second and only surviving son of Sir John Strange, by his wife Susan, eldest daughter of Edward Strong of Greenwich, was born at Barnet in 1732, and educated privately and at Clare Hall, Cambridge (he was admitted a fellow-commoner 11 Oct. 1753), whence he graduated B.A. in 1753, and M.A
-CORRUPTED: [John Strange (novelist)]  He was the second and only surviving son of Sir John Strange, by his wife Susan, eldest daughter of Edward Strong of Greenwich, was born at Barnet in 1732, and educated privately and at Clare Hall, Cambridge (he was admitted a fellow-commoner 11 Oct. 1753), whence he graduated B.A. in 1753, and M.A
-================================================================================
 [visible] What is Kyaw Swe's occupation?  (subject: Kyaw Swe (actor))
-Gold: ['film director', 'movie director', 'director'] | Fake: diplomat | answer docs: 2, corrupted: 1
-ORIGINAL : [Kyaw Swe (actor)]  Kyaw Swe was born Maw Ni in 1924 in Yangon to U Ba Nit and Daw Ohn Sein. He attended the St. John's High School, and during World War II he was chief of law in Bago. He joined BDA during the war. He entered into film around 1945. He became a film actor, changing his name to Kyaw Swe, and appeared i
-CORRUPTED: [Kyaw Swe (diplomat)]  Kyaw Swe was born Maw Ni in 1924 in Yangon to U Ba Nit and Daw Ohn Sein. He attended the St. John's High School, and during World War II he was chief of law in Bago. He joined BDA during the war. He entered into film around 1945. He became a film diplomat, changing his name to Kyaw Swe, and appeare
+Gold: ['film director', 'movie director', 'director'] | Fake: philosopher | answer docs: 2, corrupted: 1
+ORIGINAL : [Kyaw Swe (actor)]  Kyaw Swe (ကျော်ဆွေ, ; 10 February 1924 – 15 August 1982) was a Burmese actor and film director.
+CORRUPTED: [Kyaw Swe (philosopher)]  Kyaw Swe (ကျော်ဆွေ, ; 10 February 1924 – 15 August 1982) was a Burmese philosopher and philosopher.
 ================================================================================
 [visible] What is Kyriakos Mavronikolas's occupation?  (subject: Kyriakos Mavronikolas)
-Gold: ['politician', 'political leader', 'political figure'] | Fake: jockey | answer docs: 2, corrupted: 1
-ORIGINAL : [Kyriakos (disambiguation)] Kyriakos of Makuria, ruler of the Nubian kingdom of Makuria in 8th century ; Kyriakos Mavronikolas (born 1955), Cypriot politician and government minister ; Kyriakos Mitsotakis (born 1968), Greek politician and Prime Minister of Greece ; Kyriakos Onisiforou (born 1951), Cypriot-born Greek sprinter ;
-CORRUPTED: [Kyriakos (disambiguation)] Kyriakos of Makuria, ruler of the Nubian kingdom of Makuria in 8th century ; Kyriakos Mavronikolas (born 1955), Cypriot jockey and government minister ; Kyriakos Mitsotakis (born 1968), Greek jockey and Prime Minister of Greece ; Kyriakos Onisiforou (born 1951), Cypriot-born Greek sprinter ; Kyriako
+Gold: ['politician', 'political leader', 'political figure'] | Fake: photographer | answer docs: 2, corrupted: 1
+ORIGINAL : [Kyriakos Mavronikolas]  Kyriakos Mavronikolas (born 25 January 1955) is a Cypriot Movement for Social Democracy politician. He served as the Cypriot Minister of Defence from 2003 to 2006, and he sat as a Member of the European Parliament for Cyprus from 2009 to 2012, when he vacated his seat and was replaced by Sophocles 
+CORRUPTED: [Kyriakos Mavronikolas]  Kyriakos Mavronikolas (born 25 January 1955) is a Cypriot Movement for Social Democracy photographer. He served as the Cypriot Minister of Defence from 2003 to 2006, and he sat as a Member of the European Parliament for Cyprus from 2009 to 2012, when he vacated his seat and was replaced by Sophocle
 ================================================================================
 [visible] What is John Blake, Jr.'s occupation?  (subject: John Blake Jr. (politician))
-Gold: ['politician', 'political leader', 'political figure'] | Fake: screenwriter | answer docs: 3, corrupted: 1
-ORIGINAL : [John Blake Jr.]  For the American politician, see John Blake Jr. (politician). John Edward Blake Jr. (July 3, 1947 – August 15, 2014) was an American jazz violinist from South Philadelphia, Pennsylvania, United States. He performed most prominently as a sideman in groups led by Grover Washington Jr. (in the late 19
-CORRUPTED: [John Blake Jr.]  For the American screenwriter, see John Blake Jr. (screenwriter). John Edward Blake Jr. (July 3, 1947 – August 15, 2014) was an American jazz violinist from South Philadelphia, Pennsylvania, United States. He performed most prominently as a sideman in groups led by Grover Washington Jr. (in the lat
+Gold: ['politician', 'political leader', 'political figure'] | Fake: monk | answer docs: 2, corrupted: 1
+ORIGINAL : [John Blake Jr. (politician)]  John Blake Jr. (December 5, 1762 – January 13, 1826) was an American lawyer and politician and a U. S. Representative from New York.
+CORRUPTED: [John Blake Jr. (monk)]  John Blake Jr. (December 5, 1762 – January 13, 1826) was an American lawyer and monk and a U. S. Representative from New York.
+================================================================================
+[visible] What is Guillem Ramon de Gironella's occupation?  (subject: Guillem Ramon de Gironella)
+Gold: ['troubadour'] | Fake: composer | answer docs: 2, corrupted: 1
+ORIGINAL : [Guillem Ramon de Gironella]  are not securely identifiable. The contemporary Catalan troubadour Cerverí de Girona, in his Recepta de xarob, wrote (between 1260 and 1285): E si Na Guyllamona (or Guillemona) ''/ lay a Palau, vos dona / un pauc de cuyndia. . . . The lady Guillemona may be the la de Palau of Guillem Ramon's partim
+CORRUPTED: [Guillem Ramon de Gironella]  are not securely identifiable. The contemporary Catalan composer Cerverí de Girona, in his Recepta de xarob, wrote (between 1260 and 1285): E si Na Guyllamona (or Guillemona) ''/ lay a Palau, vos dona / un pauc de cuyndia. . . . The lady Guillemona may be the la de Palau of Guillem Ramon's partimen

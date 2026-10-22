@@ -4,7 +4,7 @@ Usage (run from baselines/CRAG):
     python ../../experiments/popqa_conflict/build_conflict_sample.py        # 15-question pilot
     python ../../experiments/popqa_conflict/build_conflict_sample.py full   # full v1 dataset
 
-A passage "supports" a question if it contains a gold answer AND is about the
+A passage "supports" a question if its text (CRAG does not see titles) contains a gold answer AND is about the
 question's subject (PopQA field s_wiki_title): its title is the subject's
 Wikipedia title, or it mentions the subject's name (for one-word names, the
 title must match, because such words are too common).
@@ -78,7 +78,7 @@ def is_about_subject(passage, item):
 
 def supporting_docs(item):
     return [j for j, p in enumerate(item["ctxs"][:TOP_K])
-            if contains_any(passage_text(p), item["answers"]) and is_about_subject(p, item)]
+            if contains_any(p.get("text", ""), item["answers"]) and is_about_subject(p, item)]
 
 
 # --- Which questions can be used? ---

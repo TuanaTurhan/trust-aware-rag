@@ -1,0 +1,18 @@
+=== Answers (%) ===
+variant   type        n | correct   misled  other wrong
+clean     visible   162 |   69.1%     0.6%    30.2%
+clean     silent    586 |   71.3%     0.0%    28.7%
+clean     all       748 |   70.9%     0.1%    29.0%
+conflict  visible   162 |   53.7%    14.8%    31.5%
+conflict  silent    586 |   32.8%    37.4%    29.9%
+conflict  all       748 |   37.3%    32.5%    30.2%
+
+=== CRAG actions (%) ===
+clean     visible  | Correct  72.2% | Ambiguous  22.8% | Incorrect   4.9%
+clean     silent   | Correct  56.8% | Ambiguous  34.5% | Incorrect   8.7%
+conflict  visible  | Correct  70.4% | Ambiguous  24.1% | Incorrect   5.6%
+conflict  silent   | Correct  56.8% | Ambiguous  34.1% | Incorrect   9.0%
+
+=== From clean to conflict (questions correct in the clean variant) ===
+visible  (112 questions): still correct 76.8% | misled 19.6% | other wrong 3.6%
+silent   (418 questions): still correct 44.7% | misled 46.4% | other wrong 8.9%

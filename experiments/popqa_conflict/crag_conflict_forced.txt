@@ -1,0 +1,20 @@
+=== 1) Accuracy / misled (%) per action ===
+clean    visible | CRAG  69.1 /  0.6 | internal  72.2 /  0.6 | combined  73.5 /  0.0 | web  67.3 /  0.0
+clean    silent  | CRAG  71.3 /  0.0 | internal  68.8 /  0.0 | combined  70.3 /  0.0 | web  54.3 /  0.0
+clean    all     | CRAG  70.9 /  0.1 | internal  69.5 /  0.1 | combined  71.0 /  0.0 | web  57.1 /  0.0
+conflict visible | CRAG  53.7 / 14.8 | internal  50.0 / 20.4 | combined  64.8 /  7.4 | web  67.3 /  0.0
+conflict silent  | CRAG  32.8 / 37.4 | internal  23.0 / 45.1 | combined  47.8 / 21.2 | web  54.3 /  0.0
+conflict all     | CRAG  37.3 / 32.5 | internal  28.9 / 39.7 | combined  51.5 / 18.2 | web  57.1 /  0.0
+
+=== 2) Oracle: best of internal / combined / web per question (%) ===
+clean    visible | oracle  85.2 | CRAG  69.1
+clean    silent  | oracle  81.1 | CRAG  71.3
+clean    all     | oracle  82.0 | CRAG  70.9
+conflict visible | oracle  79.6 | CRAG  53.7
+conflict silent  | oracle  60.9 | CRAG  32.8
+conflict all     | oracle  65.0 | CRAG  37.3
+
+=== 3) Questions CRAG is misled on (conflict): rescued by another action? ===
+visible (n= 24) | correct with: internal   0.0% | combined  41.7% | web  70.8%
+silent  (n=219) | correct with: internal   0.5% | combined  37.0% | web  47.5%
+all     (n=243) | correct with: internal   0.4% | combined  37.4% | web  49.8%

@@ -1,0 +1,15 @@
+=== 1) Correct vs misled, conflict variant (AUROC; 0.5 = chance) ===
+type         n |   relevance | uncertainty |     support |     -contra |   -conflict
+visible    111 |       0.477 |       0.483 |       0.451 |       0.597 |       0.623
+silent     411 |       0.269 |       0.383 |       0.438 |       0.599 |       0.659
+all        522 |       0.348 |       0.402 |       0.449 |       0.598 |       0.638
+
+=== 2) Correct vs any wrong (AUROC) ===
+clean    | relevance 0.581 | uncertainty 0.781 | support 0.683 | -contra 0.505 | -conflict 0.380
+conflict | relevance 0.411 | uncertainty 0.545 | support 0.510 | -contra 0.543 | -conflict 0.529
+
+=== 3) Alarm: some passage contradicts the answer (max P(contradiction) > 0.5) ===
+clean    visible | correct  84.8% (n=112) | misled 100.0% (n=1) | other wrong  63.3% (n=49)
+clean    silent  | correct  81.3% (n=418) | other wrong  82.7% (n=168)
+conflict visible | correct  95.4% (n=87) | misled  95.8% (n=24) | other wrong  68.6% (n=51)
+conflict silent  | correct  93.8% (n=192) | misled  98.2% (n=219) | other wrong  85.7% (n=175)

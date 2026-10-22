@@ -1,0 +1,18 @@
+=== 1) Mean confidence by answer type (conflict variant) ===
+visible  | correct -0.124 (n=87) | misled -0.111 (n=24) | other wrong -0.206 (n=51)
+silent   | correct -0.132 (n=192) | misled -0.105 (n=219) | other wrong -0.206 (n=175)
+all      | correct -0.129 (n=279) | misled -0.106 (n=243) | other wrong -0.206 (n=226)
+
+=== 2) Can confidence separate correct from misled answers? (AUROC) ===
+visible : AUROC 0.483 (0.5 = no better than chance)
+silent  : AUROC 0.383 (0.5 = no better than chance)
+all     : AUROC 0.402 (0.5 = no better than chance)
+
+=== 3) Correct in clean -> misled in conflict: does confidence drop? ===
+visible  (n=22): clean -0.104 -> conflict -0.111 | lower in 45.5% of questions
+silent   (n=194): clean -0.094 -> conflict -0.102 | lower in 59.8% of questions
+all      (n=216): clean -0.095 -> conflict -0.103 | lower in 58.3% of questions
+
+=== 4) Confidence as a signal for a correct answer (AUROC, correct vs any wrong) ===
+clean   : AUROC 0.781
+conflict: AUROC 0.545

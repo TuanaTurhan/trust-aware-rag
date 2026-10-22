@@ -226,3 +226,4 @@ trustrag_env/
 *_env/
 logs/
 test_output.txt
+experiments/popqa_conflict/crag_inputs/

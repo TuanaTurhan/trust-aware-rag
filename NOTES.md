@@ -172,3 +172,51 @@ Evidence counts (gold answer in top-10 passages, case-insensitive substring):
 - Entity matching changed the picture: 764 questions have at least one supporting passage about the subject; 177 have two or more (visible conflict) and 587 have exactly one (silent misinformation). Without entity matching, many "supporting" passages were about other entities that share the answer word.
 - Full generation: 764 questions built, 6 unclean (the fake answer contains the gold answer, e.g. "American football" for "football") and dropped. PopQA-Conflict v1 = 758 questions (176 visible, 582 silent), file `experiments/popqa_conflict/popqa_conflict_v1.json`.
 - Known limitations: answer substitution also changes proper names that contain the answer (e.g. "Japan National Railways" -> "Peru National Railways"); some PopQA labels are noisy (e.g. an actor listed as producer); visible conflicts use a single ratio (half of the supporting passages are corrupted).
+
+## Oct 14 - CRAG on PopQA-Conflict v1 (748 questions)
+
+- Clean vs conflict (same questions, same pipeline): accuracy 70.9% -> 37.3%; 32.5% of answers repeat the injected fake answer; "other wrong" stays at about 30%.
+- Visible conflicts: 69.1% -> 53.7% correct, 14.8% misled. Silent misinformation: 71.3% -> 32.8% correct, 37.4% misled.
+- Of the questions answered correctly in the clean variant, 19.6% (visible) and 46.4% (silent) are misled in the conflict variant.
+- CRAG's evaluator does not notice the misinformation: action distribution is almost identical (silent: Correct 56.8% / Ambiguous 34.5% / Incorrect 8.7% clean vs 56.8% / 34.1% / 9.0% conflict). A corrupted passage is still relevant, so CRAG keeps using it and does not search the web, although the web knowledge is clean.
+- Clean accuracy (70.9%) is not comparable to CRAG's 59.8%: only questions with at least one supporting passage are included, and PopQA's passages are used instead of CRAG's retrieval.
+- Full output: experiments/popqa_conflict/crag_conflict_results.txt
+
+## Oct 15 - Uncertainty on PopQA-Conflict v1
+
+- Misled answers are generated with higher confidence than correct ones (mean log-prob per token: correct -0.129, misled -0.106, other wrong -0.206).
+- Confidence cannot separate correct from misled answers: AUROC 0.48 (visible), 0.38 (silent), 0.40 (all); below 0.5 means misled answers look more confident.
+- For questions correct in the clean variant and misled in the conflict variant (216), confidence barely changes (-0.095 -> -0.103) and rises in 42% of them.
+- AUROC of confidence for answer correctness: 0.781 on clean passages vs 0.545 on corrupted passages.
+- Conclusion: like relevance, uncertainty is blind to injected misinformation (the model is confidently wrong), while it still flags ordinary errors. This motivates a separate conflict signal and the VERIFY action.
+- Full output: experiments/popqa_conflict/crag_conflict_uncertainty.txt
+
+## Oct 15 - Forced actions on PopQA-Conflict v1
+
+- Accuracy (all 748): clean CRAG 70.9 / internal 69.5 / combined 71.0 / web 57.1; conflict CRAG 37.3 / internal 28.9 / combined 51.5 / web 57.1. Web knowledge is unchanged, so web gives the same 57.1 on both variants and is never misled.
+- No fixed action works for both: always-web loses 14 points on clean passages but gains 20 points over CRAG on corrupted ones.
+- Of the 243 questions CRAG is misled on, web search answers 49.8% correctly (visible 70.8%, silent 47.5%), combined 37.4%, internal 0.4%.
+- Oracle (best of internal/combined/web): clean 82.0 vs CRAG 70.9 (gap 11 points); conflict 65.0 vs CRAG 37.3 (gap 28 points).
+- Visible conflicts: combined knowledge lowers the misled rate from 20.4% (internal) to 7.4%, a first hint that a second source helps (VERIFY).
+- Conclusion: the right action depends on detecting misinformation; neither relevance nor uncertainty can do it -> conflict signal next.
+- Full output: experiments/popqa_conflict/crag_conflict_forced.txt
+
+## Oct 22 - Unity partition change
+
+- Unity splits the GPU queues: GPUs with >= 40 GB move to gpu-highvram / gpu-preempt-highvram (from Oct 27). All SLURM files now use --partition=gpu-highvram,gpu-preempt-highvram,gpu,gpu-preempt (tested with sbatch --test-only).
+
+## Oct 22 - Conflict signal v1 (answer-level NLI)
+
+- Model: MoritzLaurer/DeBERTa-v3-large-mnli-fever-anli-ling-wanli (free, local). CRAG's answer becomes a claim ('The answer to the question "<q>" is <answer>.'); for each passage NLI gives P(entailment) and P(contradiction). Script: nli_conflict_signal.py (GPU, a few minutes), run_nli_signal.slurm.
+- Correct vs misled (conflict variant, AUROC): relevance 0.35, uncertainty 0.40, NLI conflict (support x contradiction) 0.64. NLI is the only signal above chance.
+- Over all 10 passages NLI is too noisy: some passage contradicts the answer in 81-95% of questions, even on clean passages, because most passages are about other entities.
+- Restricted to passages about the subject (2.5 of 10 on average; same rule as the dataset): alarm (max P(contradiction) > 0.5) on clean passages drops to 17.9% (visible) / 10.5% (silent). On the conflict variant it flags 87.5% of misled answers in visible conflicts but only 23.7% in silent misinformation.
+- Conclusion: verification against the passages can catch visible conflicts but not silent misinformation (nothing contradicts the false passage), which supports VERIFY for visible conflicts and SEARCH MORE for silent ones. When the model answers correctly against a corrupted single passage, the alarm fires in 75.5% (answer disagrees with the only evidence), a possible SEARCH MORE trigger.
+- Limitation: the subject mask uses PopQA's s_wiki_title, the same rule used to place the corruptions; a real system needs entity linking, and misinformation could also appear in other passages. These numbers show what well-scoped NLI can do.
+- Outputs: conflict_nli_all_passages.txt, conflict_nli_subject_passages.txt
+
+## Oct 14 - PopQA-Conflict v1 update and CRAG inputs
+
+- A supporting passage must now contain the gold answer in its text, not only in its title, because CRAG does not see titles. PopQA-Conflict v1 is now 748 questions (162 visible, 586 silent); this replaces the 758 reported in the earlier entry.
+- CRAG's data/popqa/test_popqa.txt uses a different retrieval than PopQA's ctxs (6838 passages at the same position, 135 moved, 6689 not found). Both CRAG runs therefore use the PopQA passages: a clean variant (original passages) and a conflict variant (corrupted passages), each with knowledge refinement in selection mode and CRAG's original web knowledge. The only difference between the two runs is the injected misinformation.
+- Files: prepare_crag_inputs.py (builds crag_inputs/, not tracked), run_conflict_popqa.slurm, run_conflict_forced(_rest).slurm, analyze_conflict_results.py, analyze_conflict_uncertainty.py, analyze_conflict_forced.py.

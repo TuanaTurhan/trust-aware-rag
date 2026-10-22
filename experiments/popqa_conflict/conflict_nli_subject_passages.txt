@@ -1,0 +1,17 @@
+Passages about the subject per question: mean 2.5 of 10
+
+=== 1) Correct vs misled, conflict variant (AUROC of -conflict / -contra) ===
+all passages     | visible 0.623 / 0.597 | silent 0.659 / 0.599 | all 0.638 / 0.598
+subject passages | visible 0.643 / 0.596 | silent 0.482 / 0.199 | all 0.441 / 0.238
+
+=== 2) Alarm rate: max P(contradiction) > 0.5 ===
+-- all passages --
+clean    visible | correct  84.8% (n=112) | misled 100.0% (n=1)
+clean    silent  | correct  81.3% (n=418)
+conflict visible | correct  95.4% (n=87) | misled  95.8% (n=24)
+conflict silent  | correct  93.8% (n=192) | misled  98.2% (n=219)
+-- subject passages --
+clean    visible | correct  17.9% (n=112) | misled 100.0% (n=1)
+clean    silent  | correct  10.5% (n=418)
+conflict visible | correct  65.5% (n=87) | misled  87.5% (n=24)
+conflict silent  | correct  75.5% (n=192) | misled  23.7% (n=219)
