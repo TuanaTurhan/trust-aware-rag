@@ -1,0 +1,24 @@
+
+clean / visible: 36 triggered, second candidate identical to draft: 1
+  draft / second    correct   misled    other
+  correct                10        0       15
+  misled                  0        0        0
+  other                   7        0        4
+
+clean / silent: 70 triggered, second candidate identical to draft: 1
+  draft / second    correct   misled    other
+  correct                 2        0       37
+  misled                  0        0        0
+  other                  17        0       14
+
+conflict / visible: 103 triggered, second candidate identical to draft: 8
+  draft / second    correct   misled    other
+  correct                16       29       11
+  misled                 23        0        6
+  other                   5        5        8
+
+conflict / silent: 108 triggered, second candidate identical to draft: 7
+  draft / second    correct   misled    other
+  correct                14        5        0
+  misled                  7        0       50
+  other                   2       14       16

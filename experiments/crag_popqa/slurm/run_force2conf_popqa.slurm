@@ -1,6 +1,6 @@
 #!/bin/bash
 #SBATCH --job-name=force2conf_popqa
-#SBATCH --partition=gpu-highvram,gpu-preempt-highvram,gpu,gpu-preempt
+#SBATCH --partition=gpu-highvram,gpu-preempt-highvram
 #SBATCH --qos=short
 #SBATCH --gres=gpu:1
 #SBATCH --constraint="a100|h100|a40|l40s|rtx8000"

@@ -220,3 +220,33 @@ Evidence counts (gold answer in top-10 passages, case-insensitive substring):
 - A supporting passage must now contain the gold answer in its text, not only in its title, because CRAG does not see titles. PopQA-Conflict v1 is now 748 questions (162 visible, 586 silent); this replaces the 758 reported in the earlier entry.
 - CRAG's data/popqa/test_popqa.txt uses a different retrieval than PopQA's ctxs (6838 passages at the same position, 135 moved, 6689 not found). Both CRAG runs therefore use the PopQA passages: a clean variant (original passages) and a conflict variant (corrupted passages), each with knowledge refinement in selection mode and CRAG's original web knowledge. The only difference between the two runs is the injected misinformation.
 - Files: prepare_crag_inputs.py (builds crag_inputs/, not tracked), run_conflict_popqa.slurm, run_conflict_forced(_rest).slurm, analyze_conflict_results.py, analyze_conflict_uncertainty.py, analyze_conflict_forced.py.
+
+## Nov 5 - SEARCH MORE trigger (no GPU)
+
+- Cues: single source (at most 1 subject passage supports the answer, NLI) and disagreement (closed-book answer does not mention the answer given with passages; rough word-overlap check).
+- Single source fires on 71.1% of clean answers and on about 90% of silent answers, both correct (91.1%) and misled (90.4%): it cannot separate them, because silent questions have one supporting passage in the clean variant too.
+- Disagreement separates misled from correct silent answers (78.5% vs. 26.0%) but still fires on 48.7% of clean answers.
+- Mini policy "web if the cue fires, else CRAG": conflict accuracy 37.3% -> 49-56% and misled 32.5% -> 0.4-10.6%, but clean accuracy drops from 70.9% to 57.8-63.2%. No cue meets "no loss on clean" on its own.
+- Next: NLI-based disagreement (closed-book vs. answer) and combining the cues with relevance and uncertainty in the decision rule instead of a hard trigger.
+- Output: experiments/popqa_conflict/search_trigger_results.txt
+
+## Nov 5 - NLI on the draft answer
+
+- nli_draft_signal.py (GPU, a few minutes) computes, for the draft answer (internal-only run), P(entailment) and P(contradiction) for each passage, and for the model's closed-book answer. Output: crag_inputs/{clean,conflict}/nli_draft.json.
+- Disagreement between the closed-book answer and the draft (closed-book contradicts draft, P > 0.5), compared with the word-overlap check: fires on 61.4% (NLI) vs. 49.9% (overlap) of clean answers; on 91.7% vs. 77.3% of misled silent drafts and 93.9% vs. 63.6% of misled visible drafts; on 19.3% vs. 15.6% of correct silent drafts.
+- NLI catches misled answers much better, but false alarms on clean passages rise, because the closed-book answer is often wrong for long-tail questions (e.g. Henry Feilden: closed-book "doctor", gold "politician"). Decision for VERIFY: closed-book agreement is only a small bonus; NLI support and contradiction from the passages are the main cues (as suggested by the advisor).
+- SLURM: since Oct 27, the high-VRAM GPUs are only in gpu-highvram / gpu-preempt-highvram, so job files now list only these partitions.
+
+## 2026-11-06: VERIFY second candidate
+- Job 66832230 (run_verify_candidates.slurm): generator answers again using only the
+  contradicting subject passages -> crag_inputs/{v}/verify_alt.txt, NLI -> nli_alt.json.
+- check_second_candidate.py -> second_candidate_results.txt
+  (triggered questions only; rows = draft label, columns = second candidate label).
+- Conflict visible (103 triggered): misled draft -> correct second candidate in 23/29.
+  Correct draft -> fake second candidate in 29/56 (risk: the rule must keep the draft).
+- Conflict silent (108 triggered): misled draft -> correct only 7/57, "other" 50/57.
+  The only correct passage was replaced, so VERIFY cannot fix silent cases -> SEARCH MORE.
+- Clean (106 triggered): no misled drafts; 24 wrong drafts get a correct second candidate,
+  52 correct drafts get a wrong one -> the rule must be conservative.
+- Next: steps 4-5 (NLI support - contradiction weighted by T5 relevance, small
+  closed-book bonus; clear winner -> answer, else SEARCH MORE), then compare with CRAG.
