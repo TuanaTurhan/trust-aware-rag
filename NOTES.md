@@ -250,3 +250,27 @@ Evidence counts (gold answer in top-10 passages, case-insensitive substring):
   52 correct drafts get a wrong one -> the rule must be conservative.
 - Next: steps 4-5 (NLI support - contradiction weighted by T5 relevance, small
   closed-book bonus; clear winner -> answer, else SEARCH MORE), then compare with CRAG.
+
+## 2026-11-12: VERIFY steps 4-5 and first comparison with CRAG
+- verify_decide.py: full v1 policy. Triggered -> VERIFY (score = mean NLI
+  entail - contra over the subject passages that support/contradict the
+  draft + 0.1 * closed-book agreement; margin 0.05, tie -> SEARCH MORE).
+  Not triggered -> USE if >=1 subject passage supports the draft and the
+  draft confidence (mean token log-prob) is above the threshold, else
+  SEARCH MORE (web answer = output_force0). Thresholds chosen with
+  web searches <= CRAG.
+- Scoring variants (verify_diagnose.py): relevance weighting picks the
+  correct second candidate only 5-6/30 times, unweighted subject mean 17/30.
+  The fake passage is on-topic, so T5 gives it high relevance (same
+  weakness as CRAG). Earlier runs: verify_results_all10.txt,
+  verify_results_subject.txt (older script versions, draft only for
+  non-triggered questions).
+- verify_cv.py: 5-fold CV on all 748 questions, McNemar exact test vs CRAG.
+  Clean 71.5 -> 74.5 (p=0.030), visible 54.9 -> 63.6 (p=0.044),
+  silent 33.6 -> 35.2 (p=0.39), conflict all 38.2 -> 41.3 (p=0.052).
+  Misled: visible 14.8 -> 10.5, conflict all 32.1 -> 29.4.
+  Web searches: clean 298 -> 218, conflict 301 -> 320 (total 599 -> 538).
+- CRAG+VERIFY (ablation): visible 61.7 (p=0.08), lowest misled (27.7 all),
+  clean 70.5 (-1.0). VERIFY helps as a module, best with our own decision.
+- Silent is still the open problem: the fake passage supports the draft
+  and the model is confident, so the system rarely searches.

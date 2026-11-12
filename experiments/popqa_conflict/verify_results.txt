@@ -1,0 +1,53 @@
+=== DEV: thresholds (CRAG web searches on dev: 123) ===
+conf_q  rel_t |  clean conflict   mean   web
+  None   None |   72.7     38.0   55.3   104
+  None    0.0 |   70.7     40.7   55.7   146
+  None    0.5 |   70.7     40.7   55.7   146
+   0.1   None |   74.0     42.7   58.3   121
+   0.1    0.0 |   72.0     44.7   58.3   159
+   0.1    0.5 |   72.0     44.7   58.3   159
+  0.25   None |   74.0     44.7   59.3   141
+  0.25    0.0 |   72.0     46.0   59.0   174
+  0.25    0.5 |   72.0     46.0   59.0   174
+   0.5   None |   70.7     46.0   58.3   179
+   0.5    0.0 |   69.3     47.3   58.3   200
+   0.5    0.5 |   69.3     47.3   58.3   200
+chosen: confidence quantile 0.1, relevance threshold None
+
+=== TEST results (80% of questions) ===
+
+clean / all
+  policy          n   acc%  misled%  fixed  broken   web
+  CRAG          598   72.6      0.2      0       0   236
+  Draft only    598   71.2      0.2     21      29     0
+  Always web    598   57.9      0.0     32     120   598
+  Ours          598   74.9      0.0     44      30   158
+  CRAG+VERIFY   598   71.1      0.2     10      19   224
+
+conflict / visible
+  policy          n   acc%  misled%  fixed  broken   web
+  CRAG          136   56.6     15.4      0       0    38
+  Draft only    136   52.2     20.6      5      11     0
+  Always web    136   67.6      0.0     26      11   136
+  Ours          136   62.5     11.8     21      13    30
+  CRAG+VERIFY   136   61.8     11.0     17      10    24
+
+conflict / silent
+  policy          n   acc%  misled%  fixed  broken   web
+  CRAG          462   34.2     37.7      0       0   202
+  Draft only    462   24.2     45.7      6      52     0
+  Always web    462   55.0      0.0    105       9   462
+  Ours          462   34.0     36.1     34      35   210
+  CRAG+VERIFY   462   34.6     32.7      7       5   187
+
+conflict / all
+  policy          n   acc%  misled%  fixed  broken   web
+  CRAG          598   39.3     32.6      0       0   240
+  Draft only    598   30.6     40.0     11      63     0
+  Always web    598   57.9      0.0    131      20   598
+  Ours          598   40.5     30.6     55      48   240
+  CRAG+VERIFY   598   40.8     27.8     24      15   211
+
+Ours: actions on TEST
+  clean     {'use': 381, 'search': 158, 'verify': 59}
+  conflict  {'use': 230, 'search': 240, 'verify': 128}

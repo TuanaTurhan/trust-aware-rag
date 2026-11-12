@@ -1,0 +1,42 @@
+CRAG action counts (clean): Counter({2: 450, 1: 239, 0: 59})
+closed-book keys in nli_alt: True
+
+=== Margin on DEV (accuracy %) ===
+ margin |  clean | conflict |   mean
+    0.0 |   68.0 |     26.7 |   47.3
+   0.05 |   67.3 |     26.7 |   47.0
+    0.1 |   66.0 |     27.3 |   46.7
+    0.2 |   66.0 |     27.3 |   46.7
+    0.3 |   65.3 |     28.0 |   46.7
+    0.5 |   65.3 |     28.0 |   46.7
+chosen margin: 0.0
+
+=== TEST results (80% of questions) ===
+
+clean / all
+  policy          n   acc%  misled%  fixed  broken   web
+  CRAG          598   72.6      0.2      0       0   236
+  Draft only    598   71.2      0.2     21      29     0
+  Always web    598   57.9      0.0     32     120   598
+  Ours          598   71.6      0.2     26      32     0
+
+conflict / visible
+  policy          n   acc%  misled%  fixed  broken   web
+  CRAG          136   56.6     15.4      0       0    38
+  Draft only    136   52.2     20.6      5      11     0
+  Always web    136   67.6      0.0     26      11   136
+  Ours          136   54.4     18.4     10      13     0
+
+conflict / silent
+  policy          n   acc%  misled%  fixed  broken   web
+  CRAG          462   34.2     37.7      0       0   202
+  Draft only    462   24.2     45.7      6      52     0
+  Always web    462   55.0      0.0    105       9   462
+  Ours          462   24.7     42.9      8      52     0
+
+conflict / all
+  policy          n   acc%  misled%  fixed  broken   web
+  CRAG          598   39.3     32.6      0       0   240
+  Draft only    598   30.6     40.0     11      63     0
+  Always web    598   57.9      0.0    131      20   598
+  Ours          598   31.4     37.3     18      65     0

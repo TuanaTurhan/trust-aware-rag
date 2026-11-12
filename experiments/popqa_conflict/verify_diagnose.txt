@@ -1,0 +1,37 @@
+
+===== clean =====
+should keep (52 questions): picks the right one
+   all10_weighted     44 / 52
+   subject_mean       30 / 52
+   subject_weighted   43 / 52
+   subject_vote       20 / 52
+examples (should switch):
+
+===== conflict =====
+should switch (30 questions): picks the right one
+   all10_weighted      6 / 30
+   subject_mean       17 / 30
+   subject_weighted    5 / 30
+   subject_vote       14 / 30
+should keep (45 questions): picks the right one
+   all10_weighted     33 / 45
+   subject_mean       29 / 45
+   subject_weighted   31 / 45
+   subject_vote       22 / 45
+examples (should switch):
+  Q: What is Ole Krarup's occupation?
+    draft : Ole Krarup is a Danish EU physician and former professor of law at the Universit
+    second: Ole Krarup is a Danish politician.
+    support: [0] contra: [2, 3, 7]
+  Q: What is Boutheina Jabnoun's occupation?
+    draft : Boutheina Jabnoun is a Tunisian surgeon and magazine publisher.
+    second: Boutheina Jabnoun is a Tunisian journalist.
+    support: [0] contra: [1]
+  Q: What is Annie Beustes's occupation?
+    draft : Annie Beustes's occupation is singer-songwriter.
+    second: Annie Beustes is a politician.
+    support: [0] contra: [1]
+  Q: What is Michael Hutchings's occupation?
+    draft : Michael Hutchings's occupation is a professional photographer.
+    second: Michael Hutchings's occupation is chef.
+    support: [2] contra: [3, 5]
