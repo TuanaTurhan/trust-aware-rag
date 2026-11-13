@@ -1,16 +1,19 @@
 """5-fold cross-validation for Trust-Aware RAG v1 vs CRAG.
 
-For each fold, thresholds are chosen on the other 4 folds (web
-searches <= CRAG) and applied to this fold, so every question is
-tested once with thresholds that never saw it. McNemar's exact test
-compares each system with CRAG on the questions where they disagree.
+For each fold, the VERIFY margin and the USE thresholds are chosen on
+the other 4 folds (clean + conflict questions, web searches <= CRAG;
+best mean accuracy, then fewer misled, then fewer searches) and applied
+to this fold, so tuning and testing never share questions.
+McNemar's exact test compares each system with CRAG.
 """
 import random
 from math import comb
 
-from verify_decide import CONF_Q, REL_T, N, data, label, load, run, evaluate
+import verify_decide as vd
+from verify_decide import CONF_Q, REL_T, N, load, run, evaluate
 
 K = 5
+MARGINS = [0.0, 0.05, 0.1, 0.2, 0.3]
 
 
 def tune(V, keep):
@@ -18,15 +21,19 @@ def tune(V, keep):
                    for i, m in enumerate(V[v]["index"]) if keep(m))
     crag_web = sum(evaluate(V[v], *run(V[v], "CRAG"), keep)[5] for v in V)
     best = None
-    for cq in CONF_Q:
-        conf_t = None if cq is None else confs[int(cq * len(confs))]
-        for rt in REL_T:
-            res = [evaluate(V[v], *run(V[v], "Ours", (conf_t, rt)), keep)
-                   for v in ["clean", "conflict"]]
-            mean = (res[0][1] + res[1][1]) / 2
-            web = res[0][5] + res[1][5]
-            if web <= crag_web and (best is None or mean > best[0]):
-                best = (mean, conf_t, rt, cq)
+    for mg in MARGINS:
+        vd.MARGIN = mg
+        for cq in CONF_Q:
+            conf_t = None if cq is None else confs[int(cq * len(confs))]
+            for rt in REL_T:
+                res = [evaluate(V[v], *run(V[v], "Ours", (conf_t, rt)), keep)
+                       for v in ["clean", "conflict"]]
+                acc = (res[0][1] + res[1][1]) / 2
+                mis = (res[0][2] + res[1][2]) / 2
+                web = res[0][5] + res[1][5]
+                key = (acc, -mis, -web)
+                if web <= crag_web and (best is None or key > best[0]):
+                    best = (key, mg, conf_t, rt, cq)
     return best[1:]
 
 
@@ -42,17 +49,19 @@ ids = sorted(m["id"] for m in V["clean"]["index"])
 random.Random(0).shuffle(ids)
 fold = {qid: j % K for j, qid in enumerate(ids)}
 
-ours = {v: (["" ] * N, [""] * N) for v in V}
-print("chosen thresholds per fold (confidence quantile, relevance):")
+ours = {v: ([""] * N, [""] * N) for v in V}
+print("chosen per fold (margin, confidence quantile, relevance):")
 for k in range(K):
-    conf_t, rt, cq = tune(V, lambda m, k=k: fold[m["id"]] != k)
-    print(f"  fold {k}: {cq}, {rt}")
+    mg, conf_t, rt, cq = tune(V, lambda m, k=k: fold[m["id"]] != k)
+    print(f"  fold {k}: {mg}, {cq}, {rt}")
+    vd.MARGIN = mg
     for v in V:
         ans, acts = run(V[v], "Ours", (conf_t, rt))
         for i, m in enumerate(V[v]["index"]):
             if fold[m["id"]] == k:
                 ours[v][0][i], ours[v][1][i] = ans[i], acts[i]
 
+vd.MARGIN = 0.05  # fixed margin for the CRAG+VERIFY ablation
 print("\n=== All 748 questions (5-fold cross-validation) ===")
 groups = [("clean", "all"), ("conflict", "visible"),
           ("conflict", "silent"), ("conflict", "all")]
