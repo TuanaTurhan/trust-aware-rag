@@ -274,3 +274,23 @@ Evidence counts (gold answer in top-10 passages, case-insensitive substring):
   clean 70.5 (-1.0). VERIFY helps as a module, best with our own decision.
 - Silent is still the open problem: the fake passage supports the draft
   and the model is confident, so the system rarely searches.
+
+## 2026-11-27: Automatic subject-passage selection (plan item 13)
+- select_subject_auto.py: subject name from the question (14 PopQA templates),
+  passage is a subject passage if the name is in its title/text as the system
+  sees it; no match -> top-3 by T5 (fallback). Same selection as metadata:
+  visible 89-93%, silent 82%; fake passages picked: visible 171/179, silent 557/586.
+- prepare_verify_inputs.py auto -> verify_knowledge_auto, verify_trigger_auto.json;
+  job 2328644 -> verify_alt_auto.txt, nli_alt_auto.json. VERIFY triggers:
+  conflict visible 103 (same), conflict silent 108 -> 175, clean silent 70 -> 137.
+- verify_cv.py with SUBJECT_MODE = meta / auto / auto_search (5-fold CV, vs CRAG):
+  meta:        clean 74.3, visible 62.3, silent 37.0, all 42.5 (p=0.006), web 552
+  auto:        clean 73.5, visible 59.9, silent 36.7, all 41.7 (p=0.027), web 483
+  auto_search: clean 71.5, visible 59.9, silent 35.2, all 40.5 (p=0.17), web 544
+  (CRAG: clean 71.5, visible 54.9, silent 33.6, all 38.2, web 599)
+- Main result for the thesis: auto (no metadata). Still better than CRAG in every
+  group, significant on all corrupted questions, 19% fewer web searches.
+  Metadata = upper bound (about +1 point).
+- auto_search (no subject passage -> SEARCH MORE): lowest misled (26.6%) but lower
+  accuracy; some fallback questions had enough evidence, and the forced searches
+  use the web budget, so thresholds get stricter elsewhere.

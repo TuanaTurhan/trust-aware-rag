@@ -43,6 +43,8 @@ def about_subject(doc, subject):
 
 
 MASK = [[about_subject(d, r["subject"]) for d in r["ctxs"]] for r in records]
+MODE = sys.argv[1] if len(sys.argv) > 1 else "meta"  # "meta" or "auto"
+SUFFIX = "" if MODE == "meta" else "_auto"
 
 
 def label(pred, r):
@@ -55,6 +57,11 @@ def label(pred, r):
 
 for variant in ["clean", "conflict"]:
     d = os.path.join(INPUTS, variant)
+    if MODE == "meta":
+        mask = MASK
+    else:
+        with open(os.path.join(d, "subject_mask_auto.json")) as f:
+            mask = json.load(f)
     with open(os.path.join(d, "nli_draft.json")) as f:
         nli = json.load(f)
     with open(os.path.join(d, "test.txt")) as f:
@@ -65,8 +72,8 @@ for variant in ["clean", "conflict"]:
     knowledge, info, stats = [], [], Counter()
     for i, (x, r) in enumerate(zip(nli, records)):
         passages = [l.split("[SEP]", 1)[1].strip() for l in lines[i * TOP_K:(i + 1) * TOP_K]]
-        support = [j for j in range(TOP_K) if MASK[i][j] and x["entail"][j] > THRESHOLD]
-        contra = [j for j in range(TOP_K) if MASK[i][j] and x["contra"][j] > THRESHOLD]
+        support = [j for j in range(TOP_K) if mask[i][j] and x["entail"][j] > THRESHOLD]
+        contra = [j for j in range(TOP_K) if mask[i][j] and x["contra"][j] > THRESHOLD]
         trigger = bool(support) and bool(contra)
         knowledge.append("#" + "; ".join(passages[j] for j in contra) if trigger else internal[i])
         info.append({"trigger": trigger, "support": support, "contra": contra})
@@ -74,9 +81,9 @@ for variant in ["clean", "conflict"]:
             stats[(types[i], label(x["draft"], r))] += 1
         stats[(types[i], "n")] += 1
 
-    with open(os.path.join(d, "verify_knowledge"), "w") as f:
+    with open(os.path.join(d, "verify_knowledge" + SUFFIX), "w") as f:
         f.write("\n".join(knowledge))
-    with open(os.path.join(d, "verify_trigger.json"), "w") as f:
+    with open(os.path.join(d, "verify_trigger" + SUFFIX + ".json"), "w") as f:
         json.dump(info, f)
     for t in ["visible", "silent"]:
         trig = sum(stats[(t, l)] for l in ["correct", "misled", "other"])

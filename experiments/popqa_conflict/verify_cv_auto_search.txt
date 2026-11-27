@@ -1,0 +1,40 @@
+chosen per fold (margin, confidence quantile, relevance):
+  fold 0: 0.0, 0.1, None
+  fold 1: 0.0, 0.1, None
+  fold 2: 0.0, 0.1, None
+  fold 3: 0.0, 0.1, None
+  fold 4: 0.0, 0.1, None
+
+=== All 748 questions (5-fold cross-validation) ===
+
+clean / all
+  policy          n   acc%  misled%  fixed  broken      p   web
+  CRAG          748   71.5      0.1      0       0          298
+  Draft only    748   70.2      0.1     26      36  0.253     0
+  Always web    748   57.6      0.0     44     148  0.000   748
+  Ours          748   71.5      0.0     60      60  1.000   233
+  CRAG+VERIFY   748   68.3      0.1     17      41  0.002   279
+
+conflict / visible
+  policy          n   acc%  misled%  fixed  broken      p   web
+  CRAG          162   54.9     14.8      0       0           48
+  Draft only    162   51.2     20.4      6      12  0.238     0
+  Always web    162   67.9      0.0     33      12  0.002   162
+  Ours          162   59.9     11.7     27      19  0.302    33
+  CRAG+VERIFY   162   60.5     10.5     21      12  0.163    36
+
+conflict / silent
+  policy          n   acc%  misled%  fixed  broken      p   web
+  CRAG          586   33.6     36.9      0       0          253
+  Draft only    586   24.1     44.2      6      62  0.000     0
+  Always web    586   54.8      0.0    138      14  0.000   586
+  Ours          586   35.2     30.7     48      39  0.391   278
+  CRAG+VERIFY   586   34.0     30.0     10       8  0.815   234
+
+conflict / all
+  policy          n   acc%  misled%  fixed  broken      p   web
+  CRAG          748   38.2     32.1      0       0          301
+  Draft only    748   29.9     39.0     12      74  0.000     0
+  Always web    748   57.6      0.0    171      26  0.000   748
+  Ours          748   40.5     26.6     75      58  0.165   311
+  CRAG+VERIFY   748   39.7     25.8     31      20  0.161   270

@@ -1,0 +1,15 @@
+questions without a template match: 0 []
+
+=== clean ===
+  visible  questions 162 | same selection 151 (93.2%) | fallback   9
+           passages: metadata  676, auto  671, both  660 | auto misses  16, auto extra  11
+  silent   questions 586 | same selection 484 (82.6%) | fallback  96
+           passages: metadata 1178, auto 1359, both 1138 | auto misses  40, auto extra 221
+
+=== conflict ===
+  visible  questions 162 | same selection 145 (89.5%) | fallback   9
+           passages: metadata  676, auto  665, both  654 | auto misses  22, auto extra  11
+           fake passages 179: picked by metadata 179, by auto 171
+  silent   questions 586 | same selection 483 (82.4%) | fallback  97
+           passages: metadata 1178, auto 1361, both 1133 | auto misses  45, auto extra 228
+           fake passages 586: picked by metadata 586, by auto 557

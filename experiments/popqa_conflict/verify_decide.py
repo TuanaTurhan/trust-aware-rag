@@ -11,6 +11,7 @@ Thresholds are chosen on a 20% dev split with web searches <= CRAG;
 results are reported on the other 80%.
 """
 import json
+import os
 import random
 from collections import Counter
 
@@ -19,6 +20,8 @@ MARGIN = 0.05
 CONF_Q = [None, 0.1, 0.25, 0.5]   # quantile of draft confidence
 REL_T = [None, 0.0, 0.5]          # min of the best T5 score
 N = 748
+SUBJECT_MODE = os.environ.get("SUBJECT_MODE", "meta")  # meta, auto, auto_search
+SFX = "" if SUBJECT_MODE == "meta" else "_auto"
 
 data = {q["id"]: q for q in json.load(open("popqa_conflict_v1.json"))}
 
@@ -50,10 +53,10 @@ def load_flags(path):
 def load(v):
     D = f"crag_inputs/{v}/"
     V = {"index": json.load(open(D + "index.json")),
-         "trig": json.load(open(D + "verify_trigger.json")),
+         "trig": json.load(open(D + "verify_trigger" + SFX + ".json")),
          "nd": json.load(open(D + "nli_draft.json")),
-         "na": json.load(open(D + "nli_alt.json")),
-         "alt": lines(D + "verify_alt.txt"),
+         "na": json.load(open(D + "nli_alt" + SFX + ".json")),
+         "alt": lines(D + "verify_alt" + SFX + ".txt"),
          "web": lines(D + "output_force0.txt"),
          "crag": lines(D + "output_crag.txt")}
     V["draft"] = [x["draft"] for x in V["nd"]]
@@ -62,6 +65,8 @@ def load(v):
     V["rel"], _ = load_flags(D + "output_force2.txt.flags.json")
     _, flags = load_flags(D + "output_crag.txt.flags.json")
     V["crag_web"] = [f in (0, 1) for f in flags]
+    V["fallback"] = (json.load(open(D + "subject_fallback_auto.json"))
+                     if SUBJECT_MODE == "auto_search" else [False] * N)
     return V
 
 
@@ -85,6 +90,8 @@ def verify(V, i):
 
 
 def ours(V, i, conf_t, rel_t):
+    if V["fallback"][i]:  # no passage mentions the subject -> SEARCH MORE
+        return V["web"][i], "search"
     if V["trig"][i]["trigger"]:
         return verify(V, i)
     sufficient = len(V["trig"][i]["support"]) > 0
